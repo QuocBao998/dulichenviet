@@ -253,3 +253,50 @@ input[type="date"] {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* ── Clean Printing for Tour PDF Viewer ── */
+@media print {
+  body.pdf-viewer-active #root {
+    display: none !important;
+  }
+
+  body.pdf-viewer-active [data-pdf-modal-backdrop="true"],
+  body.pdf-viewer-active [data-pdf-chrome="true"] {
+    display: none !important;
+  }
+
+  body.pdf-viewer-active [data-pdf-viewer-root="true"] {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  body.pdf-viewer-active [data-pdf-viewer-shell="true"] {
+    max-width: none !important;
+    max-height: none !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.pdf-viewer-active [data-pdf-scroll-area="true"] {
+    overflow: visible !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  body.pdf-viewer-active .pdf-print-page {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    max-width: none !important;
+    break-inside: avoid;
+    page-break-after: always;
+  }
+
+  body.pdf-viewer-active .pdf-print-page:last-child {
+    page-break-after: auto;
+  }
+}
+

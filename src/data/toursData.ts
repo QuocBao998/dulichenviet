@@ -107,12 +107,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Thứ 4 & Thứ 7 hàng tuần",
     isFeatured: true,
     pdfFile: "ĐÀI BẮC - ĐÀI TRUNG - CAO HÙNG 5N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=1000&q=85",
-      "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=800&q=80",
-      "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?w=800&q=80",
-      "https://images.unsplash.com/photo-1549693578-d683be217e58?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Starlux Airlines 5★ (Máy bay thân rộng hiện đại)",
       outbound: "JX 712 SGN – TPE 12:05 – 16:30 (Tân Sơn Nhất – Đào Viên Đài Bắc)",
@@ -129,7 +123,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ ĐÀI BẮC – CHỢ ĐÊM TÂY MÔN ĐINH",
         meals: "Ăn nhẹ trên máy bay, Ăn tối",
         hotel: "Khách sạn 3-4 sao Đài Bắc",
-        image: "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=800&q=80",
         activities: [
           { desc: "09:00 Quý khách tập trung tại Ga quốc tế Sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt làm thủ tục đáp chuyến bay JX 712 đi Đài Bắc." },
           { desc: "16:30 Đến sân bay quốc tế Đào Viên, xe và HDV địa phương đón đoàn di chuyển vào trung tâm Đài Bắc.", highlight: true },
@@ -141,7 +134,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "ĐÀI BẮC – PHỐ CỔ THẬP PHẦN – THÁP TAIPEI 101",
         meals: "Ăn sáng, trưa, tối (Tặng Lẩu Đài Loan)",
         hotel: "Khách sạn 3-4 sao Đài Bắc",
-        image: "https://images.unsplash.com/photo-1549693578-d683be217e58?w=800&q=80",
         activities: [
           { desc: "Tham quan Phố cổ Thập Phần (Shifen Old Street) – trải nghiệm nét đẹp văn hóa truyền thống thả đèn Thiên Đăng viết lời ước nguyện (Én Việt tặng 04 khách/1 đèn).", highlight: true },
           { desc: "Khám phá Phố cổ Cửu Phần (Jiufen) – ngôi làng cổ cheo leo bên sườn núi với muôn ánh đèn lồng đỏ lung linh như trong thế giới hoạt hình Spirited Away." },
@@ -154,7 +146,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "ĐÀI BẮC – LÀNG DIY BÁNH DỨA – ĐÀI TRUNG – HỒ NHẬT NGUYỆT",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Đài Trung",
-        image: "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?w=800&q=80",
         activities: [
           { desc: "Tham quan Lớp học làm bánh dứa Virgo Pineapple Cake DIY – quý khách được trực tiếp nhào bột, nướng bánh và nhận thành phẩm thơm phức mang về.", highlight: true },
           { desc: "Khởi hành đi Đài Trung, lên du thuyền thưởng ngoạn Hồ Nhật Nguyệt (Sun Moon Lake) – danh thắng thiên nhiên lãng mạn bậc nhất xứ Đài.", highlight: true },
@@ -166,7 +157,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "ĐÀI TRUNG – CAO HÙNG – PHẬT QUANG SƠN – CHỢ ĐÊM LỤC HỢP",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Cao Hùng",
-        image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80",
         activities: [
           { desc: "Di chuyển đến thành phố biển Cao Hùng. Chiêm bái Phật Quang Sơn Tự (Fo Guang Shan) – thánh địa Phật giáo tráng lệ với tượng đại Phật ngồi bằng đồng cao 108m.", highlight: true },
           { desc: "Chụp ảnh tại Hồ Sen với Tháp Long Hổ mang ý nghĩa 'vào miệng Rồng ra miệng Hổ' xua đi vận rủi rước lại may mắn." },
@@ -241,76 +231,70 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành định kỳ thứ 5 hàng tuần",
     isFeatured: true,
     pdfFile: "ĐÀO VIÊN - ĐÀI BẮC - ĐÀI TRUNG - CAO HÙNG 5N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg",
-      "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?w=800&q=80",
-      "https://images.unsplash.com/photo-1549693578-d683be217e58?w=800&q=80",
-      "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=800&q=80"
-    ],
+    pdfUrl: "/assets/aistudio/_A_O_VIE_N_-__A_I_BA__C_-__A_I_TRUNG_-_CAO_HU_NG_5N4D_EVG-THT_9723b6f4.pdf",
     flightInfo: {
       airline: "Vietnam Airlines 4★ (Hãng hàng không Quốc gia)",
       outbound: "VN 570 SGN – TPE 16:30 – 21:05 (TP.HCM – Đào Viên Đài Bắc)",
-      returnFlight: "VN 571 TPE – SGN 22:05 – 00:45* (Đào Viên Đài Bắc – TP.HCM)",
+      returnFlight: "VN 583 KHH – SGN 13:00 – 15:00 (Cao Hùng – TP.HCM)",
       baggage: "Hành lý ký gửi 23kg + 10kg hành lý xách tay"
     },
-    singleRoomSurcharge: "4.200.000 VNĐ / suốt tuyến",
+    singleRoomSurcharge: "4.000.000 VNĐ/khách/tour (Lễ Tết: 6.000.000 VNĐ/khách/tour)",
     pricingTable: [
-      { month: "Khởi hành định kỳ", dates: "Thứ 5 hàng tuần", adult: "12.740.000", child: "11.490.000", infant: "3.800.000" }
+      { month: "Tháng 10", dates: "08 (Quốc Khánh ĐL), 22, 29", adult: "13.990.000", child: "12.990.000", infant: "4.290.000" },
+      { month: "Tháng 11 & 12", dates: "05, 12, 19, 26/11 • 03, 10, 17/12", adult: "14.990.000", child: "12.740.000", infant: "4.490.000" },
+      { month: "Tháng 12 (Noel)", dates: "24/12", adult: "20.590.000", child: "17.500.000", infant: "6.177.000" },
+      { month: "Tết Dương Lịch", dates: "31/12", adult: "21.990.000", child: "18.690.000", infant: "6.590.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ ĐÀO VIÊN – ĐÀI BẮC",
+        title: "TP. HỒ CHÍ MINH ✈ ĐÀO VIÊN",
         meals: "Ăn tối trên máy bay",
-        hotel: "Khách sạn 3-4 sao Đài Bắc",
-        image: "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=800&q=80",
+        hotel: "Khách sạn 3-4 sao Đào Viên",
         activities: [
-          { desc: "13:30 Quý khách tập trung tại Tân Sơn Nhất, làm thủ tục bay đến sân bay quốc tế Đào Viên trên chuyến bay VN 570." },
-          { desc: "21:05 Đến Đài Bắc, xe đưa đoàn về khách sạn nhận phòng nghỉ ngơi nạp năng lượng cho hành trình thú vị." }
+          { desc: "13:30 Quý khách tập trung tại sân bay Quốc tế Tân Sơn Nhất, làm thủ tục chuyến bay VN 570 (16:30 – 21:05) đi Đài Loan." },
+          { desc: "21:05 Đến sân bay quốc tế Đào Viên, xe và HDV địa phương đón đoàn về thành phố Đào Viên nhận phòng nghỉ ngơi." }
         ]
       },
       {
         day: 2,
-        title: "ĐÀI BẮC – PHỐ CỔ THẬP PHẦN – THÁP TAIPEI 101 – CHỢ ĐÊM",
+        title: "ĐÀO VIÊN – ĐÀI BẮC – THẬP PHẦN – TAIPEI 101 – TÂY MÔN ĐINH",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Đài Bắc",
-        image: "https://images.unsplash.com/photo-1549693578-d683be217e58?w=800&q=80",
         activities: [
-          { desc: "Dạo bước Phố Cổ Thập Phần, thả đèn hoa đăng gửi gắm lời nguyện ước bình an tài lộc.", highlight: true },
-          { desc: "Tham quan Công viên Địa chất Dã Liễu (Yehliu) chiêm ngưỡng mỏm đá 'Đầu Nữ Hoàng' kỳ thú do sóng biển kiến tạo." },
-          { desc: "Chụp hình lưu niệm dưới chân Tháp Taipei 101 và viếng Nhà tưởng niệm Tưởng Giới Thạch oai nghiêm." }
+          { desc: "Dạo bước Phố Cổ Thập Phần, thả đèn Thiên Đăng gửi gắm lời nguyện ước (4 khách được 1 đèn lồng).", highlight: true },
+          { desc: "Tham quan Tòa tháp Taipei 101, tặng bữa trưa món ăn 'Mì – Bò Bít Tết', viếng Nhà tưởng niệm Tưởng Giới Thạch." },
+          { desc: "Tối tự do trải nghiệm Chợ đêm Tây Môn Đinh (Ximending)." }
         ]
       },
       {
         day: 3,
-        title: "ĐÀI BẮC – DIY BÁNH DỨA – DU THUYỀN HỒ NHẬT NGUYỆT – ĐÀI TRUNG",
+        title: "ĐÀI BẮC – DIY BÁNH DỨA – HỒ NHẬT NGUYỆT – ĐÀI TRUNG",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Đài Trung",
-        image: "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?w=800&q=80",
         activities: [
-          { desc: "Tham gia workshop làm bánh dứa thủ công xứ Đài và nhận bánh mang về làm quà.", highlight: true },
-          { desc: "Đến Nam Đầu, đi du thuyền ngắm mặt nước biếc xanh ngọc bích của Hồ Nhật Nguyệt.", highlight: true },
-          { desc: "Tối đến Đài Trung, tự do hòa mình vào không khí sôi động của Chợ đêm Phùng Giáp (Fengjia)." }
+          { desc: "Tham gia workshop làm bánh dứa thủ công tại Virgo Pineapple Cake DIY và nhận bánh mang về làm quà.", highlight: true },
+          { desc: "Du thuyền thưởng ngoạn Hồ Nhật Nguyệt, tặng bữa ăn đặc biệt 'hấp thủy nhiệt Hongkong', viếng Võ Văn Miếu.", highlight: true },
+          { desc: "Tối dạo Chợ đêm Nhất Trung (Yizhong), tặng ly trà sữa truyền thống Đài Loan." }
         ]
       },
       {
         day: 4,
-        title: "ĐÀI TRUNG – PHẬT QUANG SƠN TỰ – CAO HÙNG",
+        title: "ĐÀI TRUNG – PHẬT QUANG SƠN TỰ – ĐẦM LIÊN TRÌ – CAO HÙNG",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Cao Hùng",
-        image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80",
         activities: [
-          { desc: "Khởi hành đi Cao Hùng. Chiêm bái Phật Quang Sơn Tự – chiêm ngưỡng tượng Phật khổng lồ cùng bảo tàng xá lợi tôn nghiêm.", highlight: true },
-          { desc: "Tham quan Hồ Sen, Đình Xuân Thu, Tháp Long Hổ và dạo chơi Trung tâm Nghệ thuật Pier-2 rực rỡ sắc màu." }
+          { desc: "Thưởng thức trà Ô Long – A Lý Sơn, chiêm bái Phật Quang Sơn Tự với tượng Phật đồng cao 108m.", highlight: true },
+          { desc: "Tham quan Đầm Liên Trì, tặng bữa tối 'Lẩu Đài Loan', check-in Trạm tàu điện Formosa Boulevard và Chợ đêm Lục Hợp." }
         ]
       },
       {
         day: 5,
-        title: "CAO HÙNG – ĐÀO VIÊN ✈ TP. HỒ CHÍ MINH",
-        meals: "Ăn sáng, trưa, tối trên máy bay",
+        title: "CAO HÙNG – PIER-2 ART CENTER ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa trên máy bay",
         activities: [
-          { desc: "Đoàn mua sắm đặc sản bánh kẹo Đài Loan, sau đó di chuyển ra sân bay Đào Viên làm thủ tục chuyến bay VN 571." },
-          { desc: "Về đến Tân Sơn Nhất lúc 00:45 sáng hôm sau. Kết thúc tour du lịch Đài Loan ngập tràn niềm vui!" }
+          { desc: "Tham quan Trung tâm nghệ thuật Pier-2 bên bờ cảng Cao Hùng, sau đó di chuyển ra sân bay quốc tế Cao Hùng đáp chuyến bay VN 583 (13:00 – 15:00) về lại TP.HCM." },
+          { desc: "15:00 Về đến sân bay Tân Sơn Nhất. Kết thúc tour du lịch Đài Loan ngập tràn niềm vui!" }
         ]
       }
     ],
@@ -371,12 +355,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Mùa Đông & Tết Nguyên Đán",
     isFeatured: true,
     pdfFile: "MÙA ĐÔNG CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
-      "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80",
-      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
-      "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng tiện nghi)",
       outbound: "VJ 828 SGN – NRT 00:15 – 08:00 (TP.HCM – Tokyo Narita)",
@@ -402,7 +380,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – CHÙA ASAKUSA KANNON – THÁP SKYTREE – AKIHABARA",
         meals: "Ăn sáng nhẹ, trưa, tối",
         hotel: "Khách sạn 3-4 sao Tokyo",
-        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80",
         activities: [
           { desc: "08:00 Đến Tokyo. Đoàn viếng Chùa cổ Asakusa Kannon (Sensō-ji) lâu đời nhất Tokyo.", highlight: true },
           { desc: "Dạo con phố Nakamise ngập tràn đồ lưu niệm truyền thống Nhật Bản, chụp ảnh Tháp Tokyo Skytree." },
@@ -414,7 +391,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – NÚI PHÚ SĨ – TRƯỢT TUYẾT FUJITEN – TẮM ONSEN",
         meals: "Ăn sáng, trưa, tiệc Cua Tuyết tối",
         hotel: "Khách sạn Onsen khu vực Phú Sĩ",
-        image: "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Núi Phú Sĩ. Trải nghiệm vui chơi trượt tuyết đỉnh cao tại Fujiten Snow Resort với bạt ngàn bột tuyết trắng mịn.", highlight: true },
           { desc: "Tham quan Làng cổ Oshino Hakkai yên bình dưới chân núi Phú Sĩ với 8 hồ nước trong vắt." },
@@ -426,7 +402,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "NÚI PHÚ SĨ – NAGOYA – CỐ ĐÔ KYOTO – RỪNG TRE SAGANO",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Kyoto / Osaka",
-        image: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
         activities: [
           { desc: "Di chuyển đến cố đô Kyoto cổ kính. Dạo bước trong Rừng tre Arashiyama (Sagano) ngút ngàn xanh mát.", highlight: true },
           { desc: "Chiêm bái Chùa Vàng Kinkaku-ji trứ danh – di sản thế giới thế kỷ 14 dát vàng lá rực rỡ soi bóng mặt hồ gương.", highlight: true }
@@ -437,7 +412,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "KYOTO – LÂU ĐÀI OSAKA – MUA SẮM SHINSAIBASHI",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Osaka",
-        image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
         activities: [
           { desc: "Đến Osaka, tham quan Lâu đài Osaka uy nghi tráng lệ – biểu tượng quyền lực của tướng quân Toyotomi Hideyoshi.", highlight: true },
           { desc: "Tự do mua sắm tại phố Dotonbori và Shinsaibashi với hàng ngàn cửa hàng miễn thuế và ẩm thực đường phố độc đáo." }
@@ -509,12 +483,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Mùa Thu (Tháng 9, 10, 11)",
     isFeatured: true,
     pdfFile: "MÙA THU CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg",
-      "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1000&q=85",
-      "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80",
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng)",
       outbound: "VJ 828 SGN – NRT 00:15 – 08:00 (TP.HCM – Narita Tokyo)",
@@ -539,7 +507,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – CHÙA ASAKUSA – HOÀNG CUNG – ODAIBA",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Tokyo",
-        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80",
         activities: [
           { desc: "Tham quan Chùa Asakusa Kannon và ngắm toàn cảnh Tokyo từ tháp Skytree.", highlight: true },
           { desc: "Chụp ảnh tại Quảng trường Hoàng Cung Tokyo nơi Thiên Hoàng sinh sống." },
@@ -551,7 +518,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – NÚI PHÚ SĨ – LÀNG CỔ OSHINO HAKKAI – NAGOYA",
         meals: "Ăn sáng, trưa, tối Onsen",
         hotel: "Khách sạn suối khoáng nóng",
-        image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=80",
         activities: [
           { desc: "Lên trạm số 5 Núi Phú Sĩ (tùy thời tiết) ngắm biển mây mùa thu bồng bềnh.", highlight: true },
           { desc: "Tham quan làng cổ Oshino Hakkai soi bóng nước thu phẳng lặng." },
@@ -563,7 +529,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "LÀNG CỔ SHIRAKAWA-GO – PHỐ CỔ TAKAYAMA",
         meals: "Ăn sáng, trưa thịt bò Hida, tối",
         hotel: "Khách sạn 3-4 sao Gifu / Kyoto",
-        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80",
         activities: [
           { desc: "Khám phá Làng cổ tích Shirakawa-go với những mái nhà hình bàn tay chắp Gassho-zukuri giữa sắc phong đỏ rực.", highlight: true },
           { desc: "Dạo bước Phố cổ Takayama Sanmachi Suji bảo tồn nguyên vẹn kiến trúc thời Edo, thưởng thức món thịt bò Hida nướng thơm lừng.", highlight: true }
@@ -574,7 +539,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "CỐ ĐÔ KYOTO – GEISHA SHOW – CHÙA VÀNG – LÂU ĐÀI OSAKA",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Osaka",
-        image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
         activities: [
           { desc: "Thưởng thức màn trình diễn nghệ thuật Geisha Show truyền thống tinh hoa của cố đô Kyoto.", highlight: true },
           { desc: "Tham quan Chùa Vàng Kinkaku-ji nép mình bên những tán phong đỏ lộng lẫy." },
@@ -646,12 +610,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Mùa Xuân & Tết 2027",
     isFeatured: true,
     pdfFile: "MÙA XUÂN CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
-      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
-      "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=80",
-      "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines 4★ (Chuyến bay thẳng thuận tiện)",
       outbound: "VN 300 SGN – NRT 00:30 – 07:45 (TP.HCM – Narita Tokyo)",
@@ -677,7 +635,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – CHÙA ASAKUSA – VƯỜN UENO NGẮM HOA ANH ĐÀO",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Tokyo",
-        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80",
         activities: [
           { desc: "07:45 Đến Tokyo. Đoàn tham quan Chùa Asakusa Kannon và phố Nakamise rực rỡ.", highlight: true },
           { desc: "Dạo Công viên Ueno – thiên đường ngắm hoa anh đào lớn nhất Tokyo với hơn 1.000 gốc hoa nở rộ.", highlight: true },
@@ -689,7 +646,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TOKYO – NÚI PHÚ SĨ – TRẢI NGHIỆM TÀU SHINKANSEN – TẮM ONSEN",
         meals: "Ăn sáng, trưa, tiệc Cua Tuyết tối",
         hotel: "Khách sạn suối khoáng Onsen",
-        image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Núi Phú Sĩ, viếng thăm Làng cổ Oshino Hakkai thanh tịnh.", highlight: true },
           { desc: "Trải nghiệm đi tàu cao tốc Shinkansen vận tốc lên đến 320km/h êm ái như bay.", highlight: true },
@@ -701,7 +657,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "NÚI PHÚ SĨ – CỐ ĐÔ KYOTO – CHÙA VÀNG KINKAKU-JI",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Kyoto / Osaka",
-        image: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
         activities: [
           { desc: "Đến Kyoto, viếng Chùa Vàng Kinkaku-ji rực rỡ soi bóng trên hồ gương giữa sắc xuân chan hòa.", highlight: true },
           { desc: "Dạo Đền Fushimi Inari Taisha với hàng ngàn cổng Torii màu đỏ son dẫn lên đỉnh núi linh thiêng." }
@@ -712,7 +667,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "KYOTO – THÀNH OSAKA HOA ANH ĐÀO – SHINSAIBASHI",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao Osaka",
-        image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
         activities: [
           { desc: "Tham quan Lâu đài Osaka mùa hoa nở, ngắm hoa mơ và hoa anh đào Sakura tuyệt mỹ bên hào nước cổ.", highlight: true },
           { desc: "Tự do mua sắm tại Shinsaibashi và thưởng thức món Takoyaki, Okonomiyaki truyền thống." }
@@ -785,12 +739,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "EVG - THT DUBAI 5N4D.pdf",
-    galleryImages: [
-      dubaiSunnyImg,
-      "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
-      "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Emirates 5★ (Hàng không 5 sao tốt nhất Trung Đông)",
       outbound: "EK 393 SGN – DXB 23:55 – 04:00* (TP.HCM – Dubai)",
@@ -816,7 +764,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "DUBAI CỔ KÍNH – TAXI NƯỚC ABRA – CHỢ VÀNG & GIA VỊ – SA MẠC SAFARI",
         meals: "Ăn sáng buffet, trưa, tiệc BBQ sa mạc tối",
         hotel: "Khách sạn 5 sao Dubai",
-        image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
         activities: [
           { desc: "04:00 Đến Dubai. Đoàn dùng điểm tâm sáng buffet tại khách sạn 5 sao." },
           { desc: "Trải nghiệm đi Taxi nước truyền thống (Abra water taxi) qua lạch biển Dubai Creek ngắm phố cổ Bastakiya.", highlight: true },
@@ -829,7 +776,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "DUBAI HIỆN ĐẠI – ĐẢO CỌ PALM JUMEIRAH – KHÁCH SẠN CÁNH BUỒM BURJ AL ARAB",
         meals: "Ăn sáng, trưa, tối buffet 5 sao",
         hotel: "Khách sạn 5 sao Dubai",
-        image: "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800&q=80",
         activities: [
           { desc: "Đi tàu điện trên cao Monorail chiêm ngưỡng toàn cảnh Đảo Cọ Palm Jumeirah – kỳ quan nhân tạo thứ 8 của nhân loại.", highlight: true },
           { desc: "Chụp ảnh trước Khách sạn 7 sao Burj Al Arab hình cánh buồm no gió kiêu hãnh bên bờ biển Jumeirah." },
@@ -841,7 +787,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "THỦ ĐÔ ABU DHABI – ĐẠI THÁNH ĐƯỜNG SHEIKH ZAYED – EMIRATES PALACE – THÁP BURJ KHALIFA",
         meals: "Ăn sáng, trưa BBQ Hàn Quốc, tối",
         hotel: "Khách sạn 5 sao Dubai",
-        image: "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi thủ đô Abu Dhabi. Chiêm bái Đại Thánh đường Sheikh Zayed – thánh đường lộng lẫy bằng đá cẩm thạch trắng dát vàng.", highlight: true },
           { desc: "Chụp ảnh tại Cung điện hoàng gia Emirates Palace 7 sao dát 40 tấn vàng ròng." },
@@ -916,11 +861,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành định kỳ hàng tháng",
     isFeatured: true,
     pdfFile: "EVG -SB BHUTAN 5N4D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
-      "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
-      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Bhutan Airlines (Bay thẳng thuê chuyến)",
       outbound: "B3 775 SGN – PBH 06:00 – 10:15 (Tân Sơn Nhất – Sân bay Paro)",
@@ -937,7 +877,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ PARO – THỦ ĐÔ THIMPHU",
         meals: "Ăn sáng trên máy bay, trưa, tối",
         hotel: "Khách sạn tiêu chuẩn tại Thimphu",
-        image: "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80",
         activities: [
           { desc: "03:30 Tập trung tại Tân Sơn Nhất đáp chuyến bay thẳng B3 775 đến sân bay Paro – một trong những sân bay đẹp nhất thế giới giữa dãy Himalaya." },
           { desc: "Di chuyển về thủ đô Thimphu. Viếng Tượng Phật Dordenma khổng lồ cao 51,5m chứa 125.000 tượng Phật nhỏ bên trong.", highlight: true },
@@ -949,7 +888,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "THIMPHU – ĐÈO DOCHULA 108 BẢO THÁP – CỐ ĐÔ PUNAKHA",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn tiêu chuẩn tại Punakha",
-        image: "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
         activities: [
           { desc: "Vượt Đèo Dochula ở độ cao 3.100m, chiêm ngưỡng quần thể 108 bảo tháp Druk Wangyal Chortens nhìn ra rặng tuyết sơn Himalaya.", highlight: true },
           { desc: "Đến thung lũng cố đô Punakha, viếng Pháo đài Punakha Dzong ('Cung điện Đại Lạc') – kiệt tác kiến trúc cổ kính tráng lệ nhất Bhutan.", highlight: true },
@@ -961,7 +899,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "PUNAKHA – THUNG LŨNG PARO – NGHI THỨC THẮP ĐÈN BƠ",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn tiêu chuẩn tại Paro",
-        image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80",
         activities: [
           { desc: "Quay trở về thung lũng Paro xinh đẹp. Tham quan Bảo tàng Quốc gia Ta Dzong và Pháo đài Rinpung Dzong." },
           { desc: "Trải nghiệm khoác trang phục truyền thống Gho (nam) và Kira (nữ), thử sức bắn cung tên truyền thống.", highlight: true },
@@ -973,7 +910,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "CHINH PHỤC TU VIỆN TIGER’S NEST (PARO TAKTSANG)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn tiêu chuẩn tại Paro",
-        image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80",
         activities: [
           { desc: "Chinh phục Tu viện huyền thoại Tiger’s Nest tọa lạc cheo leo trên vách núi đá dựng đứng 3.200m giữa ngàn mây trắng – nơi Đức Liên Hoa Sinh từng thiền định.", highlight: true },
           { desc: "Tận hưởng không gian thanh tịnh linh thiêng và năng lượng an lạc màu nhiệm của mảnh đất Phật giáo Kim Cương Thừa." }
@@ -1046,12 +982,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "ISTANBUL - BURSA - KUSADASI - PAMUKKALE - CAPPADOCIA 8N7D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
-      "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80",
-      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80",
-      "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Turkish Airlines 5★ (Bay thẳng máy bay hiện đại)",
       outbound: "TK 251 SGN – IST 06:35 – 13:50 (TP.HCM – Istanbul)",
@@ -1068,7 +998,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ ISTANBUL – DU THUYỀN BOSPHORUS",
         meals: "Ăn trưa, tối trên máy bay",
         hotel: "Khách sạn 4-5 sao Istanbul",
-        image: "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80",
         activities: [
           { desc: "03:00 Tập trung tại Tân Sơn Nhất đáp chuyến bay thẳng TK 251 (06:35 – 13:50) đi Istanbul." },
           { desc: "Tham quan Thánh đường Blue Mosque di sản UNESCO và Quảng trường Hippodrome La Mã.", highlight: true },
@@ -1080,7 +1009,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "ISTANBUL – CỐ ĐÔ BURSA – LÀNG CỔ CUMALIKIZIK",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4-5 sao Bursa",
-        image: "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80",
         activities: [
           { desc: "Khám phá phố cổ Balat đầy màu sắc nghệ thuật." },
           { desc: "Di chuyển đến cố đô Bursa, thăm Làng cổ Cumalikizik 700 năm tuổi của đế chế Ottoman và Chợ tơ lụa Koza Han.", highlight: true }
@@ -1091,7 +1019,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "BURSA – LÀNG CỔ ŞIRINCE – KUSADASI",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4-5 sao Kusadasi",
-        image: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Kusadasi. Ghé thăm Làng cổ tích Şirince thơ mộng với những ngôi nhà đá mái ngói đỏ và nếm thử rượu vang trái cây đặc sản.", highlight: true }
         ]
@@ -1101,7 +1028,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "KUSADASI – THÀNH CỔ EPHESUS – LÂU ĐÀI BÔNG PAMUKKALE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4-5 sao Pamukkale",
-        image: "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80",
         activities: [
           { desc: "Khám phá Thành cổ Ephesus 3.000 năm tuổi với Thư viện Celsus tráng lệ và Nhà hát ngoài trời La Mã khổng lồ.", highlight: true },
           { desc: "Đến Pamukkale, chiêm ngưỡng Lâu đài Bông tuyết trắng kỳ ảo với suối khoáng nóng lộ thiên ngàn năm chữa lành.", highlight: true }
@@ -1112,7 +1038,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "PAMUKKALE – KONYA – THUNG LŨNG CỔ TÍCH CAPPADOCIA",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn Hang Đá độc đáo Cappadocia",
-        image: "https://images.unsplash.com/photo-1527838832700-5059252407fa?w=800&q=80",
         activities: [
           { desc: "Băng qua cao nguyên Anatolia, ghé thăm trạm dừng chân Con Đường Tơ Lụa cổ xưa Sultanhani Caravanserai." },
           { desc: "Đến Cappadocia, nhận phòng Khách sạn Hang Đá độc nhất vô nhị được khoét sâu trong lòng núi lửa.", highlight: true }
@@ -1123,7 +1048,6 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
         title: "CAPPADOCIA – BAY KHINH KHÍ CẦU – THÀNH PHỐ NGẦM KAYASEHIR",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn Hang Đá Cappadocia",
-        image: "https://images.unsplash.com/photo-1527838832700-5059252407fa?w=800&q=80",
         activities: [
           { desc: "Sáng sớm: Cơ hội trải nghiệm bay Khinh Khí Cầu ngắm bình minh kỳ ảo trên thung lũng đá Cappadocia (chi phí tự túc).", highlight: true },
           { desc: "Khám phá Thành phố ngầm Kayasehir 18 tầng kỳ vĩ dưới lòng đất thời kỳ Byzantine cổ xưa.", highlight: true },
@@ -1210,12 +1134,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     departure: "20/10 – 01/11",
     isFeatured: true,
     pdfFile: "HANH TRINH KHAM PHA NAM AU MAROC - TAY BAN NHA - BO DAO NHA 13N12D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
-      "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800&q=80",
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
-      "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Emirates Airlines 5★",
       outbound: "EK 393 SGN – DXB 23:50 – 03:45 // EK 751 DXB – CMN 07:30 – 12:40 (TP.HCM – Dubai – Casablanca)",
@@ -1241,7 +1159,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "CASABLANCA – THÀNH PHỐ BÊN BỜ ĐẠI TÂY DƯƠNG",
         meals: "Ăn tối",
         hotel: "Khách sạn 4 sao Casablanca",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "12:40 Đoàn hạ cánh tại sân bay Casablanca, làm thủ tục nhập cảnh Maroc." },
           { desc: "13:40 Tham quan thành phố Casablanca – 'Nàng tiên cá bên bờ Đại Tây Dương' gắn liền với bản tình ca bất hủ.", highlight: true },
@@ -1254,7 +1171,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "CASABLANCA – THỦ ĐÔ RABAT – MEKNES",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Meknes",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi thủ đô Rabat (88km) – Di sản Thế giới UNESCO.", highlight: true },
           { desc: "Chiêm ngưỡng Tháp Hassan xây bằng sa thạch đỏ, viếng Lăng mộ vua Mohammed V – linh hồn dân tộc Maroc.", highlight: true },
@@ -1266,7 +1182,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "MEKNES – TRÁI TIM VĂN HÓA FES – THÀNH PHỐ XANH CHEFCHAOUEN",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Chefchaouen",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "Đến Fes – 'trái tim văn hóa' của Maroc. Tham quan Đại học Al-Qarawiyyin cổ nhất thế giới.", highlight: true },
           { desc: "Mục kích Xưởng thuộc da Chouara Tannery với hàng trăm bể nhuộm màu rực rỡ từ thảo mộc thiên nhiên có từ thời trung cổ.", highlight: true },
@@ -1278,7 +1193,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "CHEFCHAOUEN – TANGIER ⛴ PHÀ VƯỢT EO BIỂN GIBRALTAR – TARIFA – SEVILLE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Seville",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Dạo bước chụp ảnh mê đắm giữa những con ngõ xanh biếc của Medina Chefchaouen.", highlight: true },
           { desc: "10:00 Đến cảng Tangier, lên chuyến phà (ferries) vượt qua Eo biển Gibraltar sang Tarifa (Tây Ban Nha) – khoảnh khắc giao thoa kỳ diệu giữa Châu Phi và Châu Âu.", highlight: true },
@@ -1290,7 +1204,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "SEVILLE – THỦ ĐÔ LISBON (BỒ ĐÀO NHA)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Lisbon",
-        image: "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800&q=80",
         activities: [
           { desc: "Khám phá Quảng trường Plaza de España lộng lẫy và Nhà thờ Seville lớn nhất thế giới cùng tháp chuông Giralda.", highlight: true },
           { desc: "Khởi hành đi Lisbon – thủ đô duyên dáng của Bồ Đào Nha tọa lạc bên bờ Đại Tây Dương bao la.", highlight: true }
@@ -1301,7 +1214,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "LISBON – MŨI CABO DA ROCA (ĐIỂM CỰC TÂY CHÂU ÂU) – THÁP BELEM",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Lisbon",
-        image: "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800&q=80",
         activities: [
           { desc: "Đến Cabo da Roca – điểm cực tây của toàn lục địa Châu Âu, nơi khắc ghi câu nói huyền thoại: 'Nơi trái đất kết thúc và biển bắt đầu'.", highlight: true },
           { desc: "Chụp ảnh Tháp Belem huy hoàng bên bờ sông Tagus và Đài kỷ niệm thám hiểm Discovery Monument.", highlight: true },
@@ -1313,7 +1225,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "LISBON – DI SẢN THẾ GIỚI CACERES (TÂY BAN NHA)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Caceres",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Quay trở lại đất nước Tây Ban Nha đến thành phố cổ Caceres được UNESCO công nhận.", highlight: true },
           { desc: "Bách bộ qua những con phố lát đá thời Trung Cổ, tường thành La Mã và Nhà thờ Catedral de Caceres thế kỷ 16." }
@@ -1324,7 +1235,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "CACERES – CỐ ĐÔ TOLEDO 2000 NĂM – THỦ ĐÔ MADRID",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Madrid",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Đến Toledo – 'trái tim và linh hồn của Tây Ban Nha' với hơn 2.000 năm lịch sử kiệt xuất.", highlight: true },
           { desc: "Chiêm ngưỡng Nhà thờ chính tòa Toledo đỉnh cao kiến trúc Gothic Tây Ban Nha.", highlight: true },
@@ -1336,7 +1246,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "MADRID – CUNG ĐIỆN HOÀNG GIA ROYAL PALACE – ZARAGOZA",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Zaragoza",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Tham quan Cung điện Hoàng gia Royal Palace (có vé vào trong) – một trong những cung điện hoàng gia lớn và tráng lệ nhất Châu Âu.", highlight: true },
           { desc: "Chụp ảnh tại Cổng Puerta de Alcala kiêu hãnh." },
@@ -1348,7 +1257,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "ZARAGOZA – BARCELONA – MUA SẮM EL CORTE INGLÉS – SHOW FLAMENCO",
         meals: "Ăn sáng, trưa, tối kèm Show Flamenco",
         hotel: "Khách sạn 4 sao Barcelona",
-        image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
         activities: [
           { desc: "Viếng Vương Cung Thánh Đường Đức Mẹ Pilar đầu tiên trong lịch sử Công giáo.", highlight: true },
           { desc: "Đến Barcelona – thành phố quyến rũ nhất Địa Trung Hải. Tự do mua sắm hàng hiệu tại trung tâm El Corte Inglés.", highlight: true },
@@ -1437,12 +1345,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     departure: "15/8, 19/9, 17/10, 14/11/2026",
     isFeatured: true,
     pdfFile: "LANG MAN SONG DANUBE MOT KIET TAC DONG AU 10N9D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
-      "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800&q=80",
-      "https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?w=800&q=80",
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines 4★ (Chuyến bay thẳng trực tiếp)",
       outbound: "VN 33 SGN – MUC 23:35 – 06:40+ (Tân Sơn Nhất – Munich Đức)",
@@ -1471,7 +1373,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "MUNICH – CESKY KRUMLOV (CỘNG HÒA SÉC)",
         meals: "Ăn trưa, tối",
         hotel: "Khách sạn 4 sao Cesky Krumlov",
-        image: "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800&q=80",
         activities: [
           { desc: "06:40 Hạ cánh tại sân bay Munich, làm thủ tục nhập cảnh." },
           { desc: "Tham quan Nhà thờ Frauenkirche biểu tượng vượt thời gian của Munich với cặp tháp đôi 99m.", highlight: true },
@@ -1484,7 +1385,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "CESKY KRUMLOV – THỦ ĐÔ PRAGUE (THÀNH PHỐ TRĂM THÁP VÀNG)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Prague",
-        image: "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800&q=80",
         activities: [
           { desc: "Chụp ảnh bên ngoài Lâu đài Český Krumlov uy nghi trên ngọn đồi uốn lượn theo dòng sông Vltava.", highlight: true },
           { desc: "Khởi hành đi Prague (Praha) – thủ đô cổ kính còn nguyên vẹn nhất Châu Âu.", highlight: true },
@@ -1498,7 +1398,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "PRAGUE – BRATISLAVA (THỦ ĐÔ SLOVAKIA)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Bratislava",
-        image: "https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Bratislava (328km) – thủ đô xinh đẹp của Slovakia giáp ranh 3 quốc gia.", highlight: true },
           { desc: "Chụp ảnh Lâu đài Bratislava tọa lạc trên ngọn đồi cao nhìn trọn vẹn thành phố và dòng sông Danube." },
@@ -1510,7 +1409,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "BRATISLAVA – BUDAPEST (PARIS CỦA ĐÔNG ÂU)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Budapest",
-        image: "https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Budapest (200km) – thủ đô Hungary, được mệnh danh là 'Paris của Đông Âu'.", highlight: true },
           { desc: "Chiêm ngưỡng Tòa nhà Quốc hội Hungary (Parliament Building) nguy nga tráng lệ bậc nhất Châu Âu bên bờ sông.", highlight: true },
@@ -1522,7 +1420,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "DU THUYỀN SÔNG DANUBE – CỐ ĐÔ VIENNA (ÁO)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Vienna",
-        image: "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800&q=80",
         activities: [
           { desc: "Trải nghiệm Du thuyền ngắm cảnh sông Danube – ngắm nhìn toàn cảnh thành phố Budapest hai bên bờ sông lung linh thanh bình.", highlight: true },
           { desc: "Khởi hành đến Vienna – cái nôi của âm nhạc cổ điển Châu Âu quê hương của Mozart, Beethoven, Haydn.", highlight: true },
@@ -1535,7 +1432,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "VIENNA – LÀNG CỔ HALLSTATT BÊN HỒ ĐẸP NHẤT THẾ GIỚI – SALZBURG",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Salzburg",
-        image: "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=1000&q=85",
         activities: [
           { desc: "Đến Hallstatt – thị trấn bên hồ đẹp nhất hành tinh, Di sản Thế giới UNESCO.", highlight: true },
           { desc: "Dạo bước quảng trường Marktplatz với những ngôi nhà gỗ phủ đầy hoa nép mình bên dãy Alps soi bóng mặt hồ ngọc bích.", highlight: true },
@@ -1548,7 +1444,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "SALZBURG – MUNICH (ĐỨC) – QUẢNG TRƯỜNG MARIENPLATZ",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Munich",
-        image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
         activities: [
           { desc: "Khởi hành về lại thành phố Munich (Đức). Chụp ảnh lưu niệm bên ngoài trụ sở CLB bóng đá Bayern Munich danh giá.", highlight: true },
           { desc: "Quảng trường trung tâm Marienplatz náo nhiệt, thưởng thức màn trình diễn chuông chùm Glockenspiel ngân nga và các vũ công máy.", highlight: true },
@@ -1640,12 +1535,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     departure: "15/10/2026",
     isFeatured: true,
     pdfFile: "HANH TRINH TAY AU PHAP - THUY SY - Y - VATICAN 10N9D.pdf",
-    galleryImages: [
-      parisSunnyImg,
-      "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&q=80",
-      "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800&q=80",
-      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Turkish Airlines 5★",
       outbound: "TK 163 SGN – IST 22:15 – 05:30 // TK 1823 IST – CDG 10:10 – 12:50 (TP.HCM – Istanbul – Paris)",
@@ -1671,7 +1560,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "PARIS – CITY TOUR KINH ĐÔ ÁNH SÁNG – DU THUYỀN SÔNG SEINE",
         meals: "Ăn tối",
         hotel: "Khách sạn 4 sao Paris",
-        image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
         activities: [
           { desc: "12:50 Đến sân bay Paris CDG. Xe đưa đoàn vào trung tâm Paris tham quan Đại lộ Champs-Élysées rực rỡ.", highlight: true },
           { desc: "Chiêm ngưỡng Khải Hoàn Môn (Arc De Triomphe), Quảng trường Concorde và chụp ảnh Tháp Eiffel biểu tượng nước Pháp.", highlight: true },
@@ -1684,7 +1572,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "PARIS – LÀNG CỔ COLMAR ('TIỂU VENICE NƯỚC PHÁP')",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Colmar / Mulhouse",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Colmar – thành phố cổ tích nằm ở vùng Alsace, được ví như 'tiểu Venice' trong lòng nước Pháp.", highlight: true },
           { desc: "Dạo bước khu phố cổ tích Little Venice bên dòng sông Lauch với những ngôi nhà gỗ rực rỡ sắc màu hoa nở ven bờ nước.", highlight: true }
@@ -1695,7 +1582,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "COLMAR – THỤY SĨ: HỒ BRIENZ ('HẠ CÁNH NƠI ANH') – ISELTWALD – LUCERNE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Lucerne",
-        image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&q=80",
         activities: [
           { desc: "Di chuyển đến thị trấn Interlaken (Thụy Sĩ). Lên du thuyền khám phá Hồ Brienz – 'viên ngọc lam' đốn tim trong bộ phim đình đám 'Hạ Cánh Nơi Anh'.", highlight: true },
           { desc: "Dạo bước làng Iseltwald yên bình bên bến tàu bối cảnh đàn piano lãng mạn của đại úy Ri Jeong Hyeok.", highlight: true },
@@ -1707,7 +1593,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "LUCERNE – TÀU HỎA ALPS ĐẾN LÀNG ENGELBERG – ĐỈNH TITLIS – MILAN (Ý)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Milan",
-        image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&q=80",
         activities: [
           { desc: "Trải nghiệm đi tàu hỏa ngắm cảnh thiên thần dãy núi Alps đến làng tuyết Engelberg thanh bình.", highlight: true },
           { desc: "Ngắm đỉnh núi tuyết Titlis hùng vĩ quanh năm tuyết phủ ở độ cao trên 3.200m.", highlight: true },
@@ -1719,7 +1604,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "MILAN – THÀNH PHỐ KÊNH ĐÀO VENICE LÃNG MẠN",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Venice Mestre",
-        image: "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800&q=80",
         activities: [
           { desc: "Khởi hành đến Venice (270km). Đi thuyền riêng ra Đảo Venice tận hưởng vẻ đẹp quyến rũ trên sông nước.", highlight: true },
           { desc: "Viếng Nhà thờ thánh San Marco kiến trúc Byzantine, bước qua Cầu Than Thở huyền thoại.", highlight: true },
@@ -1731,7 +1615,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "VENICE – THÁP NGHIÊNG PISA – CÁI NÔI PHỤC HƯNG FLORENCE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Florence",
-        image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80",
         activities: [
           { desc: "Đến Pisa, chụp ảnh Tháp nghiêng Pisa kỳ quan kiến trúc thế giới và Quảng trường Mầu Nhiệm Piazza del Duomo.", highlight: true },
           { desc: "Di chuyển đến Florence – 'cái nôi của phong trào Phục Hưng'. Tham quan Nhà thờ chính tòa Duomo Florence với mái vòm khổng lồ của Brunelleschi.", highlight: true },
@@ -1743,7 +1626,6 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
         title: "FLORENCE – THỦ ĐÔ ROME – ĐẤU TRƯỜNG COLOSSEUM – ĐÀI PHUN NƯỚC TREVI",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 4 sao Rome",
-        image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Rome (275km) – thành phố Vĩnh Hằng.", highlight: true },
           { desc: "Chiêm ngưỡng Đấu trường La Mã Colosseum vĩ đại của các võ sĩ giác đấu thời cổ đại.", highlight: true },
@@ -1838,12 +1720,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     departure: "Tháng 11 (13, 25) & Tháng 12 (06, 23)",
     isFeatured: true,
     pdfFile: "TRAI NGHIEM NET DEP HAI BO NUOC MY 11N10D.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=1000&q=85", // Tượng Nữ Thần Tự Do
-      "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=800&q=80",  // Điện Capitol Washington D.C
-      "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&q=80", // Grand Canyon
-      "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&q=80"  // Cầu Cổng Vàng Golden Gate
-    ],
     flightInfo: {
       airline: "Eva Air 5★ (Transit Đài Loan)",
       outbound: "TP.HCM – Đài Bắc (TPE) – New York (JFK) cùng Eva Air 5 sao",
@@ -1872,7 +1748,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "NEW YORK CITY TOUR – TƯỢNG NỮ THẦN TỰ DO – WALL STREET – TIMES SQUARE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Holiday Inn Newark hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800&q=80",
         activities: [
           { desc: "Du thuyền ra Đảo Liberty chiêm ngưỡng Tượng Nữ Thần Tự Do – biểu tượng tự do, dân chủ và hy vọng của Hợp Chủng Quốc Hoa Kỳ.", highlight: true },
           { desc: "Thăm Điểm 0 (Ground Zero) – nơi tưởng niệm Trung tâm Thương mại Thế giới sau sự kiện 11/9.", highlight: true },
@@ -1885,7 +1760,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "NEW YORK – PHILADELPHIA – THỦ ĐÔ WASHINGTON D.C",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Hilton Gaithersburgs hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi cố đô Philadelphia. Tham quan Quả Chuông Tự Do (Liberty Bell) giống lên tiếng chuông độc lập của nước Mỹ.", highlight: true },
           { desc: "Chụp ảnh Dinh Độc Lập (Independence Hall) nơi ký bản Tuyên ngôn Độc lập Hoa Kỳ.", highlight: true },
@@ -1897,7 +1771,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "WASHINGTON D.C – NHÀ TRẮNG – BẢO TÀNG LỊCH SỬ TỰ NHIÊN ✈ LAS VEGAS",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Excalibur Hotel Las Vegas hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=800&q=80",
         activities: [
           { desc: "Chụp ảnh bên ngoài Nhà Trắng (White House) – nơi làm việc của Tổng thống Hoa Kỳ.", highlight: true },
           { desc: "Viếng Nhà tưởng niệm Lincoln và Nhà tưởng niệm Jefferson.", highlight: true },
@@ -1910,7 +1783,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LAS VEGAS – ĐẬP THỦY ĐIỆN HOOVER DAM – ĐẠI VỰC GRAND CANYON",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Excalibur Hotel Las Vegas",
-        image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&q=80",
         activities: [
           { desc: "Chiêm ngưỡng Đập thủy điện Hoover Dam đồ sộ nối liền 3 bang Nevada, Arizona và California.", highlight: true },
           { desc: "Chinh phục Đại vực Grand Canyon – đệ nhất kỳ quan thiên nhiên thế giới với hẻm núi sa thạch đa sắc màu và con sông Colorado xanh ngọc uốn lượn.", highlight: true },
@@ -1922,7 +1794,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LAS VEGAS – HOANG MẠC MOJAVE – ROUTE 66 – QUẬN CAM LITTLE SAIGON",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Huntington Beach deluxe rooms hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80",
         activities: [
           { desc: "Băng qua hoang mạc Mojave trên con đường huyền thoại Route 66 ('Đường Mẹ' của nước Mỹ).", highlight: true },
           { desc: "Mua sắm hàng hiệu giá gốc tại Barstows Outlets (Coach, CK, Michael Kors, Nike...).", highlight: true },
@@ -1934,7 +1805,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LOS ANGELES – HOLLYWOOD – BEVERLY HILLS – PHIM TRƯỜNG UNIVERSAL",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Huntington Beach deluxe rooms",
-        image: "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=800&q=80",
         activities: [
           { desc: "Dạo bước trên Đại lộ danh vọng Hollywood Walk of Fame với hơn 2.600 ngôi sao tên tuổi.", highlight: true },
           { desc: "Rạp Chinese Mann nơi in dấu vân tay của các minh tinh điện ảnh, ngắm khu biệt thự nhà giàu Beverly Hills.", highlight: true },
@@ -1946,7 +1816,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LOS ANGELES – LÀNG CỔ TÍCH SOLVANG – THÀNH PHỐ SAN JOSE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3-4 sao San Jose",
-        image: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Solvang – ngôi làng Đan Mạch cổ kính độc đáo giữa lòng nước Mỹ với cối xay gió và tiệm bánh ngọt châu Âu.", highlight: true },
           { desc: "Tiếp tục di chuyển đến San Jose – thung lũng công nghệ và là thành phố đông người Việt sinh sống nhất Hoa Kỳ." }
@@ -2042,12 +1911,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     departure: "12/11/2026",
     isFeatured: true,
     pdfFile: "TRAI NGHIEM VE DEP BO DONG NUOC MY 7N6D.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=1000&q=85", // Điện Capitol Washington
-      "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800&q=80", // Nữ Thần Tự Do
-      "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80", // Times Square New York
-      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80"  // Washington Monument
-    ],
     flightInfo: {
       airline: "Emirates Airlines 5★",
       outbound: "TP.HCM – New York (JFK) cùng Emirates 5 sao",
@@ -2072,7 +1935,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "NEW YORK – TIMES SQUARE – ĐẠI LỘ SỐ 5",
         meals: "Ăn trưa, tối",
         hotel: "DoubleTree by Hilton Fort Lee hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80",
         activities: [
           { desc: "Đến New York làm thủ tục nhập cảnh Hoa Kỳ. Xe đón đoàn đi ăn trưa và tham quan." },
           { desc: "Quảng trường Thời Đại (Times Square) náo nhiệt rực rỡ với hàng triệu bảng đèn neon.", highlight: true },
@@ -2084,7 +1946,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "NEW YORK CITY TOUR – TƯỢNG NỮ THẦN TỰ DO – WALL STREET",
         meals: "Ăn sáng, trưa, tối",
         hotel: "DoubleTree by Hilton Fort Lee",
-        image: "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800&q=80",
         activities: [
           { desc: "Lên thuyền ngắm Tượng Nữ Thần Tự Do sừng sững trên vịnh Hudson.", highlight: true },
           { desc: "Tham quan Trụ sở Liên Hiệp Quốc, Đài tưởng niệm Ground Zero 11/9.", highlight: true },
@@ -2096,7 +1957,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "NEW YORK – PHILADELPHIA – MUA SẮM DELAWARE – WASHINGTON D.C",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Sheraton Alexandria Old Town hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Philadelphia. Chiêm ngưỡng Chuông Tự Do (Liberty Bell) và Dinh Độc Lập (Independence Hall).", highlight: true },
           { desc: "Dừng chân thỏa sức mua sắm tại Christiana Mall bang Delaware – 1 trong 5 bang miễn thuế tuyệt đối của Mỹ.", highlight: true },
@@ -2108,7 +1968,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "WASHINGTON D.C – NHÀ TRẮNG – ĐIỆN CAPITOL – TIỆC TỐI THÂN MẬT",
         meals: "Ăn sáng, trưa, tiệc tối liên hoan",
         hotel: "Sheraton Alexandria Old Town",
-        image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80",
         activities: [
           { desc: "Chụp hình bên ngoài Nhà Trắng (White House), Điện Capitol và Đài tưởng niệm Washington.", highlight: true },
           { desc: "Viếng Nhà tưởng niệm Lincoln và Jefferson, chiêm ngưỡng các bộ sưu tập quý giá tại Bảo tàng Lịch sử Tự Nhiên Smithsonian.", highlight: true },
@@ -2194,12 +2053,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     departure: "Tháng 11 (01, 22) & Tháng 12 (11, 27)",
     isFeatured: true,
     pdfFile: "DU LICH BO TAY HOA KY 8N7D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg", // Horseshoe Bend Grand Canyon
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80", // Monument Valley
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80", // Horseshoe Bend
-      "https://images.unsplash.com/photo-1546412414-e1885259563a?w=800&q=80"  // San Diego USS Midway
-    ],
     flightInfo: {
       airline: "Starlux Airlines 5★ / Eva Air",
       outbound: "TP.HCM – Phoenix (PHX) máy bay hiện đại thân rộng",
@@ -2226,7 +2079,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "PHOENIX CITY TOUR – THỊ TRẤN PAGE – HORSESHOE BEND (MÓNG NGỰA)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Holiday Inn Express & Suites Page",
-        image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
         activities: [
           { desc: "Tham quan Vườn thực vật sa mạc Desert Botanical Garden với hơn 50.000 loài thực vật sa mạc và xương rồng khổng lồ.", highlight: true },
           { desc: "Chiêm ngưỡng Tòa nhà Nghị viện Arizona State Capitol kiến trúc Tân cổ điển mái dát đồng.", highlight: true },
@@ -2238,7 +2090,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "HẺM NÚI LINH DƯƠNG (ANTELOPE CANYON) – THUNG LŨNG MONUMENT VALLEY",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Holiday Inn Express & Suites Page",
-        image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&q=80",
         activities: [
           { desc: "Khám phá Hẻm núi Linh Dương (Antelope Canyon) – tuyệt tác thiên nhiên sa mạc huyền bí với những dải ánh sáng kỳ ảo xuyên qua khe núi sa thạch.", highlight: true },
           { desc: "Thăm Thung lũng Monument Valley – xứ sở của những ngọn tháp đá sa thạch đỏ rực đứng sừng sững giữa trời xanh, bối cảnh kinh điển của phim miền Tây Hollywood.", highlight: true }
@@ -2249,7 +2100,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "PAGE – VƯỜN ĐỊA ĐÀNG ZION NATIONAL PARK – KHE NÚI THE NARROWS – LAS VEGAS",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Excalibur Hotel Las Vegas",
-        image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&q=80",
         activities: [
           { desc: "Đến Công viên Quốc gia Zion (bang Utah) – một trong 'Tam đại mỹ cảnh' của bờ Tây nước Mỹ mang ý nghĩa 'vườn địa đàng'.", highlight: true },
           { desc: "Bách bộ trên cung đường Riverside Walk dọc sông Trinh Nữ chiêm ngưỡng vách đá dựng đứng sừng sững kỳ ảo.", highlight: true },
@@ -2261,7 +2111,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LAS VEGAS – ĐÁ BẢY MÀU SEVEN MAGIC – ROUTE 66 – QUẬN CAM LITTLE SAIGON",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Best Western Plus Los Angeles",
-        image: "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80",
         activities: [
           { desc: "Chụp ảnh tại Biển hiệu nổi tiếng 'Welcome to Fabulous Las Vegas'.", highlight: true },
           { desc: "Chiêm ngưỡng công trình nghệ thuật đá bảy màu Seven Magic Mountains giữa hoang mạc Mojave trên con đường Route 66 huyền thoại.", highlight: true },
@@ -2273,7 +2122,6 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
         title: "LOS ANGELES – SAN DIEGO – CHIẾN HẠM USS MIDWAY – VỊNH LA JOLLA COVE",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Best Western Plus Los Angeles",
-        image: "https://images.unsplash.com/photo-1546412414-e1885259563a?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi San Diego – thành phố biển đáng sống nhất nước Mỹ.", highlight: true },
           { desc: "Chụp ảnh trước Hàng không mẫu hạm huyền thoại USS Midway và Tượng Nụ Hôn Hòa Bình nổi tiếng.", highlight: true },
@@ -2371,12 +2219,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "XU SO CHUA VANG THAI LAN BANGKOK PATTAYA 5N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80",
-      "https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=800&q=80",
-      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vé máy bay đoàn khứ hồi SGN – BKK – SGN",
       outbound: "Chuyến bay thẳng Tân Sơn Nhất (SGN) – Bangkok (BKK)",
@@ -2515,12 +2357,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành định kỳ hàng tháng",
     isFeatured: true,
     pdfFile: "DU LICH KHAM PHA PHUKET PHI PHI 4N3D EVG-THT.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=1000&q=85",
-      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80",
-      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 621 SGN – HKT 16:00 – 17:50 (Tân Sơn Nhất – Phuket)",
@@ -2650,12 +2486,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành Thứ 5 hàng tuần",
     isFeatured: true,
     pdfFile: "XU SO CHUA THAP CAMPUCHIA SIEM REAP PHNOM PENH 4N3D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
-      "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80",
-      "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80",
-      "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Xe du lịch đời mới cao cấp (Cửa khẩu quốc tế Mộc Bài)",
       outbound: "Xe đón tại TP.HCM 04:00 sáng – Cửa khẩu Mộc Bài – Siem Reap",
@@ -2789,12 +2619,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "KHAM PHA DAI DUONG PHILIPPINES CEBU OSLOB MOALBOAL 4N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=1000&q=85",
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "https://images.unsplash.com/photo-1584824486509-112e4181ff6b?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air / Cebu Pacific",
       outbound: "VJ 1892 SGN – CEB 22:00 – 02:00+ (Tân Sơn Nhất – Mactan Cebu)",
@@ -2927,12 +2751,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "KHAM PHA BALI VUOT THAC D TUKAD CLUB 4N3D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Broken_Bay%2C_Nusa_Penida.jpg/960px-Broken_Bay%2C_Nusa_Penida.jpg",
-      "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80",
-      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&q=80",
-      "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 641 SGN – DPS 10:10 – 15:00 (Tân Sơn Nhất – Bali Ngurah Rai)",
@@ -3065,12 +2883,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "DU LICH LAO VIENG CHAN LUANG PRABANG VANG VIENG 5N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
-      "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80",
-      "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80",
-      "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air & Tàu cao tốc",
       outbound: "VJ 1831 SGN – VTE 16:00 – 17:45 (Tân Sơn Nhất – Sân bay Wattay Viêng Chăn)",
@@ -3216,12 +3028,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "DU LICH MALAYSIA SINGAPORE 5N4D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
-      "https://images.unsplash.com/photo-1565967511849-76a60a516170?w=800&q=80",
-      "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?w=800&q=80",
-      "https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800&q=80"
-    ],
     flightInfo: {
       airline: "VietJet Air",
       outbound: "VJ 825 SGN – KUL 09:40 – 12:45 (Tân Sơn Nhất – Kuala Lumpur)",
@@ -3367,12 +3173,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "DU LICH KHAM PHA SINGAPORE 3N2D EVG-THT.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
-      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&q=80",
-      "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?w=800&q=80",
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng)",
       outbound: "VJ 811 SGN – SIN 08:50 – 12:05 (Tân Sơn Nhất – Changi Singapore)",
@@ -3497,12 +3297,6 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "BAC KINH HANG CHAU O TRAN THUONG HAI 7N6D EVG-THT.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1000&q=85",
-      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80",
-      "https://images.unsplash.com/photo-1538428494232-9c0d8a3ab403?w=800&q=80",
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 516 SGN – PEK 00:45 – 06:30 (Tân Sơn Nhất – Bắc Kinh)",
@@ -3675,12 +3469,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành Thứ 3 & Thứ 6 hàng tuần (Tháng 11, 12)",
     isFeatured: true,
     pdfFile: "EV - TH ĐẦU ĐÔNG BUSAN - SEOUL.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg",
-      "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
-      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
-      "https://images.unsplash.com/photo-1583037189850-1921ae7c6c22?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietnam Airlines 4★ (Hàng không Quốc gia)",
       outbound: "VN 422 SGN – PUS 00:35 – 07:00 (TP.HCM – Sân bay Gimhae Busan)",
@@ -3699,7 +3487,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ BUSAN (Ăn nhẹ trên máy bay)",
         meals: "Ăn nhẹ và nghỉ đêm trên chuyến bay",
         hotel: "Nghỉ đêm trên máy bay Vietnam Airlines",
-        image: "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
         activities: [
           { desc: "21:30 Quý khách tập trung tại Ga quốc tế, Sân bay Tân Sơn Nhất. Trưởng đoàn Én Việt đón quý khách, làm thủ tục check-in đáp chuyến bay VN 422 đi Busan – thành phố cảng lớn nhất Hàn Quốc." },
           { desc: "Quý khách nghỉ đêm, dùng bữa ăn nhẹ và thư giãn trên máy bay Vietnam Airlines thân rộng hiện đại.", highlight: true }
@@ -3710,7 +3497,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "BUSAN – LÀNG GAMCHEON – CHÙA HAEDONG YONGGUNGSA – TÀU BLUE LINE PARK",
         meals: "Ăn sáng, trưa, tối (Thịt nướng Samgyeopsal)",
         hotel: "Khách sạn 3-4 sao trung tâm Busan",
-        image: "https://images.unsplash.com/photo-1583037189850-1921ae7c6c22?w=800&q=80",
         activities: [
           { desc: "07:00 Đến sân bay quốc tế Gimhae (Busan), đoàn làm thủ tục nhập cảnh Hàn Quốc. Xe và hướng dẫn viên địa phương đón đoàn đi dùng bữa sáng với món Canh thịt hầm Dwaeji Gukbap trứ danh Busan." },
           { desc: "Tham quan Làng bích họa Gamcheon (Gamcheon Culture Village) – được ví như 'Santorini của Hàn Quốc' với hàng trăm ngôi nhà bậc thang rực rỡ sắc màu và bức tượng Hoàng Tử Bé nhìn ra biển.", highlight: true },
@@ -3725,7 +3511,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "BUSAN – DAEGU – THỦ ĐÔ SEOUL – THÁP N SEOUL",
         meals: "Ăn sáng, trưa, tối (Gà hầm sâm Samgyetang)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
         activities: [
           { desc: "Đoàn dùng điểm tâm sáng, làm thủ tục trả phòng. Khởi hành đi thành phố Daegu – cố đô văn hóa miền Nam xứ sở Kim Chi." },
           { desc: "Trải nghiệm hành trình di chuyển hiện đại tiến về Thủ đô Seoul sầm uất." },
@@ -3739,7 +3524,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – ĐẢO NAMI THƠ MỘNG – LÀM KIM CHI & MẶC HANBOK",
         meals: "Ăn sáng, trưa, tối (Gà nướng Nami)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
         activities: [
           { desc: "Dùng bữa sáng buffet tại khách sạn. Đoàn khởi hành đi tham quan Đảo Nami (Nami Island) – hòn đảo lãng mạn hình bán nguyệt, nổi tiếng khắp châu Á qua bộ phim kinh điển 'Bản Tình Ca Mùa Đông'.", highlight: true },
           { desc: "Tản bộ dưới hai hàng cây ngân hạnh và tùng bách thẳng tắp, hít thở không khí đầu đông trong lành và chụp ảnh bên bức tượng đồng của hai diễn viên chính Bae Yong Joon & Choi Ji Woo.", highlight: true },
@@ -3753,7 +3537,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – KHU PHỐ MYEONGDONG",
         meals: "Ăn sáng, trưa, tối (Lẩu Shabu Shabu)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
         activities: [
           { desc: "Đoàn dùng điểm tâm sáng. Khởi hành tham quan Cung điện Gyeongbokgung (Cảnh Phúc Cung) – cung điện hoàng gia lớn nhất và tráng lệ nhất triều đại Joseon.", highlight: true },
           { desc: "Tham quan Bảo tàng Dân gian Quốc gia (National Folk Museum) và chụp ảnh lưu niệm bên ngoài Nhà Xanh (Cheongwadae – Dinh Tổng Thống Hàn Quốc)." },
@@ -3840,12 +3623,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành Thứ 5 & Thứ 7 hàng tuần (Mùa Thu Tháng 9, 10, 11)",
     isFeatured: true,
     pdfFile: "EV - TH MÙA THU HÀN QUỐC SEOUL - NAMI.pdf",
-    galleryImages: [
-      namiAutumnImg,
-      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
-      "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
-      "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air 4★ (Chuyến bay thẳng tiện nghi)",
       outbound: "VJ 862 SGN – ICN 02:35 – 09:40 (Tân Sơn Nhất – Incheon Seoul)",
@@ -3864,7 +3641,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ INCHEON SEOUL (Nghỉ đêm trên máy bay)",
         meals: "Nghỉ đêm trên máy bay",
         hotel: "Nghỉ đêm trên chuyến bay Vietjet Air",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
         activities: [
           { desc: "23:30 Quý khách có mặt tại Cột số 10 Ga đi Quốc tế, Sân bay Tân Sơn Nhất. Trưởng đoàn Én Việt đón quý khách, làm thủ tục check-in chuyến bay VJ 862 khởi hành đi Hàn Quốc lúc 02:35." },
           { desc: "Quý khách nghỉ ngơi thư giãn trên chuyến bay qua đêm đến với xứ sở Kim Chi.", highlight: true }
@@ -3875,7 +3651,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "INCHEON – SEOUL – CÔNG VIÊN BẦU TRỜI HANEUL – THÁP N SEOUL",
         meals: "Ăn sáng nhẹ, Ăn trưa (Gà hầm sâm), Ăn tối (Thịt nướng)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80",
         activities: [
           { desc: "09:40 Đoàn hạ cánh tại Sân bay quốc tế Incheon, hoàn tất thủ tục nhập cảnh và lấy hành lý. Xe và HDV địa phương đón chào đoàn." },
           { desc: "Thưởng thức bữa trưa bồi bổ sức khỏe với món Gà hầm sâm Samgyetang – nét tinh hoa ẩm thực dưỡng sinh xứ Hàn.", highlight: true },
@@ -3889,7 +3664,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – ĐẢO NAMI MÙA THU VÀNG – LÀNG CỔ BUKCHON HANOK",
         meals: "Ăn sáng, trưa (Gà nướng Nami), tối (Lẩu nấm Shabu Shabu)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
         activities: [
           { desc: "Đoàn dùng điểm tâm buffet tại khách sạn. Khởi hành đi Đảo Nami (Nami Island) – thiên đường tình yêu mùa thu đẹp nhất xứ Kim Chi.", highlight: true },
           { desc: "Dạo bước trên con đường ngân hạnh vàng óng ả và hàng cây phong lá đỏ rực rỡ, cảm nhận làn gió thu mát lành như trong bộ phim 'Bản Tình Ca Mùa Đông'.", highlight: true },
@@ -3903,7 +3677,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – LÀM KIM CHI & HANBOK",
         meals: "Ăn sáng, trưa (Cá nướng), tối (Canh sườn bò Galbitang)",
         hotel: "Khách sạn 3-4 sao thủ đô Seoul",
-        image: "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
         activities: [
           { desc: "Sau bữa sáng, đoàn tham quan Cung điện Hoàng gia Gyeongbokgung (Cảnh Phúc Cung) – cung điện cổ kính và quy mô nhất Hàn Quốc.", highlight: true },
           { desc: "Chụp ảnh lưu niệm bên ngoài Nhà Xanh Cheongwadae (Dinh Tổng Thống Hàn Quốc) uy nghiêm dưới chân núi Bukak." },
@@ -3990,12 +3763,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành Thứ 4 & Thứ 6 hàng tuần",
     isFeatured: true,
     pdfFile: "EVG - THT EVERLAND SEOUL NAMI.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
-      "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
-      "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
-      "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air 4★ (Hãng bay năng động, giờ bay đẹp)",
       outbound: "VJ 862 SGN – ICN 02:35 – 09:40 (Tân Sơn Nhất – Incheon Seoul)",
@@ -4012,7 +3779,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ THỦ ĐÔ SEOUL (Nghỉ đêm trên máy bay)",
         meals: "Nghỉ đêm và ăn nhẹ trên máy bay",
         hotel: "Nghỉ đêm trên chuyến bay Vietjet Air",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
         activities: [
           { desc: "23:00 Quý khách tập trung tại Ga quốc tế Sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt đón tiếp, làm thủ tục xuất cảnh và check-in chuyến bay đi Seoul." },
           { desc: "Quý khách nghỉ ngơi thư giãn trên máy bay qua đêm.", highlight: true }
@@ -4023,7 +3789,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "INCHEON – THỦ ĐÔ SEOUL – ĐẢO NAMI THƠ MỘNG",
         meals: "Ăn sáng nhẹ, trưa (Gà nướng Nami), tối (Lẩu nấm)",
         hotel: "Khách sạn 3-4 sao trung tâm Seoul",
-        image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
         activities: [
           { desc: "09:40 Đến sân bay quốc tế Incheon. Xe và HDV địa phương đón đoàn đi dùng bữa sáng nhẹ." },
           { desc: "Đoàn khởi hành đi tham quan Đảo Nami (Nami Island) – biểu tượng lãng mạn của du lịch Hàn Quốc với những hàng cây ngân hạnh rợp bóng mát.", highlight: true },
@@ -4037,7 +3802,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – ĐẠI CÔNG VIÊN GIẢI TRÍ EVERLAND – CHỢ ĐÊM DONGDAEMUN",
         meals: "Ăn sáng, trưa (Thịt nướng Samgyeopsal), tối (Canh kim chi)",
         hotel: "Khách sạn 3-4 sao trung tâm Seoul",
-        image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
         activities: [
           { desc: "Đoàn dùng bữa sáng buffet tại khách sạn. Khởi hành đến Công viên giải trí Everland – một trong 10 công viên giải trí ngoài trời lớn nhất thế giới.", highlight: true },
           { desc: "Thỏa sức trải nghiệm các trò chơi cảm giác mạnh đỉnh cao như Tàu lượn siêu tốc bằng gỗ T-Express, khám phá Vườn thú hoang dã Safari World ngắm gấu trắng, hổ trắng quý hiếm.", highlight: true },
@@ -4051,7 +3815,6 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
         title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – MẶC HANBOK & LÀM KIM CHI",
         meals: "Ăn sáng, trưa (Gà hầm sâm), tối (Cá nướng truyền thống)",
         hotel: "Khách sạn 3-4 sao trung tâm Seoul",
-        image: "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
         activities: [
           { desc: "Sau bữa sáng, đoàn đến tham quan Cung điện Hoàng gia Cảnh Phúc Cung (Gyeongbokgung) cổ kính với nghệ thuật kiến trúc gỗ tiêu biểu triều đại Joseon.", highlight: true },
           { desc: "Chụp ảnh lưu niệm tại Quảng trường Gwanghwamun và chiêm ngưỡng Nhà Xanh Cheongwadae bề thế dưới chân núi." },
@@ -4153,12 +3916,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Tháng 11: Ngày 04 & 11/11",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI - NAM KINH - Ô TRẤN - HÀNG CHÂU 6N5D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg/960px-Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg",
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
-      "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
-      "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80"
-    ],
     flightInfo: {
       airline: "China Eastern Airlines (Hãng Hàng Không Quốc Tế 4★)",
       outbound: "MU 6024 SGN – PVG 04:30 – 09:30 (Tân Sơn Nhất – Phố Đông Thượng Hải)",
@@ -4175,7 +3932,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ THƯỢNG HẢI – ĐIỀN TỬ PHƯỜNG – CHÙA NGỌC PHẬT – BẾN THƯỢNG HẢI",
         meals: "Ăn nhẹ trên máy bay, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao trung tâm Thượng Hải",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "01:30 Quý khách tập trung tại Ga quốc tế, Sân bay Tân Sơn Nhất. Trưởng đoàn Én Việt hướng dẫn làm thủ tục đón chuyến bay MU6024 SGN-PVG lúc 04:30 đi Thượng Hải." },
           { desc: "09:30 Đến Thượng Hải – siêu đô thị sầm uất bậc nhất Trung Quốc, nơi giao thoa ấn tượng giữa nét hoài cổ phương Tây và nhịp sống hiện đại tương lai. Xe và HDV địa phương đón đoàn đi tham quan:", highlight: true },
@@ -4190,7 +3946,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THƯỢNG HẢI – FREEDAY (TỰ DO KHÁM PHÁ THEO SỞ THÍCH)",
         meals: "Ăn sáng tại khách sạn",
         hotel: "Khách sạn 4 sao trung tâm Thượng Hải",
-        image: "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80",
         activities: [
           { desc: "Quý khách dùng điểm tâm sáng tại khách sạn. Tự do vui chơi cả ngày tại Thượng Hải không theo lịch trình cố định:", highlight: true },
           { desc: "GỢI Ý OPTION 1: Tham quan Shanghai Disneyland – Công viên giải trí Disneyland lớn nhất châu Á với lâu đài biểu tượng và các trò chơi cảm giác mạnh hoành tráng (chi phí tự túc)." },
@@ -4203,7 +3958,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THƯỢNG HẢI – NAM KINH – DUYỆT GIANG LÂU – PHU TỬ MIẾU – PHỦ TỔNG THỐNG",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao trung tâm Nam Kinh",
-        image: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
         activities: [
           { desc: "Ăn sáng và trả phòng khách sạn. Xe đưa đoàn khởi hành đi Cố đô Nam Kinh lịch sử:", highlight: true },
           { desc: "Duyệt Giang Lâu: Tòa lâu đài nguy nga tọa lạc trên đỉnh núi Sư Tử ngay sát sông Dương Tử, mang đậm kiến trúc Hoàng gia thời Minh với tầm nhìn trọn cảnh sông hùng vĩ." },
@@ -4217,7 +3971,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "NAM KINH – Ô TRẤN TÂY SÁCH (NGHỈ ĐÊM KHÁCH SẠN 5 SAO BÊN TRONG Ô TRẤN)",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 5 sao bên trong Ô Trấn Tây Sách",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "Đoàn ăn sáng tại khách sạn, trả phòng. Xe đưa đoàn đến Ô Trấn – Đệ nhất thủy trấn Giang Nam hơn 1.300 năm lịch sử.", highlight: true },
           { desc: "Khám phá Khu Tây Sách Ô Trấn: Nổi tiếng được bảo tồn nguyên vẹn với những cây cầu đá cổ, nhà mái ngói đen rêu phong bên dòng kênh và khung cảnh đèn lồng lung linh huyền ảo về đêm.", highlight: true },
@@ -4307,12 +4060,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành định kỳ thứ 4 & thứ 7 hàng tuần (Tháng 5 - Tháng 12)",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI – VÔ TÍCH – TÔ CHÂU – HÀNG CHÂU 5N4D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg/960px-%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
-      "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng Tân Sơn Nhất – Thượng Hải)",
       outbound: "VJ 3900 SGN – PVG 20:05 – 01:00 (Tân Sơn Nhất – Phố Đông Thượng Hải)",
@@ -4332,7 +4079,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ THƯỢNG HẢI",
         meals: "Ăn tối nhẹ trên máy bay",
         hotel: "Khách sạn 4 sao Thượng Hải",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "Trưởng đoàn đón Quý khách tại sân bay Tân Sơn Nhất để làm thủ tục check-in đáp chuyến bay VJ3900 SGN-PVG (20:05 – 01:00) đi Thượng Hải." },
           { desc: "01:00 Đến sân bay Phố Đông Thượng Hải, đoàn làm thủ tục nhập cảnh. Xe đưa đoàn về khách sạn nhận phòng nghỉ ngơi.", highlight: true }
@@ -4343,7 +4089,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THƯỢNG HẢI – VÔ TÍCH – PHIM TRƯỜNG TAM QUỐC – THÁI HỒ",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao Vô Tích",
-        image: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
         activities: [
           { desc: "Ăn sáng tại khách sạn. Đoàn khởi hành đi thành phố cổ Vô Tích." },
           { desc: "Thành phố điện ảnh Tam Quốc: Phim trường quy mô lớn đầu tiên ở Trung Quốc với hàng trăm đoàn làm phim và cho ra đời hơn 1.000 bộ phim truyền hình mỗi năm, được mệnh danh là 'Hollywood Đông Dương'.", highlight: true },
@@ -4356,7 +4101,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "VÔ TÍCH – TÔ CHÂU – SƯ TỬ LÂM – HÀN SƠN TỰ – HÀNG CHÂU",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao Hàng Châu",
-        image: "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?w=800&q=80",
         activities: [
           { desc: "Ăn sáng tại khách sạn, trả phòng. Khởi hành đi thành phố Tô Châu hoa lệ:" },
           { desc: "Tham quan Sư Tử Lâm – một trong tứ đại danh viên nổi tiếng bậc nhất Tô Châu với nghệ thuật xếp đá kỳ ảo." },
@@ -4370,7 +4114,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "HÀNG CHÂU – DU THUYỀN TÂY HỒ – CỔ TRẤN Ô TRẤN – THƯỢNG HẢI",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao Thượng Hải",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "Đoàn ngồi thuyền tham quan Tây Hồ – di sản văn hóa thế giới UNESCO với phong cảnh nên thơ gắn liền truyền thuyết Lương Sơn Bá – Chúc Anh Đài, Bạch Xà.", highlight: true },
           { desc: "Khám phá Cổ trấn Ô Trấn (Phía Đông): Thủy trấn lớn nhất Trung Quốc với hơn 1.300 năm lịch sử, cầu đá cổ kính và nhà gỗ chạm khắc tinh xảo.", highlight: true },
@@ -4452,12 +4195,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần Tháng 10, 11, 12",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI – Ô TRẤN – HÀNG CHÂU NO SHOPPING 6N5D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
-      "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
-      "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Sun PhuQuoc Airways (9G)",
       outbound: "9G 634 SGN – PVG 23:40 – 04:40 (Tân Sơn Nhất – Thượng Hải)",
@@ -4476,7 +4213,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ THƯỢNG HẢI",
         meals: "Ăn tối nhẹ trên máy bay",
         hotel: "Nghỉ đêm trên chuyến bay",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "21:00 Trưởng đoàn đón Quý khách tại sân bay Tân Sơn Nhất để làm thủ tục đáp chuyến bay 9G634 SGN – PVG (23:40 – 04:40) đi Thượng Hải." },
           { desc: "Đoàn nghỉ ngơi thư giãn trên máy bay.", highlight: true }
@@ -4487,7 +4223,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THƯỢNG HẢI – HÀNG CHÂU – THUYỀN TÂY HỒ – PHỐ THANH HÀ PHƯỜNG",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao Hàng Châu",
-        image: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
         activities: [
           { desc: "04:40 Đáp sân bay Thượng Hải, đoàn làm thủ tục nhập cảnh. Xe đón đoàn di chuyển về thành phố Hàng Châu dùng bữa sáng." },
           { desc: "Ngồi thuyền thưởng ngoạn Tây Hồ – được xem là đẹp và nên thơ nhất trong hơn 36 hồ cùng tên ở Trung Quốc (ngắm Quả Sơn, Đoạn Kiều, Tô Đê, Tam Đàn Ấn Nguyệt).", highlight: true },
@@ -4500,7 +4235,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "HÀNG CHÂU – Ô TRẤN TÂY SÁCH (NGHỈ ĐÊM KHÁCH SẠN 5 SAO Ô TRẤN)",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 5 sao bên trong Ô Trấn",
-        image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
         activities: [
           { desc: "Ăn sáng tại khách sạn, trả phòng. Xe đưa đoàn về Ô Trấn – đệ nhất thủy trấn với hơn 1.300 năm lịch sử.", highlight: true },
           { desc: "Khám phá Ô Trấn (Tây Sách): Cây cầu đá cổ, mái ngói rêu phong, kênh nước trong xanh và nếp sinh hoạt nguyên bản nghìn năm.", highlight: true },
@@ -4513,7 +4247,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "Ô TRẤN – THƯỢNG HẢI – CHÙA PHẬT NGỌC – BẾN THƯỢNG HẢI – PHỐ NAM KINH",
         meals: "Ăn sáng, Ăn trưa, Tối tự túc",
         hotel: "Khách sạn 4 sao Thượng Hải",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "Ăn sáng tại khách sạn, trả phòng. Khởi hành về Thượng Hải tham quan:", highlight: true },
           { desc: "Chùa Phật Ngọc: Ngôi chùa cổ danh tiếng với bức tượng Phật bằng ngọc bích trắng của Miến Điện chạm khắc tỉ mỉ." },
@@ -4527,7 +4260,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THƯỢNG HẢI – LỤC GIA CHỦY – ĐƯỜNG WUKANG – TÀU LOUIS VUITTON",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn gần sân bay Thượng Hải",
-        image: "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80",
         activities: [
           { desc: "Ăn sáng tại khách sạn, trả phòng. Tham quan Lục Gia Chủy – khu bán đảo tài chính với hàng loạt tòa tháp chọc trời tựa như thế giới tương lai.", highlight: true },
           { desc: "Chụp ảnh bên ngoài Tháp truyền hình Đông Phương Minh Châu cao 468m – biểu tượng Thượng Hải." },
@@ -4609,12 +4341,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành Tháng 11: Ngày 05/11",
     isFeatured: true,
     pdfFile: "KHÁM PHÁ XỨ CẢNG THƠM HONGKONG FREEDAY.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Island_Skyline_201108.jpg/960px-Hong_Kong_Island_Skyline_201108.jpg",
-      "https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=800&q=80",
-      "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Cathay Pacific 5★ (Hãng bay quốc tế hàng đầu thế giới)",
       outbound: "CX 766 SGN – HKG 11:35 – 15:20 (Tân Sơn Nhất – Chek Lap Kok)",
@@ -4631,7 +4357,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ HONG KONG – CẦU THANH MÃ – ĐẠI LỘ NGÔI SAO – CHỢ QUÝ BÀ",
         meals: "Ăn trưa trên máy bay, Ăn tối",
         hotel: "Khách sạn 4 sao quốc tế Hong Kong",
-        image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80",
         activities: [
           { desc: "Quý khách tập trung tại Tân Sơn Nhất làm thủ tục đáp chuyến bay CX766 (11:35 – 15:20) của Cathay Pacific đi Hong Kong." },
           { desc: "15:20 Đến sân bay quốc tế Chek Lap Kok, xe đón đoàn đi qua Cầu Thanh Mã – cầu treo đẹp nhất Châu Á và lớn thứ 7 thế giới.", highlight: true },
@@ -4644,7 +4369,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "HONG KONG CITY TOUR – MIẾU HUỲNH ĐẠI TIÊN – CỬU LONG THÀNH TRẠI – NÚI THÁI BÌNH – BUFFET DU THUYỀN",
         meals: "Ăn sáng (Dimsum), Ăn trưa, Ăn tối (Buffet Du Thuyền)",
         hotel: "Khách sạn 4 sao quốc tế Hong Kong",
-        image: "https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=800&q=80",
         activities: [
           { desc: "Đoàn ăn sáng với món Dimsum truyền thống nổi tiếng. Khởi hành viếng Chùa Wong Tai Sin (Miếu Huỳnh Đại Tiên) – chốn tâm linh linh thiêng bậc nhất xứ Cảng Thơm.", highlight: true },
           { desc: "Tham quan phim trường Cửu Long Thành Trại (Twilight of the Warriors) – tái hiện không gian lịch sử Kowloon Walled City thập niên 90." },
@@ -4659,7 +4383,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "HONG KONG – FREEDAY (KHÁM PHÁ THEO SỞ THÍCH)",
         meals: "Ăn sáng tại khách sạn",
         hotel: "Khách sạn 4 sao quốc tế Hong Kong",
-        image: "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80",
         activities: [
           { desc: "Đoàn dùng điểm tâm sáng. Quý khách tự do vui chơi hoặc đăng ký 1 trong 3 option tour đặc sắc:", highlight: true },
           { desc: "OPTION 1: Công viên Disneyland Hong Kong (giá tham khảo 3.800.000 VNĐ) – tham gia các trò chơi không giới hạn, diễu hành Disney và xem pháo hoa rực rỡ tại Lâu đài." },
@@ -4747,12 +4470,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần (Tháng 9, 10, 11, 12)",
     isFeatured: true,
     pdfFile: "TẾ NAM – KHÚC PHỤ – THÁI SƠN – THANH ĐẢO 6N6D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/960px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
-      "https://images.unsplash.com/photo-1544986581-efac024faf62?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Shandong Airlines (SC)",
       outbound: "SC 8074 SGN – TNA 01:30 – 07:20 (Tân Sơn Nhất – Tế Nam)",
@@ -4772,7 +4489,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ TẾ NAM – KHÚC PHỤ – NI SƠN THÁNH CẢNH – THÁI AN",
         meals: "Ăn nhẹ trên máy bay, Ăn trưa, Ăn tối",
         hotel: "Tai Shan Grand Hotel 4 sao hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
         activities: [
           { desc: "22:00 Quý khách tập trung tại Tân Sơn Nhất làm thủ tục đáp chuyến bay SC8074 (01:30 – 07:20) đi Tế Nam." },
           { desc: "07:20 Đến Tế Nam, xe và HDV đón đoàn khởi hành đi Khúc Phụ – quê hương của Khổng Tử, chiếc nôi triết lý Nho giáo Á Đông.", highlight: true },
@@ -4785,7 +4501,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THÁI AN – CHINH PHỤC NÚI THÁI SƠN (CÁP TREO 2 CHIỀU) – PHỐ THIÊN NHAI",
         meals: "Ăn sáng, Ăn trưa, Tối tự túc",
         hotel: "Tai Shan Grand Hotel 4 sao hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
         activities: [
           { desc: "Chinh phục Núi Thái Sơn: Đông Nhạc Đại Tôn, ngọn núi linh thiêng bậc nhất trong Ngũ Nhạc Trung Hoa, Di sản văn hóa & thiên nhiên thế giới.", highlight: true },
           { desc: "Trải nghiệm Cáp treo hai chiều băng qua rừng thông xanh ngát, ngắm toàn cảnh núi non hùng vĩ ẩn hiện trong mây bảng lảng." },
@@ -4799,7 +4514,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THÁI AN – TẾ NAM – HỒ ĐẠI MINH – MINH THỦY CỔ THÀNH – SHOW ÁNH SÁNG DRONE",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Mingshui Ancient City Hotel hoặc tương đương tại Tế Nam",
-        image: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
         activities: [
           { desc: "Đoàn khởi hành về thành phố suối Tế Nam. Tham quan Hồ Đại Minh – viên ngọc xanh phản chiếu bóng liễu thướt tha gắn liền với truyền thuyết vua Càn Long và Hạ Vũ Hà trong phim Hoàn Châu Cách Cách.", highlight: true },
           { desc: "Tham quan Mặc Tuyền – dòng suối trong vắt thanh tịnh nổi tiếng của Tế Nam." },
@@ -4812,7 +4526,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TẾ NAM – TRUY BẮC (HẢI ĐỚI LÂU) – DUY PHƯỜNG (BẢO TÀNG DIỀU)",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Holiday Inn Express Weifang 4 sao hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "Đoàn đến Truy Bác (Zibo) tham quan Hải Đới Lâu – được mệnh danh là thư viện đẹp nhất Trung Quốc tọa lạc giữa hồ Tề Thịnh thơ mộng.", highlight: true },
           { desc: "Dạo khu ẩm thực nổi tiếng Bát Đại Cục thưởng thức các món ăn dân dã đặc trưng của vùng đất Sơn Đông." },
@@ -4825,7 +4538,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "DUY PHƯỜNG – THÀNH PHỐ BIỂN THANH ĐẢO – QUẢNG TRƯỜNG NGŨ TỨ – ĐẢO ĐẠI BẢO",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Crowne Plaza Qingdao Ocean Spring Resort hoặc tương đương",
-        image: "https://images.unsplash.com/photo-1544986581-efac024faf62?w=800&q=80",
         activities: [
           { desc: "Đoàn khởi hành đi thành phố biển Thanh Đảo xinh đẹp." },
           { desc: "Tham quan Quảng trường Ngũ Tứ nổi bật với tác phẩm điêu khắc 'Ngọn gió Tháng Năm' và Trung tâm Thuyền Buồm Olympic Bắc Kinh 2008.", highlight: true },
@@ -4908,12 +4620,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần (Tháng 8, 9, 10, 11, 12)",
     isFeatured: true,
     pdfFile: "THÀNH ĐÔ – CỬU TRẠI CÂU – CÔNG VIÊN GẤU TRÚC – LẠC SƠN ĐẠI PHẬT 6N5D.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
-      "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80"
-    ],
     flightInfo: {
       airline: "Sichuan Airlines (3U)",
       outbound: "3U 3904 SGN – TFU 07:50 – 12:50 (Tân Sơn Nhất – Thiên Phủ Thành Đô)",
@@ -4934,7 +4640,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "TP. HỒ CHÍ MINH ✈ THÀNH ĐÔ – PHỐ NGÕ RỘNG NGÕ HẸP – CÔNG VIÊN NHÂN DÂN",
         meals: "Ăn nhẹ trên máy bay, Ăn tối",
         hotel: "Khách sạn 4 sao trung tâm Thành Đô",
-        image: "https://images.unsplash.com/photo-1544986581-efac024faf62?w=800&q=80",
         activities: [
           { desc: "Quý khách tập trung tại Tân Sơn Nhất đón chuyến bay 3U3904 (07:50 – 12:50) của Sichuan Airlines đi Thành Đô." },
           { desc: "12:50 Đến sân bay Thiên Phủ Thành Đô, xe đón đoàn đi dạo Phố Ngõ Rộng Ngõ Hẹp – khu phố cổ kính giao thoa kiến trúc triều Thanh và hội tụ tinh hoa ẩm thực đường phố Tứ Xuyên.", highlight: true },
@@ -4947,7 +4652,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THÀNH ĐÔ – CÔNG VIÊN GẤU TRÚC – TÀU CAO TỐC ĐI CỬU TRẠI CÂU",
         meals: "Ăn sáng, Ăn trưa, Ăn tối (Yến Tiệc Tạng)",
         hotel: "Khách sạn 4 sao tại Cửu Trại Câu",
-        image: "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
         activities: [
           { desc: "Ăn sáng và trả phòng khách sạn. Xe đưa đoàn tham quan Công Viên Gấu Trúc – ngôi nhà thiên đường dành riêng để nuôi dưỡng và bảo tồn loài động vật quốc bảo đáng yêu của Trung Hoa.", highlight: true },
           { desc: "Dùng cơm trưa. Xe đưa đoàn ra ga Thành Đô, trải nghiệm Tàu Cao Tốc hiện đại xuyên qua những hẻm núi trập trùng đến với Cửu Trại Câu.", highlight: true },
@@ -4959,7 +4663,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "KHÁM PHÁ CỬU TRẠI CÂU – THIÊN ĐƯỜNG HẠ GIỚI THỨ 2",
         meals: "Ăn sáng, Ăn trưa tại KDL, Ăn tối",
         hotel: "Khách sạn 4 sao tại Cửu Trại Câu",
-        image: "https://images.unsplash.com/photo-1544986581-efac024faf62?w=800&q=80",
         activities: [
           { desc: "Khám phá trọn ngày tại Khu phong cảnh Thiên Đường Cửu Trại Câu (bao gồm xe du lịch sinh thái công cộng) – chốn bồng lai tiên cảnh trần gian.", highlight: true },
           { desc: "Chiêm ngưỡng quần thể hình chữ Y kỳ vĩ: Hồ Thụ Chính, Thác Nhật Nhược Lan, Bãi Trân Châu tung bọt trắng xóa (bối cảnh phim Tây Du Ký 1986).", highlight: true },
@@ -4972,7 +4675,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "CỬU TRẠI CÂU – THỊ TRẤN XUYÊN CHỦ TỰ – TÀU CAO TỐC VỀ THÀNH ĐÔ",
         meals: "Ăn sáng, Ăn trưa, Ăn tối (Lẩu Thành Đô)",
         hotel: "Khách sạn 4 sao trung tâm Thành Đô",
-        image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
         activities: [
           { desc: "Ăn sáng, trả phòng khách sạn. Đoàn ghé thăm Thị trấn Xuyên Chủ Tự tìm hiểu văn hóa và phong tục tập quán của đồng bào Tây Tạng." },
           { desc: "Ra ga tàu đón chuyến tàu cao tốc hiện đại trở về lại Thủ phủ Thành Đô.", highlight: true },
@@ -4984,7 +4686,6 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
         title: "THÀNH ĐÔ – LẠC SƠN ĐẠI PHẬT (DU THUYỀN) – HIỆU THUỐC ĐỒNG NHÂN ĐƯỜNG",
         meals: "Ăn sáng, Ăn trưa, Ăn tối",
         hotel: "Khách sạn 4 sao trung tâm Thành Đô",
-        image: "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
         activities: [
           { desc: "Đoàn khởi hành đi Lạc Sơn tham quan: Lạc Sơn Đại Phật – Tượng Phật bằng đá cao nhất thế giới (cao 71m) được tạc thẳng vào vách núi Lăng Vân nơi hội tụ của 3 con sông Mân Giang, Đại Độ và Thanh Khê.", highlight: true },
           { desc: "Du thuyền trên sông ngắm nhìn toàn cảnh bức tượng Phật uy nghiêm sừng sững giữa thiên nhiên non nước.", highlight: true },

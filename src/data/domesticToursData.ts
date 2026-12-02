@@ -40,12 +40,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     isFeatured: true,
     pdfFile: "HÀ NỘI - TRÀNG AN - BÁI ĐÍNH- HẠ LONG – KDL YÊN TỬ - SAPA EV - SB.pdf",
     pdfUrl: "/assets/aistudio/HA__NO__I_-_TRA_NG_AN_-_BA_I__I_NH-_HA__LONG___KDL_YE_N_TU___-_SAPA_EV_-_SB_2e9872b3.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&q=85",
-      "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=1000&q=85",
-      "https://images.unsplash.com/photo-1770149682516-4294edca7bca?w=1000&q=85",
-      "https://images.unsplash.com/photo-1694083151781-946334842033?w=1000&q=85"
-    ],
     singleRoomSurcharge: "1.200.000 VNĐ / khách",
     pricingTable: [
       { month: "Khởi hành Thứ 5 hàng tuần", dates: "Trọn gói Land Tour (chưa gồm VMB)", adult: "6.890.000", child: "75% giá tour (6-10t)", infant: "Miễn phí (<6t)" }
@@ -56,7 +50,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "TP.HCM – ĐÓN KHÁCH HÀ NỘI – CHÙA TRẤN QUỐC – VĂN MIẾU",
         meals: "Ăn trưa, chiều",
         hotel: "Khách sạn 3 sao Hà Nội (Thăng Long Espana / First Eden...)",
-        image: "https://images.unsplash.com/photo-1598984128948-0d3421021909?w=800&q=80",
         activities: [
           { desc: "Nhân viên đón Quý khách tại sân bay Tân Sơn Nhất làm thủ tục bay đi Hà Nội (chuyến 06h00 - 07h10). Xe & HDV đón đoàn tại Nội Bài, về khách sạn nhận phòng, ăn trưa." },
           { desc: "Chiều tham quan Chùa Trấn Quốc – ngôi chùa cổ kính 1.500 năm tuổi bên Hồ Tây; Đền Ngọc Sơn, Cầu Thê Húc, Hồ Hoàn Kiếm.", highlight: true },
@@ -68,7 +61,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "HÀ NỘI – CHÙA BÁI ĐÍNH – TRÀNG AN – HẠ LONG",
         meals: "Ăn sáng, trưa (Dê núi đá), chiều",
         hotel: "Khách sạn 3 sao Hạ Long (Seastar / Newyork...)",
-        image: "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Ninh Bình, lễ Phật tại Chùa Bái Đính (bao gồm xe điện) – ngôi chùa lớn nhất Việt Nam với 500 pho tượng La Hán và tượng Phật đồng cao 10m nặng 100 tấn.", highlight: true },
           { desc: "Ăn trưa đặc sản dê núi đá. Chiều lên đò thăm Quần thể Danh thắng Tràng An – Di sản Thế giới UNESCO, xuôi dòng Sào Khê thăm Hang Sáng, Hang Tối, Hang Nấu Rượu.", highlight: true },
@@ -80,7 +72,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "VỊNH HẠ LONG – KDL YÊN TỬ – HÀ NỘI",
         meals: "Ăn sáng, trưa, chiều",
         hotel: "Khách sạn 3 sao Hà Nội",
-        image: "https://images.unsplash.com/photo-1528127269322-539801943592?w=800&q=80",
         activities: [
           { desc: "Lên tàu tham quan Vịnh Hạ Long – Di sản thiên nhiên thế giới: Động Thiên Cung, hang Đầu Gỗ, hòn Đỉnh Hương, hòn Chó Đá, hòn Gà Chọi.", highlight: true },
           { desc: "Chiều đi Khu danh thắng đất Phật Yên Tử – đất tổ Thiền Phái Trúc Lâm, tham quan Vườn Tháp Tổ, Chùa Hoa Yên (cáp treo tự túc)." },
@@ -92,7 +83,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "HÀ NỘI – SAPA – CHINH PHỤC ĐỈNH FANSIPAN 3.143M",
         meals: "Ăn sáng, trưa, chiều",
         hotel: "Khách sạn 3 sao Sapa (Mây Hồ / Luxury / Delta...)",
-        image: "https://images.unsplash.com/photo-1694083151781-946334842033?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Sapa theo cao tốc Nội Bài – Lào Cai dài 245km ngắm cung đường Tây Bắc hùng vĩ." },
           { desc: "Chiều tham quan KDL Fansipan bằng cáp treo 3 dây hiện đại, ngắm thung lũng Mường Hoa, viếng chùa Bảo An và chinh phục Nóc nhà Đông Dương ở độ cao 3.143m (cáp treo tự túc).", highlight: true },
@@ -160,11 +150,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     isFeatured: true,
     pdfFile: "ĐÀ LẠT – LẠC HƯ CỔ TRẤN EV - HDT.pdf",
     pdfUrl: "/assets/aistudio/_A__LA_T___LA_C_HU__CO___TRA__N_EV_-_HDT_ab682049.pdf",
-    galleryImages: [
-      dalatFlowerImg,
-      "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
-      "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=1000&q=85"
-    ],
     singleRoomSurcharge: "400.000 VNĐ/2 đêm (KS 2*) • 600.000 VNĐ/1 đêm (KS 5*)",
     pricingTable: [
       { month: "Xe Ghế Ngồi", dates: "Khách sạn 2 Sao (Thứ 5 hàng tuần)", adult: "2.490.000", child: "80% giá (5-9t)", infant: "Miễn phí (<5t)" },
@@ -178,7 +163,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "TP.HCM (ĐÊM) – VƯỜN CHÂU ÂU – THỊ TRẤN IYASHI – LẠC HƯ CỔ TRẤN",
         meals: "Ăn sáng, trưa (Cơm Niêu), tối (Buffet Rau)",
         hotel: "Khách sạn 2 Sao (An Phú...) hoặc 5 Sao Đà Lạt",
-        image: "https://images.unsplash.com/photo-1643799297057-374040b7db1b?w=800&q=80",
         activities: [
           { desc: "20h45 tối Thứ 5 khởi hành từ TP.HCM đi Đà Lạt. 06h00 sáng đến Đà Lạt dùng điểm tâm." },
           { desc: "08h00 tham quan Euro Garden – Vườn Châu Âu (Cầu Đất) với Cối xay gió Hà Lan, Quán cà phê toa tàu đỏ Thụy Sĩ & Nông trại trà 100 năm tuổi; ghé Vườn hồng treo gió.", highlight: true },
@@ -255,12 +239,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     isFeatured: true,
     pdfFile: "TOUR ĐÀ NẴNG - HUẾ 4N3D EVG - SB.pdf",
     pdfUrl: "/assets/aistudio/TOUR__A__NA__NG_-_HUE___4N3D_EVG_-_SB_62579f9a.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg/960px-The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg",
-      "https://images.unsplash.com/photo-1787057438775-c278a5f17e0c?w=1000&q=85",
-      "https://images.unsplash.com/photo-1752154970559-20c5b80b7db2?w=1000&q=85",
-      "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=1000&q=85"
-    ],
     singleRoomSurcharge: "600.000 VNĐ/khách VN • 900.000 VNĐ/khách QT",
     pricingTable: [
       { month: "Thứ 4 & Thứ 7 hàng tuần", dates: "KS 3★ Đà Nẵng & 4★ Huế (Chưa gồm VMB)", adult: "4.290.000", child: "Theo quy định", infant: "Liên hệ" }
@@ -271,7 +249,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "ĐÓN KHÁCH ĐÀ NẴNG – BÁN ĐẢO SƠN TRÀ – BIỂN MỸ KHÊ",
         meals: "Ăn trưa (Bánh tráng thịt heo & Mỳ Quảng), tối",
         hotel: "Khách sạn 3 sao Đà Nẵng",
-        image: "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=800&q=80",
         activities: [
           { desc: "Đón khách tại sân bay/ga Đà Nẵng, thưởng thức đặc sản Bánh tráng thịt heo 2 đầu da & Mỳ Quảng, nhận phòng nghỉ ngơi." },
           { desc: "Chiều tham quan Bán Đảo Sơn Trà, viếng Chùa Linh Ứng với tượng Phật Bà đứng cao 67m, Công viên Kỳ Quan Thế Giới và tắm biển Mỹ Khê.", highlight: true },
@@ -283,7 +260,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "CÔNG VIÊN APEC – CẦU TÌNH YÊU – NGŨ HÀNH SƠN – PHỐ CỔ HỘI AN",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3 sao Đà Nẵng",
-        image: "https://images.unsplash.com/photo-1752154970559-20c5b80b7db2?w=800&q=80",
         activities: [
           { desc: "Check-in Công viên Vườn Tượng APEC, Cầu Rồng, Cầu Tình Yêu, tượng Cá Chép Hóa Long, Chùa Quan Thế Âm & Làng Đá Ngũ Hành Sơn." },
           { desc: "Chiều bách bộ Phố Cổ Hội An: Chùa Cầu Nhật Bản, Nhà Cổ trăm năm tuổi, Hội Quán Phước Kiến và ngắm phố đèn lồng lung linh.", highlight: true }
@@ -294,7 +270,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "BÀ NÀ HILLS (CẦU VÀNG) – HẦM HẢI VÂN – CỐ ĐÔ HUẾ – CA HUẾ SÔNG HƯƠNG",
         meals: "Ăn sáng, trưa Option, tối (Đặc sản Huế)",
         hotel: "Khách sạn 4 sao Huế",
-        image: "https://images.unsplash.com/photo-1603852452378-a4e8d84324a2?w=800&q=80",
         activities: [
           { desc: "Khởi hành đi Sunworld Ba Na Hills (Option tự túc vé cáp treo/buffet): check-in Cầu Vàng, Làng Pháp, Thác Thần Mặt Trời, Fantasy Park, Chùa Linh Ứng.", highlight: true },
           { desc: "Chiều xuyên hầm Hải Vân, dừng chân vịnh Lăng Cô chụp ảnh, đến Cố Đô Huế nhận phòng khách sạn 4 sao." },
@@ -356,17 +331,11 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 1 NGÀY CHỢ NỔI - CỒN SƠN.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_1_NGA_Y_CHO___NO__I_-_CO__N_SO_N_900dfb2f.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg/960px-M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg",
-      "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
-      "https://images.unsplash.com/photo-1533669955142-6a73332af4db?w=1000&q=85"
-    ],
     itineraryDays: [
       {
         day: 1,
         title: "CẦN THƠ – CHỢ NỔI CÁI RĂNG – KDL CỒN SƠN – VƯỜN TRÁI CÂY",
         meals: "Ăn trưa đặc sản miền sông nước",
-        image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80",
         activities: [
           { desc: "05h00 tập trung tại Bến Ninh Kiều (42 Hai Bà Trưng, Cần Thơ) xuống tàu tham quan Chợ nổi Cái Răng – chợ nổi bán sỉ lớn nhất Miền Tây, thăm cơ sở sản xuất hủ tiếu truyền thống.", highlight: true },
           { desc: "09h00 di chuyển sang KDL Cồn Sơn: thăm bè cá sông Hậu với hơn 30 bè cá thác lác cườm, basa; trải nghiệm Massage cá Koi & thưởng thức chả cá thác lác.", highlight: true },
@@ -417,17 +386,11 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 1 NGÀY MỸ THO BẾN TRE.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_1_NGA_Y_MY__THO_BE__N_TRE_7a227f5c.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg/960px-Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg",
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
-      "https://images.unsplash.com/photo-1555921015-5532091f6026?w=1000&q=85"
-    ],
     itineraryDays: [
       {
         day: 1,
         title: "SÀI GÒN – CHÙA VĨNH TRÀNG – CỒN LÂN – BẾN TRE – XUỒNG BA LÁ",
         meals: "Ăn trưa đặc sản miệt vườn",
-        image: "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=800&q=80",
         activities: [
           { desc: "06h00 - 06h30 đón khách tại Quận 1 & Gò Vấp khởi hành đi Mỹ Tho. 08h30 viếng Chùa Vĩnh Tràng cổ kính bậc nhất Miền Tây Nam Bộ.", highlight: true },
           { desc: "10h00 xuống thuyền máy sang Cồn Lân thăm lò mật ong, thưởng thức trà mật ong, ăn trái cây và nghe Đờn ca tài tử Nam Bộ.", highlight: true },
@@ -479,11 +442,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 2N1D MỸ THO - CỒN SƠN - CẦN THƠ.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_2N1D_MY__THO_-_CO__N_SO_N_-_CA__N_THO__1faac024.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg",
-      "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85"
-    ],
     singleRoomSurcharge: "300.000 VNĐ / đêm (KS 3 sao)",
     itineraryDays: [
       {
@@ -491,7 +449,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "SÀI GÒN – MỸ THO – BẾN TRE – CẦN THƠ – DU THUYỀN SÔNG HẬU",
         meals: "Ăn trưa, tối (Du thuyền Cần Thơ)",
         hotel: "Khách sạn 3 sao Cần Thơ",
-        image: "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=800&q=80",
         activities: [
           { desc: "06h00 khởi hành đi Tiền Giang, viếng Chùa Vĩnh Tràng. Lên tàu ngắm Tứ Linh (Long - Lân - Quy - Phụng), ghé Cù lao Thới Sơn thưởng thức trái cây, Đờn ca tài tử & trà mật ong." },
           { desc: "Trải nghiệm chèo xuồng ba lá dưới hàng dừa nước, thăm lò kẹo dừa Tân Thạch (Bến Tre) và đi xe ngựa/lambro đường làng; ăn trưa Cá tai tượng chiên giòn.", highlight: true },
@@ -502,7 +459,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         day: 2,
         title: "CHỢ NỔI CÁI RĂNG – CỒN SƠN – CĂN NHÀ MÀU TÍM – TP.HCM",
         meals: "Ăn sáng, trưa (Làng du lịch Cồn Sơn)",
-        image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80",
         activities: [
           { desc: "05h00 đi tàu tham quan Chợ nổi Cái Răng lúc bình minh sôi động. Về khách sạn dùng điểm tâm." },
           { desc: "09h00 sang KDL Cồn Sơn: thăm bè cá sông Hậu, massage cá Koi, thưởng thức chả cá thác lác, hái trái cây tại vườn và xem Cá Lóc Bay.", highlight: true },
@@ -553,11 +509,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Thứ 3, Thứ 6 & Chủ Nhật",
     pdfFile: "EV - TNB Mỹ Tho - Cần Thơ – Sóc Trăng - Bạc Liêu – Cà Mau 3N2D.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_My__Tho_-_Ca__n_Tho____So_c_Tra_ng_-_Ba_c_Lie_u___Ca__Mau_3N2D_ac506dbc.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg/960px-Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg",
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
-      "https://images.unsplash.com/photo-1787285006254-db088233fa8d?w=1000&q=85"
-    ],
     singleRoomSurcharge: "600.000 VNĐ / khách",
     itineraryDays: [
       {
@@ -576,7 +527,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "CHỢ NỔI CÁI RĂNG – SÓC TRĂNG – ĐẤT MŨI CÀ MAU (GPS 0001)",
         meals: "Ăn sáng, trưa, tối",
         hotel: "Khách sạn 3 sao TP. Cà Mau",
-        image: "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=800&q=80",
         activities: [
           { desc: "05h00 đi Chợ nổi Cái Răng & cơ sở hủ tiếu. Về khách sạn dùng bữa sáng, trả phòng khởi hành đi Cà Mau (dừng chân Sóc Trăng)." },
           { desc: "Chiều khám phá Đất Mũi Cà Mau: chụp ảnh Pano hình con tàu hướng ra Biển Đông, viếng Đền Mẫu Lạc Long Quân – Tượng Mẹ Âu Cơ, Cột cờ Hà Nội & Check-in Cột mốc tọa độ quốc gia GPS 0001.", highlight: true },
@@ -638,11 +588,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Thứ 2, Thứ 5 & Thứ 7",
     pdfFile: "EVG TNB MỸ THO – BẾN TRE – CHÂU ĐỐC - CẦN THƠ – SÓC TRĂNG – BẠC LIÊU – CÀ MAU 4N3D.pdf",
     pdfUrl: "/assets/aistudio/EVG_TNB_MY__THO___BE__N_TRE___CHA_U__O__C_-_CA__N_THO____SO_C_TRA_NG___BA_C_LIE_U___CA__MAU_4N3D_fc6dd0cd.pdf",
-    galleryImages: [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tr%C3%A0_S%C6%B0_1.jpg/960px-Tr%C3%A0_S%C6%B0_1.jpg",
-      "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85"
-    ],
     singleRoomSurcharge: "300.000 VNĐ / đêm (KS 3 sao)",
     itineraryDays: [
       {
@@ -661,7 +606,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
         title: "MIẾU BÀ CHÚA XỨ – RỪNG TRÀM TRÀ SƯ – CẦN THƠ",
         meals: "Ăn sáng, trưa (Trà Sư), tối (Du thuyền Cần Thơ)",
         hotel: "Khách sạn 3 sao Cần Thơ",
-        image: "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&q=80",
         activities: [
           { desc: "Viếng Miếu Bà Chúa Xứ Núi Sam, Lăng Thoại Ngọc Hầu, Chùa Tây An Cổ Tự. Đi dọc kênh Vĩnh Tế ngắm dãy Thất Sơn – Núi Cấm." },
           { desc: "Khám phá Rừng Tràm Trà Sư bằng tắc ráng xuôi dòng bèo xanh mướt, lên đài quan sát, check-in Cầu Tre Vạn Bước & Nhà Bồ Câu; ăn trưa cá lóc nướng, lẩu chua.", highlight: true },
@@ -733,17 +677,11 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     pdfFile: "EV - TNB TÂY NINH 1 NGÀY.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_TA_Y_NINH_1_NGA_Y_9f015bde.pdf",
-    galleryImages: [
-      "https://images.unsplash.com/photo-1781925696668-3a50d3cd1977?w=1000&q=85",
-      "https://images.unsplash.com/photo-1770149682516-4294edca7bca?w=1000&q=85",
-      "https://images.unsplash.com/photo-1694083151781-946334842033?w=1000&q=85"
-    ],
     itineraryDays: [
       {
         day: 1,
         title: "SÀI GÒN – NÚI BÀ ĐEN – ĐỈNH VÂN SƠN – TÒA THÁNH – CHÙA GÒ KÉN",
         meals: "Ăn sáng (Bánh canh Trảng Bàng), trưa (Buffet Năm Châu)",
-        image: "https://images.unsplash.com/photo-1781925696668-3a50d3cd1977?w=800&q=80",
         activities: [
           { desc: "06h00 đón khách tại TP.HCM (Gò Vấp, Quận 1), khởi hành đi Tây Ninh. Dừng chân dùng điểm tâm đặc sản Bánh canh Trảng Bàng ăn kèm rau rừng." },
           { desc: "08h30 đến KDL Núi Bà Đen đi tuyến cáp treo Vân Sơn chinh phục đỉnh cao 986m – Nóc nhà Nam Bộ; chiêm bái Tượng Phật Bà Tây Bổ Đà Sơn bằng đồng đỏ cao 72m và Tôn tượng Phật Di Lặc ghép từ 6.688 viên đá sa thạch.", highlight: true },

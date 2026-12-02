@@ -1,14 +1,15 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { motion as Motion, AnimatePresence } from "motion/react";
 import {
   X, Clock, Calendar, MapPin, Plane, CheckCircle, Phone, Sparkles, Shield,
   Award, FileText, Eye, Printer, Download, ChevronDown, ChevronUp, Utensils,
-  ExternalLink, Check, Info, ZoomIn
+  Check, Info
 } from "lucide-react";
 import { TourItem } from "../../data/toursData";
 import { useLang, t } from "../App";
 import LogoImage from "../../imports/Logo.png";
+import { PdfDocumentCanvas } from "./PdfDocumentCanvas";
 
 interface LiquidTourModalProps {
   tour: TourItem;
@@ -21,10 +22,25 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
     const { lang } = useLang();
     const [showPdfViewer, setShowPdfViewer] = useState(false);
     const [showFullDetails, setShowFullDetails] = useState(false);
-    const [activePdfTab, setActivePdfTab] = useState<"all" | "gallery" | "itinerary" | "pricing" | "policy">("all");
+    const [pdfPageCount, setPdfPageCount] = useState<number>(0);
+    const [pdfLoadFailed, setPdfLoadFailed] = useState<boolean>(false);
+
+    useEffect(() => {
+      setPdfPageCount(0);
+      setPdfLoadFailed(false);
+    }, [tour.id, tour.pdfUrl, showPdfViewer]);
+
+    useEffect(() => {
+      if (typeof document === "undefined") return;
+      document.body.classList.toggle("pdf-viewer-active", showPdfViewer);
+      return () => {
+        document.body.classList.remove("pdf-viewer-active");
+      };
+    }, [showPdfViewer]);
 
     const isContact = tour.price === null || tour.priceFormatted === "Liên hệ";
     const isDomestic = tour.category === "trong-nuoc";
+    const hasAttachedPdf = Boolean(tour.pdfUrl && tour.pdfUrl.trim().length > 0 && !pdfLoadFailed);
     const transportLabel = isDomestic ? "Phương Tiện" : "Hàng Không";
     const fallbackBanner = isDomestic
       ? "https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&q=85"
@@ -53,11 +69,15 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={onClose}
+          data-pdf-modal-backdrop="true"
           className="absolute inset-0 bg-black/60 backdrop-blur-sm"
         />
 
         {/* Modal Window Container */}
-        <div className="relative z-10 w-full max-w-2xl max-h-[92vh] mx-4 flex flex-col pointer-events-auto">
+        <div
+          data-pdf-modal-backdrop="true"
+          className="relative z-10 w-full max-w-2xl max-h-[92vh] mx-4 flex flex-col pointer-events-auto"
+        >
           <Motion.div
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -381,15 +401,22 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
         {/* ── MODAL XEM CHI TIẾT FILE PDF VỚI TOÀN BỘ NỘI DUNG VÀ HÌNH ẢNH ── */}
         <AnimatePresence>
           {showPdfViewer && (
-            <div className="fixed inset-0 z-[170] flex items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-md">
+            <div
+              data-pdf-viewer-root="true"
+              className="fixed inset-0 z-[170] flex items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-md"
+            >
               <Motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
+                data-pdf-viewer-shell="true"
                 className="relative w-full max-w-5xl max-h-[96vh] bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col"
               >
                 {/* PDF Viewer Top Toolbar */}
-                <div className="p-4 bg-[#003B5C] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 shrink-0">
+                <div
+                  data-pdf-chrome="true"
+                  className="p-4 bg-[#003B5C] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 shrink-0"
+                >
                   <div className="flex items-center gap-3 min-w-0">
                     <div className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center shrink-0 shadow-md">
                       <FileText className="w-5 h-5 text-white" />
@@ -463,20 +490,42 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                 </div>
 
                 {/* PDF Document Paper Body (Scrollable Document Canvas) */}
-                <div className="p-4 sm:p-8 overflow-y-auto bg-slate-100 flex-1 space-y-6">
-                  {/* Digital Paper Sheet */}
-                  <div className="bg-white rounded-2xl shadow-xl border border-gray-200 p-6 sm:p-10 max-w-4xl mx-auto text-gray-800 space-y-8">
-                    
+                <div
+                  data-pdf-scroll-area="true"
+                  className="p-4 sm:p-8 overflow-y-auto bg-slate-100 flex-1 space-y-6"
+                >
+                  {hasAttachedPdf ? (
+                    <PdfDocumentCanvas
+                      pdfUrl={tour.pdfUrl!}
+                      fileName={pdfFileName}
+                      onNumPages={setPdfPageCount}
+                      onErrorFallback={() => setPdfLoadFailed(true)}
+                    />
+                  ) : (
+                  /* Digital Paper Sheet (Fallback when PDF binary is not yet uploaded) */
+                  <div className="pdf-print-page relative bg-white rounded-2xl shadow-xl border border-gray-200 border-r-4 border-r-[#64b644] p-6 sm:p-10 max-w-4xl mx-auto text-gray-800 space-y-8 overflow-hidden">
+                    {/* Subtle Én Việt Watermark */}
+                    <img
+                      src={LogoImage}
+                      alt=""
+                      aria-hidden="true"
+                      className="pointer-events-none select-none opacity-[0.045] w-[360px] h-auto absolute right-6 bottom-24 object-contain"
+                    />
+
                     {/* 1. Official Header with Logos & License */}
-                    <div className="flex flex-col md:flex-row items-center justify-between gap-4 border-b-2 border-red-500 pb-6">
+                    <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-4 border-b-2 border-[#64b644] pb-5">
                       <div className="flex items-center gap-4">
                         <img src={LogoImage} alt="Én Việt" className="h-14 w-auto object-contain" />
+                        <div className="h-12 w-0.5 bg-[#64b644] hidden sm:block shrink-0" />
                         <div>
-                          <div className="font-black text-sm sm:text-base text-[#003B5C] uppercase tracking-tight">
-                            CÔNG TY CỔ PHẦN ĐẦU TƯ GIÁO DỤC VÀ DỊCH VỤ LỮ HÀNH ÉN VIỆT
+                          <div className="font-black text-sm sm:text-base text-[#1b5ea8] uppercase tracking-tight">
+                            CÔNG TY CỔ PHẦN ĐẦU TƯ GIÁO DỤC VÀ DỊCH VỤ LỮ HÀNH
+                          </div>
+                          <div className="font-black text-sm sm:text-base text-[#00A651] uppercase tracking-tight">
+                            ÉN VIỆT - ENVIET GROUP
                           </div>
                           <div className="text-xs text-gray-600 mt-0.5">
-                            45B Ông Ích Khiêm - Phường 10 - Quận 11 - TP. Hồ Chí Minh
+                            Đ/c: 45B Ông Ích Khiêm - Phường 10 - Quận 11 - TP. Hồ Chí Minh
                           </div>
                           <div className="text-[11px] text-[#1e64ae] font-semibold">
                             Giấy phép kinh doanh Lữ hành Quốc tế số: GP-79-888/TCDL-GP LHQT
@@ -484,10 +533,15 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                         </div>
                       </div>
 
-                      <div className="text-right text-xs text-gray-600 shrink-0">
+                      <div className="text-center md:text-right text-xs text-gray-600 shrink-0 space-y-1">
+                        <div className="flex items-center justify-center md:justify-end gap-1.5">
+                          <span className="px-2 py-0.5 rounded bg-blue-50 text-[#1b5ea8] font-black text-[10px] border border-blue-200">Vietnam</span>
+                          <span className="px-2 py-0.5 rounded bg-emerald-50 text-[#00A651] font-black text-[10px] border border-emerald-200">PATA</span>
+                          <span className="px-2 py-0.5 rounded bg-red-50 text-red-600 font-black text-[10px] border border-red-200">VITA</span>
+                        </div>
                         <div className="font-bold text-red-600 text-sm">Hotline: 0983 056 056 &bull; 0964 110 000</div>
                         <div>Email: sale1.dulichenviet@gmail.com</div>
-                        <div className="text-[10px] text-gray-400 font-bold uppercase mt-1">PATA &bull; VITA &bull; SINCE 2004</div>
+                        <div className="text-[11px] font-black text-[#1b5ea8] tracking-wider">• SINCE 2004 •</div>
                       </div>
                     </div>
 
@@ -508,28 +562,31 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
 
                     {/* 3. Hero Feature Photo with Overview Details */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center bg-gray-50 p-4 sm:p-6 rounded-2xl border border-gray-200">
-                      <div className="md:col-span-2 relative h-64 sm:h-80 rounded-xl overflow-hidden shadow-md">
-                        <img
-                          src={tour.image || fallbackBanner}
-                          alt={tour.title}
-                          referrerPolicy="no-referrer"
-                          onError={(e) => {
-                            (e.currentTarget as HTMLImageElement).src = fallbackBanner;
-                          }}
-                          className="w-full h-full object-cover"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                        <div className="absolute bottom-3 left-3 right-3 text-white">
-                          <span className="px-2.5 py-0.5 rounded bg-red-600 text-[11px] font-bold uppercase tracking-wider">
-                            Hình ảnh thực tế điểm đến
-                          </span>
-                          <div className="font-black text-base sm:text-lg mt-1 drop-shadow">
-                            {tour.country} &bull; {tour.itinerary}
+                      {tour.image && (
+                        <div className="md:col-span-2 relative h-64 sm:h-80 rounded-xl overflow-hidden shadow-md">
+                          <img
+                            src={tour.image}
+                            alt={tour.title}
+                            referrerPolicy="no-referrer"
+                            onError={(e) => {
+                              const parent = e.currentTarget.parentElement;
+                              if (parent) parent.style.display = "none";
+                            }}
+                            className="w-full h-full object-cover"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                          <div className="absolute bottom-3 left-3 right-3 text-white">
+                            <span className="px-2.5 py-0.5 rounded bg-red-600 text-[11px] font-bold uppercase tracking-wider">
+                              Hình ảnh điểm đến trong chương trình
+                            </span>
+                            <div className="font-black text-base sm:text-lg mt-1 drop-shadow">
+                              {tour.country} &bull; {tour.itinerary}
+                            </div>
                           </div>
                         </div>
-                      </div>
+                      )}
 
-                      <div className="space-y-4">
+                      <div className={tour.image ? "space-y-4" : "md:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-4"}>
                         <div className="p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
                           <div className="text-[11px] font-bold text-gray-500 uppercase">Mã tour chính thức</div>
                           <div className="text-base font-black text-[#003B5C]">{tour.code}</div>
@@ -605,24 +662,28 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                       </div>
                     )}
 
-                    {/* 5. Rich Image Gallery of Program Destinations */}
-                    <div>
-                      <div className="flex items-center justify-between border-b-2 border-red-500 pb-2 mb-4">
-                        <h3 className="text-base font-black text-red-700 uppercase tracking-wider flex items-center gap-2">
-                          <Sparkles className="w-5 h-5 text-amber-500" />
-                          <span>TOÀN BỘ HÌNH ẢNH DANH THẮNG CÓ TRONG FILE CHƯƠNG TRÌNH</span>
-                        </h3>
-                        <span className="text-xs text-gray-500 font-semibold">Tài liệu hình ảnh HD</span>
-                      </div>
+                    {/* 5. Rich Image Gallery of Program Destinations (only when tour has verified gallery images) */}
+                    {tour.galleryImages && tour.galleryImages.length > 0 && (
+                      <div>
+                        <div className="flex items-center justify-between border-b-2 border-red-500 pb-2 mb-4">
+                          <h3 className="text-base font-black text-red-700 uppercase tracking-wider flex items-center gap-2">
+                            <Sparkles className="w-5 h-5 text-amber-500" />
+                            <span>TOÀN BỘ HÌNH ẢNH DANH THẮNG CÓ TRONG FILE CHƯƠNG TRÌNH</span>
+                          </h3>
+                          <span className="text-xs text-gray-500 font-semibold">Tài liệu hình ảnh HD</span>
+                        </div>
 
-                      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
-                        {tour.galleryImages && tour.galleryImages.length > 0 ? (
-                          tour.galleryImages.map((imgUrl, idx) => (
+                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+                          {tour.galleryImages.map((imgUrl, idx) => (
                             <div key={idx} className="group relative h-40 rounded-xl overflow-hidden shadow-sm border border-gray-200">
                               <img
                                 src={imgUrl}
                                 alt={`Điểm đến ${idx + 1}`}
                                 referrerPolicy="no-referrer"
+                                onError={(e) => {
+                                  const parent = e.currentTarget.parentElement;
+                                  if (parent) parent.style.display = "none";
+                                }}
                                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                               />
                               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-80" />
@@ -630,22 +691,10 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                                 {tour.highlights[idx] || `Thắng cảnh ${tour.country}`}
                               </div>
                             </div>
-                          ))
-                        ) : (
-                          <div className="col-span-4 relative h-56 rounded-xl overflow-hidden shadow-sm border border-gray-200">
-                            <img
-                              src={tour.image || fallbackBanner}
-                              alt={tour.title}
-                              referrerPolicy="no-referrer"
-                              onError={(e) => {
-                                (e.currentTarget as HTMLImageElement).src = fallbackBanner;
-                              }}
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                        )}
+                          ))}
+                        </div>
                       </div>
-                    </div>
+                    )}
 
                     {/* 6. Program Highlights & Special Experience Meals */}
                     <div>
@@ -721,7 +770,8 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                                     src={d.image}
                                     alt={d.title}
                                     onError={(e) => {
-                                      (e.currentTarget as HTMLImageElement).src = tour.image || fallbackBanner;
+                                      const parent = e.currentTarget.parentElement;
+                                      if (parent) parent.style.display = "none";
                                     }}
                                     className="w-full h-full object-cover"
                                   />
@@ -868,20 +918,24 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                     )}
 
                     {/* 11. Official Footer & Booking Hotline */}
-                    <div className="border-t-2 border-gray-200 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-                      <div>
-                        <div className="font-black text-sm text-[#003B5C]">
-                          Én Việt Travel &bull; Khám Phá Thế Giới Trọn Vẹn
+                    <div className="relative z-10 border-t-2 border-[#64b644] pt-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                      <div className="space-y-1 text-xs">
+                        <div className="font-black text-sm text-[#00A651]">
+                          0983 056 056 - 0964 11 0000 - 0971 33 55 33 &bull; (+84 - 28) 3963 5451
                         </div>
-                        <div className="text-xs text-gray-500 mt-0.5">
-                          Tài liệu chương trình được lưu hành chính thức tại hệ thống văn phòng Én Việt.
+                        <div className="text-[#1b5ea8] font-semibold">
+                          dulichenviet.vn - golftrip.vn - ngoainguenviet.vn &bull; sale1.dulichenviet@gmail.com
                         </div>
                       </div>
 
                       <div className="flex items-center gap-3">
+                        <div className="px-3 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-center">
+                          <div className="text-[9px] font-black text-[#00A651] tracking-widest">• SINCE •</div>
+                          <div className="text-base font-black text-[#1b5ea8] leading-none">2004</div>
+                        </div>
                         <a
                           href="tel:0983056056"
-                          className="px-6 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-black text-xs uppercase tracking-wider shadow-md transition-all flex items-center gap-2"
+                          className="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-black text-xs uppercase tracking-wider shadow-md transition-all flex items-center gap-2"
                         >
                           <Phone className="w-4 h-4" />
                           <span>Hotline: 0983.056.056</span>
@@ -890,26 +944,33 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
                     </div>
 
                   </div>
+                  )}
                 </div>
 
                 {/* PDF Viewer Footer status bar */}
-                <div className="p-3 bg-gray-100 border-t border-gray-200 flex items-center justify-between text-xs text-gray-600 px-6 shrink-0">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-                    <span>Đang xem file: <strong>{pdfFileName}</strong></span>
+                <div
+                  data-pdf-chrome="true"
+                  className="p-3 bg-gray-100 border-t border-gray-200 flex items-center justify-between text-xs text-gray-600 px-6 shrink-0"
+                >
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
+                    <span className="truncate">
+                      Đang xem file: <strong>{pdfFileName}</strong>
+                      {hasAttachedPdf && pdfPageCount > 0 ? ` (${pdfPageCount} trang)` : ""}
+                    </span>
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-3 shrink-0">
                     <button
                       type="button"
                       onClick={() => window.print()}
-                      className="text-blue-600 hover:underline font-bold"
+                      className="text-blue-600 hover:underline font-bold cursor-pointer"
                     >
                       In trang này
                     </button>
                     <button
                       type="button"
                       onClick={() => setShowPdfViewer(false)}
-                      className="text-gray-500 hover:text-red-600 font-bold"
+                      className="text-gray-500 hover:text-red-600 font-bold cursor-pointer"
                     >
                       Đóng
                     </button>
