@@ -59,62 +59,6 @@ export const TOUR_HANH_HUONG_DATASET: TourItem[] = [
     pdfUrl: ""
   },
 
-  // ── 3. DU LỊCH HÀNH HƯƠNG – NAM BỘ CHÙA XƯA 2026 ──
-  {
-    id: "evg-nbcx-2026",
-    code: "EVG - NBCX",
-    title: "DU LỊCH HÀNH HƯƠNG – NAM BỘ CHÙA XƯA 2026",
-    itinerary: "Mỹ Tho – Trà Vinh – Cần Thơ",
-    duration: "2 Ngày 1 Đêm",
-    durationDays: 2,
-    airline: "Ô tô du lịch đời mới",
-    price: null,
-    priceFormatted: "Liên hệ",
-    priceNote: "Liên hệ 0983.056.056 để nhận báo giá tốt nhất",
-    highlights: [
-      "Hành trình: Mỹ Tho – Trà Vinh – Cần Thơ viếng các ngôi cổ tự nổi tiếng",
-      "Lịch khởi hành linh hoạt theo yêu cầu đoàn & khách lẻ"
-    ],
-    country: "Miền Tây",
-    region: "Tour Hành Hương",
-    category: "trong-nuoc",
-    cats: ["all", "hanh-huong", "hanh-huong-phat-giao", "trong-nuoc", "mien-nam", "mien-tay", "viet-nam"],
-    badge: "2 Ngày 1 Đêm",
-    image: "https://dulichenviet.vn/wp-content/uploads/2026/04/Chua-Vam-Ray-2-1024x768.jpg",
-    departure: "Theo yêu cầu đoàn & khách lẻ",
-    isFeatured: true,
-    pdfFile: "CHUONG_TRINH_TOUR_EVG-NBCX.pdf (Đang cập nhật)",
-    pdfUrl: ""
-  },
-
-  // ── 4. DU XUÂN TẾT 2026: ĐÀ LẠT – HÀNH HƯƠNG 10 CẢNH CHÙA SAMTEN HILLS CHÙA TÂY TẠNG ──
-  {
-    id: "eng-hdt-samten",
-    code: "ENG-HDT",
-    title: "DU XUÂN TẾT 2026: ĐÀ LẠT – HÀNH HƯƠNG 10 CẢNH CHÙA SAMTEN HILLS CHÙA TÂY TẠNG",
-    itinerary: "TP.HCM – Đà Lạt – Samten Hills – 10 Cảnh Chùa Tây Tạng",
-    duration: "3 Ngày 2 Đêm",
-    durationDays: 3,
-    airline: "Ô tô du lịch đời mới",
-    price: null,
-    priceFormatted: "Liên hệ",
-    priceNote: "Liên hệ 0983.056.056 để nhận báo giá tốt nhất",
-    highlights: [
-      "Chiêm bái quần thể văn hóa tâm linh Samten Hills & 10 cảnh chùa Đà Lạt",
-      "Khởi hành dịp Tết Âm Lịch 2026"
-    ],
-    country: "Đà Lạt",
-    region: "Tour Hành Hương",
-    category: "trong-nuoc",
-    cats: ["all", "hanh-huong", "hanh-huong-phat-giao", "trong-nuoc", "mien-trung", "mien-nam", "da-lat", "viet-nam"],
-    badge: "3 Ngày 2 Đêm",
-    image: "https://dulichenviet.vn/wp-content/uploads/2026/01/Samten-Hills-Da-Lat-6-1024x575.webp",
-    departure: "Tết Âm Lịch 2026",
-    isFeatured: true,
-    pdfFile: "CHUONG_TRINH_TOUR_ENG-HDT-SAMTEN.pdf (Đang cập nhật)",
-    pdfUrl: ""
-  },
-
   // ── 5. TOUR HÀNH HƯƠNG ĐỨC MẸ LA VANG – 2026 ──
   {
     id: "evg-hlclub",

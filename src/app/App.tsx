@@ -576,7 +576,7 @@ function HomePage({
     return [
       TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hh2")!,
       TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hh1")!,
-      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-nbcx-2026")!,
+      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hlclub")!,
       TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-dhv-chauau")!,
     ].filter(Boolean);
   }, []);
@@ -953,7 +953,7 @@ function HomePage({
                 <span className="w-8 h-0.5 bg-[#00A651] rounded-full" /> {t(lang, "KHÁM PHÁ VIỆT NAM", "DISCOVER VIETNAM")}
               </p>
               <h2 className="text-3xl md:text-5xl font-black text-[#003B5C] tracking-tight uppercase">
-                {t(lang, "TOUR TRONG NƯỚC NỔI BẬT", "FEATURED DOMESTIC TOURS")}
+                {t(lang, "TOUR TRONG NƯỚC", "DOMESTIC TOURS")}
               </h2>
               <p className="mt-2 text-sm md:text-base text-gray-500 font-medium">
                 {t(lang, "Trọn vẹn vẻ đẹp ba miền từ Sapa, Hạ Long, Đà Nẵng, Đà Lạt đến Miền Tây sông nước & Đất Mũi Cà Mau.", "Explore Vietnam from North to South: Sapa, Ha Long, Da Nang, Da Lat & the Mekong Delta.")}
@@ -996,7 +996,7 @@ function HomePage({
                 <span className="w-8 h-0.5 bg-[#00A651] rounded-full" /> {t(lang, "HÀNH TRÌNH TÂM LINH", "SPIRITUAL JOURNEYS")}
               </p>
               <h2 className="text-3xl md:text-5xl font-black text-[#003B5C] tracking-tight uppercase">
-                {t(lang, "TOUR HÀNH HƯƠNG NỔI BẬT", "FEATURED PILGRIMAGE TOURS")}
+                {t(lang, "TOUR HÀNH HƯƠNG", "PILGRIMAGE TOURS")}
               </h2>
               <p className="mt-2 text-sm md:text-base text-gray-500 font-medium">
                 {t(lang, "Chiêm bái các thánh tích Phật giáo & Công giáo linh thiêng trong nước và quốc tế.", "Sacred Buddhist & Catholic pilgrimage journeys in Vietnam and around the world.")}

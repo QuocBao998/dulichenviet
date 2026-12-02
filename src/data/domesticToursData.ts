@@ -764,32 +764,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     ]
   },
 
-  // ── 10. TOUR LIÊN TUYẾN: ĐÀ LẠT – NHA TRANG ──
-  {
-    id: "eng-hdt-dlnt",
-    code: "ENG-HDT",
-    title: "TOUR LIÊN TUYẾN: ĐÀ LẠT – NHA TRANG",
-    itinerary: "TP.HCM – Đà Lạt – Nha Trang",
-    duration: "4 Ngày 4 Đêm",
-    durationDays: 4,
-    airline: "Ô tô du lịch đời mới",
-    price: 2790000,
-    priceFormatted: "2.790.000 VNĐ",
-    highlights: [
-      "Kết hợp nghỉ dưỡng cao nguyên Đà Lạt và biển đảo Nha Trang",
-      "Khởi hành tối 18/2, 19/2 (Mùng 2, Mùng 3 Tết)"
-    ],
-    country: "Đà Lạt - Nha Trang",
-    region: "Tour Miền Trung",
-    category: "trong-nuoc",
-    cats: ["all", "trong-nuoc", "mien-trung", "da-lat", "nha-trang", "viet-nam"],
-    badge: "4 Ngày 4 Đêm",
-    image: "https://dulichenviet.vn/wp-content/uploads/2026/01/VINWONDERS-6-1024x341.jpg",
-    departure: "Tối 18/2, 19/2 (Mùng 2, Mùng 3 Tết)",
-    pdfFile: "CHUONG_TRINH_TOUR_ENG-HDT-DLNT.pdf (Đang cập nhật)",
-    pdfUrl: ""
-  },
-
   // ── 11. CHƯƠNG TRÌNH SĂN MÂY ĐÀ LẠT: LANGBIANG LAND – QUE GARDEN ──
   {
     id: "eng-hdt-sanmay",
@@ -842,32 +816,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     pdfUrl: ""
   },
 
-  // ── 13. HÀNH TRÌNH KHÁM PHÁ BẮC CÁT TIÊN – BẢO LỘC – TÀ ĐÙNG ──
-  {
-    id: "eng-hdt-tadung",
-    code: "ENG-HDT",
-    title: "HÀNH TRÌNH KHÁM PHÁ BẮC CÁT TIÊN – BẢO LỘC – TÀ ĐÙNG",
-    itinerary: "TP.HCM – Bắc Cát Tiên – Bảo Lộc – Hồ Tà Đùng",
-    duration: "2 Ngày 2 Đêm",
-    durationDays: 2,
-    airline: "Ô tô du lịch đời mới",
-    price: 2990000,
-    priceFormatted: "2.990.000 VNĐ",
-    highlights: [
-      "Chiêm ngưỡng vẻ đẹp 'Vịnh Hạ Long Tây Nguyên' tại hồ Tà Đùng & Bảo Lộc",
-      "Khởi hành Mùng 2, Mùng 3, Mùng 4 Tết"
-    ],
-    country: "Bảo Lộc - Tà Đùng",
-    region: "Tour Miền Trung",
-    category: "trong-nuoc",
-    cats: ["all", "trong-nuoc", "mien-trung", "mien-nam", "bao-loc", "ta-dung", "viet-nam"],
-    badge: "2 Ngày 2 Đêm",
-    image: "https://dulichenviet.vn/wp-content/uploads/2026/01/2-ho-ta-dung-1024x767.jpg",
-    departure: "Mùng 2, Mùng 3, Mùng 4 Tết",
-    pdfFile: "CHUONG_TRINH_TOUR_ENG-HDT-TADUNG.pdf (Đang cập nhật)",
-    pdfUrl: ""
-  },
-
   // ── 14. TOUR TÂY NINH 1 NGÀY: NÚI BÀ ĐEN – CÁP TREO – ĐỈNH VÂN SƠN – BUFFET – TÒA THÁNH – CHÙA GÒ KÉN ──
   {
     id: "evg-tnbt",
@@ -891,32 +839,6 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     image: "https://dulichenviet.vn/wp-content/uploads/2025/05/1-2-1024x774.jpg",
     departure: "Thứ 7, Chủ nhật hàng tuần",
     pdfFile: "CHUONG_TRINH_TOUR_EVG-TNBT.pdf (Đang cập nhật)",
-    pdfUrl: ""
-  },
-
-  // ── 15. CHƯƠNG TRÌNH THAM QUAN TRẢI NGHIỆM VÙNG CHÈ TÀ XÙA ──
-  {
-    id: "evg-avt-taxua",
-    code: "EVG - AVT",
-    title: "CHƯƠNG TRÌNH THAM QUAN TRẢI NGHIỆM VÙNG CHÈ TÀ XÙA",
-    itinerary: "Hà Nội – Sống Lưng Khủng Long – Vùng Chè Cổ Thụ Tà Xùa",
-    duration: "4 Ngày 3 Đêm",
-    durationDays: 4,
-    airline: "Ô tô du lịch đời mới",
-    price: 5642000,
-    priceFormatted: "5.642.000 VNĐ",
-    highlights: [
-      "Săn mây sống lưng khủng long & trải nghiệm văn hóa vùng chè cổ thụ Tà Xùa",
-      "Hành trình khám phá Tây Bắc trọn gói"
-    ],
-    country: "Tà Xùa",
-    region: "Tour Miền Bắc",
-    category: "trong-nuoc",
-    cats: ["all", "trong-nuoc", "mien-bac", "ta-xua", "viet-nam"],
-    badge: "4 Ngày 3 Đêm",
-    image: "https://dulichenviet.vn/wp-content/uploads/2025/09/Ta-Xua-6-1024x1024.jpg",
-    departure: "Khởi hành định kỳ",
-    pdfFile: "CHUONG_TRINH_TOUR_EVG-AVT-TAXUA.pdf (Đang cập nhật)",
     pdfUrl: ""
   },
 
