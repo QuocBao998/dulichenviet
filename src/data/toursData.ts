@@ -1,5 +1,4 @@
 import { TOUR_TRONG_NUOC_DATASET } from "./domesticToursData";
-import { TOUR_HANH_HUONG_DATASET } from "./pilgrimageToursData";
 
 export interface FlightInfo {
   airline: string;
@@ -5027,15 +5026,11 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
   }
 ];
 
-export { TOUR_TRONG_NUOC_DATASET, TOUR_HANH_HUONG_DATASET };
+export { TOUR_TRONG_NUOC_DATASET };
 
 // Unified dataset structure
 export const TOUR_DATASET = {
-  Tour_Trong_Nuoc: [
-    ...TOUR_TRONG_NUOC_DATASET,
-    ...TOUR_HANH_HUONG_DATASET.filter(t => t.cats.includes("trong-nuoc"))
-  ],
-  Tour_Hanh_Huong: TOUR_HANH_HUONG_DATASET,
+  Tour_Trong_Nuoc: TOUR_TRONG_NUOC_DATASET,
   Tour_Ngoai_Nuoc: [...TOUR_CHAU_A_DATASET, ...TOUR_TRUNG_QUOC_DATASET, ...TOUR_HAN_QUOC_DATASET, ...TOUR_DONG_NAM_A_DATASET, ...TOUR_CHAU_AU_DATASET, ...TOUR_CHAU_MY_DATASET],
   Tour_Trung_Quoc: [...TOUR_TRUNG_QUOC_DATASET, TOUR_DONG_NAM_A_DATASET.find(t => t.id === 'tour-cn-pek-sha')!].filter(Boolean),
   Tour_Han_Quoc: TOUR_HAN_QUOC_DATASET,
@@ -5045,10 +5040,9 @@ export const TOUR_DATASET = {
   Tour_Chau_My: TOUR_CHAU_MY_DATASET
 };
 
-// ALL_TOURS contains all verified tours across domestic, pilgrimage, and international datasets
+// ALL_TOURS contains all verified domestic and international tours
 export const ALL_TOURS: TourItem[] = [
   ...TOUR_TRONG_NUOC_DATASET,
-  ...TOUR_HANH_HUONG_DATASET,
   ...TOUR_CHAU_A_DATASET,
   ...TOUR_TRUNG_QUOC_DATASET,
   ...TOUR_HAN_QUOC_DATASET,

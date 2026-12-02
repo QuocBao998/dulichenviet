@@ -32,7 +32,7 @@ import { ALL_TOURS, TOUR_DATASET, TourItem } from "../data/toursData";
 import { LiquidTourCard } from "./components/LiquidTourCard";
 import { LiquidTourModal } from "./components/LiquidTourModal";
 
-export type Page = "home" | "gioi-thieu" | "tour" | "tour-trong-nuoc" | "tour-mien-bac" | "tour-mien-trung" | "tour-mien-nam" | "tour-nuoc-ngoai" | "tour-trung-quoc" | "tour-han-quoc" | "tour-dong-nam-a" | "tour-chau-a" | "tour-chau-au" | "tour-chau-my" | "tour-gio-chot" | "tour-hanh-huong" | "tour-hanh-huong-cong-giao" | "tour-hanh-huong-phat-giao" | "golf" | "ve-may-bay" | "visa" | "thong-tin" | "lien-he" | "thu-vien-anh";
+export type Page = "home" | "gioi-thieu" | "tour" | "tour-trong-nuoc" | "tour-mien-bac" | "tour-mien-trung" | "tour-mien-nam" | "tour-nuoc-ngoai" | "tour-trung-quoc" | "tour-han-quoc" | "tour-dong-nam-a" | "tour-chau-a" | "tour-chau-au" | "tour-chau-my" | "tour-gio-chot" | "golf" | "ve-may-bay" | "visa" | "thong-tin" | "lien-he" | "thu-vien-anh";
 
 const NAV: { label: string; enLabel: string; page: Page }[] = [
   { label: "Trang Chủ", enLabel: "Home", page: "home" },
@@ -109,13 +109,6 @@ function Header({
         ]
       },
       { label: "Tour giờ chót", enLabel: "Last Minute Tours", page: "tour-gio-chot" },
-      { 
-        label: "Tour hành hương", enLabel: "Pilgrimage Tours", page: "tour-hanh-huong",
-        sub: [
-          { label: "Tour Hành Hương Công Giáo", enLabel: "Catholic Pilgrimage", page: "tour-hanh-huong-cong-giao" },
-          { label: "Tour Hành Hương Phật Giáo", enLabel: "Buddhist Pilgrimage", page: "tour-hanh-huong-phat-giao" }
-        ]
-      },
     ],
     "visa": [
       { label: "Dịch Vụ Passport", enLabel: "Passport Services", page: "visa", tab: "Dịch vụ Passport" },
@@ -491,7 +484,7 @@ function HomePage({
   isPromoActive,
   onOpenPromo,
 }: {
-  nav: (p: Page) => void;
+  nav: (p: Page, tab?: string, country?: string) => void;
   openForm: () => void;
   isPromoActive: boolean;
   onOpenPromo: () => void;
@@ -571,16 +564,6 @@ function HomePage({
     ].filter(Boolean);
   }, []);
 
-  // Cụm 5: TOUR HÀNH HƯƠNG TÂM LINH (Công Giáo & Phật Giáo)
-  const hanhHuongTours = useMemo(() => {
-    return [
-      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hh2")!,
-      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hh1")!,
-      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-hlclub")!,
-      TOUR_DATASET.Tour_Hanh_Huong.find(t => t.id === "evg-dhv-chauau")!,
-    ].filter(Boolean);
-  }, []);
-
   const reasons = [
     { icon: <Award className="w-8 h-8" />, title: "20+ Năm Kinh Nghiệm", desc: "Đội ngũ hướng dẫn viên chuyên nghiệp, am hiểu sâu sắc từng điểm đến." },
     { icon: <Shield className="w-8 h-8" />, title: "Cam Kết Chất Lượng", desc: "Dịch vụ đúng cam kết, chuẩn 5 sao, mang lại trải nghiệm hoàn hảo." },
@@ -588,11 +571,55 @@ function HomePage({
     { icon: <Globe className="w-8 h-8" />, title: "Tất Cả Trong Một", desc: "Tour, vé máy bay, visa – một nơi giải quyết tất cả nhu cầu của bạn." },
   ];
 
+  const destinationOptions: { value: string; label: string; enLabel: string }[] = [
+    { value: "Việt Nam", label: "Việt Nam (Bắc - Trung - Nam)", enLabel: "Vietnam (North - Central - South)" },
+    { value: "Trung Quốc", label: "Trung Quốc", enLabel: "China" },
+    { value: "Hàn Quốc", label: "Hàn Quốc", enLabel: "South Korea" },
+    { value: "Nhật Bản", label: "Nhật Bản", enLabel: "Japan" },
+    { value: "Đài Loan", label: "Đài Loan", enLabel: "Taiwan" },
+    { value: "Hong Kong", label: "Hong Kong", enLabel: "Hong Kong" },
+    { value: "Thái Lan", label: "Thái Lan", enLabel: "Thailand" },
+    { value: "Singapore", label: "Singapore", enLabel: "Singapore" },
+    { value: "Malaysia", label: "Malaysia", enLabel: "Malaysia" },
+    { value: "Indonesia", label: "Indonesia", enLabel: "Indonesia" },
+    { value: "Philippines", label: "Philippines", enLabel: "Philippines" },
+    { value: "Campuchia", label: "Campuchia", enLabel: "Cambodia" },
+    { value: "Lào", label: "Lào", enLabel: "Laos" },
+    { value: "Dubai - UAE", label: "Dubai - UAE", enLabel: "Dubai - UAE" },
+    { value: "Bhutan", label: "Bhutan", enLabel: "Bhutan" },
+    { value: "Thổ Nhĩ Kỳ", label: "Thổ Nhĩ Kỳ", enLabel: "Turkey" },
+    { value: "Châu Âu", label: "Châu Âu", enLabel: "Europe" },
+    { value: "Tây Âu", label: "Tây Âu (Pháp - Thụy Sĩ - Ý)", enLabel: "Western Europe (France - Switzerland - Italy)" },
+    { value: "Đông Âu", label: "Đông Âu (Áo - Séc - Đức - Hungary)", enLabel: "Eastern Europe (Austria - Czech - Germany - Hungary)" },
+    { value: "Nam Âu", label: "Nam Âu (Tây Ban Nha - Bồ Đào Nha - Maroc)", enLabel: "Southern Europe (Spain - Portugal - Morocco)" },
+    { value: "Hoa Kỳ", label: "Hoa Kỳ (Mỹ)", enLabel: "United States (USA)" },
+  ];
+
   const handleSearchTours = () => {
-    if (type.includes("Hành Hương") || type.includes("Pilgrimage")) nav("tour-hanh-huong");
-    else if (type.includes("Trong Nước") || dest.includes("Việt Nam")) nav("tour-trong-nuoc");
-    else if (type.includes("Ngoài Nước") || dest) nav("tour-nuoc-ngoai");
-    else nav("tour");
+    if (type === "Golf Trip") {
+      nav("golf");
+      return;
+    }
+    const targetCountry = dest || "Tất cả quốc gia";
+    if (type.includes("Châu Á") || type.includes("Asia")) {
+      nav("tour-chau-a", undefined, targetCountry);
+    } else if (type.includes("Châu Âu") || type.includes("Europe")) {
+      nav("tour-chau-au", undefined, targetCountry);
+    } else if (type.includes("Châu Mỹ") || type.includes("Americas")) {
+      nav("tour-chau-my", undefined, targetCountry);
+    } else if (type.includes("Trong Nước") || type.includes("Domestic") || dest === "Việt Nam") {
+      nav("tour-trong-nuoc", undefined, targetCountry);
+    } else if (type.includes("Ngoài Nước") || type.includes("International")) {
+      nav("tour-nuoc-ngoai", undefined, targetCountry);
+    } else if (["Châu Âu", "Tây Âu", "Đông Âu", "Nam Âu"].includes(dest)) {
+      nav("tour-chau-au", undefined, targetCountry);
+    } else if (dest === "Hoa Kỳ") {
+      nav("tour-chau-my", undefined, targetCountry);
+    } else if (dest) {
+      nav("tour", undefined, targetCountry);
+    } else {
+      nav("tour", undefined, "Tất cả quốc gia");
+    }
   };
 
   return (
@@ -688,8 +715,10 @@ function HomePage({
                   onChange={(e) => setDest(e.target.value)}
                 >
                   <option value="" className="text-gray-400">{t(lang, "Bạn muốn đi đâu?", "Where to?")}</option>
-                  {["Việt Nam (Miền Bắc - Đà Lạt - Đà Nẵng - Miền Tây)", "Đài Loan", "Nhật Bản", "Dubai", "Bhutan", "Thổ Nhĩ Kỳ", "Tây Âu (Pháp - Thụy Sĩ - Ý)", "Đông Âu (Áo - Séc - Đức - Hungary)", "Nam Âu (Tây Ban Nha - Bồ Đào Nha - Maroc)"].map((d) => (
-                    <option key={d} value={d} className="text-[#003B5C] font-semibold">{d}</option>
+                  {destinationOptions.map((d) => (
+                    <option key={d.value} value={d.value} className="text-[#003B5C] font-semibold">
+                      {t(lang, d.label, d.enLabel)}
+                    </option>
                   ))}
                 </select>
                 <ChevronDown className="absolute right-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#003B5C]/45 pointer-events-none" />
@@ -710,10 +739,10 @@ function HomePage({
                   <option value="">{t(lang, "Tất cả loại tour", "All tour types")}</option>
                   <option>{t(lang, "Tour Châu Á", "Asia Tours")}</option>
                   <option>{t(lang, "Tour Châu Âu", "Europe Tours")}</option>
+                  <option>{t(lang, "Tour Châu Mỹ", "Americas Tours")}</option>
                   <option>{t(lang, "Tour Nước Ngoài", "International")}</option>
                   <option>{t(lang, "Tour Trong Nước", "Domestic")}</option>
                   <option>Golf Trip</option>
-                  <option>{t(lang, "Hành Hương Công Giáo", "Catholic Pilgrimage")}</option>
                 </select>
                 <ChevronDown className="absolute right-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#003B5C]/45 pointer-events-none" />
               </div>
@@ -983,49 +1012,6 @@ function HomePage({
         </section>
       )}
 
-      {/* ── CỤM 5: TOUR HÀNH HƯƠNG TÂM LINH ── */}
-      {hanhHuongTours.length > 0 && (
-        <section className="max-w-7xl mx-auto px-4 my-16 overflow-visible">
-          <Motion.div 
-            initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.3 }}
-            variants={fadeInUp}
-            className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4"
-          >
-            <div>
-              <p className="text-[#00A651] text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase mb-2 flex items-center gap-2">
-                <span className="w-8 h-0.5 bg-[#00A651] rounded-full" /> {t(lang, "HÀNH TRÌNH TÂM LINH", "SPIRITUAL JOURNEYS")}
-              </p>
-              <h2 className="text-3xl md:text-5xl font-black text-[#003B5C] tracking-tight uppercase">
-                {t(lang, "TOUR HÀNH HƯƠNG", "PILGRIMAGE TOURS")}
-              </h2>
-              <p className="mt-2 text-sm md:text-base text-gray-500 font-medium">
-                {t(lang, "Chiêm bái các thánh tích Phật giáo & Công giáo linh thiêng trong nước và quốc tế.", "Sacred Buddhist & Catholic pilgrimage journeys in Vietnam and around the world.")}
-              </p>
-            </div>
-            <button 
-              onClick={() => nav("tour-hanh-huong")} 
-              className="text-[#1e64ae] font-black text-xs md:text-sm flex items-center gap-2 hover:gap-3 transition-all group bg-white/80 hover:bg-white backdrop-blur-md px-5 py-2.5 rounded-full border border-white/80 shadow-sm hover:shadow cursor-pointer"
-            >
-              <span>{t(lang, "Xem tất cả tour hành hương", "View all pilgrimage tours")}</span>
-              <ArrowRight className="w-4 h-4 group-hover:text-[#00A651] transition-colors" />
-            </button>
-          </Motion.div>
-
-          {/* 4 Cards Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {hanhHuongTours.map((tour, index) => (
-              <LiquidTourCard
-                key={tour.id}
-                tour={tour}
-                index={index}
-                onSelect={(t) => setSelectedHomeTour(t)}
-                onBook={(t) => setSelectedHomeTour(t)}
-              />
-            ))}
-          </div>
-        </section>
-      )}
-
       {/* ── Home Page Tour Detail Modal ── */}
       <AnimatePresence>
         {selectedHomeTour && (
@@ -1138,6 +1124,8 @@ function AppContent() {
   const { lang, setLang } = useLang();
 
   const [page, setPage] = useState<Page>("home");
+  const [tourCountry, setTourCountry] = useState<string>("Tất cả quốc gia");
+  const [tourResetKey, setTourResetKey] = useState<number>(0);
   const [visaTab, setVisaTab] = useState<string>("Tư vấn Visa");
   const [thongTinTab, setThongTinTab] = useState<string>("Tất cả");
   const [isFormOpen, setIsFormOpen] = useState(false);
@@ -1215,8 +1203,10 @@ function AppContent() {
     lastPromoTime.current = Date.now();
   };
 
-  const navigateTo = (p: Page, tab?: string) => {
+  const navigateTo = (p: Page, tab?: string, country?: string) => {
     setPage(p);
+    setTourCountry(country || "Tất cả quốc gia");
+    setTourResetKey((k) => k + 1);
     if (tab && p === "visa") setVisaTab(tab);
     if (tab && p === "thong-tin") setThongTinTab(tab);
     if (!tab && p === "thong-tin") setThongTinTab("Tất cả");
@@ -1486,7 +1476,14 @@ function AppContent() {
           />
         )}
         {page === "gioi-thieu" && <GioiThieuPage />}
-        {page.startsWith("tour") && <TourPage category={page} openForm={() => setIsFormOpen(true)} />}
+        {page.startsWith("tour") && (
+          <TourPage
+            category={page}
+            defaultCountry={tourCountry}
+            resetKey={tourResetKey}
+            openForm={() => setIsFormOpen(true)}
+          />
+        )}
         {page === "golf" && <GolfPage />}
         {page === "ve-may-bay" && <VeMayBayPage openForm={() => setIsFormOpen(true)} />}
         {page === "visa" && <VisaPage defaultTab={visaTab} />}

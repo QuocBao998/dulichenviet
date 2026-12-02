@@ -34,9 +34,6 @@ const PAGE_TITLE: Record<string, { vi: string; en: string }> = {
   "tour-chau-au":              { vi: "Tour Du Lịch Châu Âu",          en: "Europe Tours" },
   "tour-chau-my":              { vi: "Tour Du Lịch Châu Mỹ",          en: "Americas Tours" },
   "tour-gio-chot":             { vi: "Tour Giờ Chót – Giá Sốc",       en: "Last Minute Deals" },
-  "tour-hanh-huong":           { vi: "Tour Hành Hương Tâm Linh",      en: "Pilgrimage Tours" },
-  "tour-hanh-huong-cong-giao": { vi: "Tour Hành Hương Công Giáo",     en: "Catholic Pilgrimage" },
-  "tour-hanh-huong-phat-giao": { vi: "Tour Hành Hương Phật Giáo",     en: "Buddhist Pilgrimage" },
 };
 
 function getPageRange(cur: number, total: number): (number | "...")[] {
@@ -46,12 +43,87 @@ function getPageRange(cur: number, total: number): (number | "...")[] {
   return [1, "...", cur - 1, cur, cur + 1, "...", total];
 }
 
-export function TourPage({ category = "tour", openForm }: { category?: string; openForm?: () => void }) {
+function normalizeVi(str: string): string {
+  return str
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const COUNTRY_KEYWORD_ALIASES: Record<string, string> = {
+  "vietnam": "Việt Nam",
+  "viet nam": "Việt Nam",
+  "trung quoc": "Trung Quốc",
+  "china": "Trung Quốc",
+  "han quoc": "Hàn Quốc",
+  "korea": "Hàn Quốc",
+  "nhat ban": "Nhật Bản",
+  "japan": "Nhật Bản",
+  "dai loan": "Đài Loan",
+  "taiwan": "Đài Loan",
+  "hong kong": "Hong Kong",
+  "hongkong": "Hong Kong",
+  "thai lan": "Thái Lan",
+  "thailand": "Thái Lan",
+  "singapore": "Singapore",
+  "malaysia": "Malaysia",
+  "indonesia": "Indonesia",
+  "bali": "Indonesia",
+  "philippines": "Philippines",
+  "campuchia": "Campuchia",
+  "cambodia": "Campuchia",
+  "lao": "Lào",
+  "laos": "Lào",
+  "dubai": "Dubai - UAE",
+  "uae": "Dubai - UAE",
+  "dubai - uae": "Dubai - UAE",
+  "bhutan": "Bhutan",
+  "tho nhi ky": "Thổ Nhĩ Kỳ",
+  "turkey": "Thổ Nhĩ Kỳ",
+  "chau au": "Châu Âu",
+  "europe": "Châu Âu",
+  "tay au": "Tây Âu",
+  "dong au": "Đông Âu",
+  "nam au": "Nam Âu",
+  "hoa ky": "Hoa Kỳ",
+  "my": "Hoa Kỳ",
+  "nuoc my": "Hoa Kỳ",
+  "usa": "Hoa Kỳ",
+};
+
+function findMatchingCountryByKeyword(rawQuery: string): string | null {
+  const q = normalizeVi(rawQuery);
+  if (!q) return null;
+  if (COUNTRY_KEYWORD_ALIASES[q]) {
+    return COUNTRY_KEYWORD_ALIASES[q];
+  }
+  for (const c of COUNTRIES) {
+    if (c === "Tất cả quốc gia") continue;
+    if (normalizeVi(c) === q) return c;
+  }
+  return null;
+}
+
+export function TourPage({
+  category = "tour",
+  defaultCountry = "Tất cả quốc gia",
+  resetKey = 0,
+  openForm,
+}: {
+  category?: string;
+  defaultCountry?: string;
+  resetKey?: number;
+  openForm?: () => void;
+}) {
   const { lang } = useLang();
   
   // Filter states
   const [searchText, setSearchText] = useState("");
-  const [selectedCountry, setSelectedCountry] = useState("Tất cả quốc gia");
+  const [selectedCountry, setSelectedCountry] = useState(defaultCountry || "Tất cả quốc gia");
   const [selectedPriceRange, setSelectedPriceRange] = useState<string>("all");
   const [selectedDuration, setSelectedDuration] = useState<string>("all");
   const [selectedAirline, setSelectedAirline] = useState<string>("all");
@@ -69,6 +141,11 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
     return ["Tất cả hãng", ...list];
   }, []);
 
+  // Sync country filter when navigating from HomePage search or submenus (including re-clicking same menu)
+  useEffect(() => {
+    setSelectedCountry(defaultCountry || "Tất cả quốc gia");
+  }, [category, defaultCountry, resetKey]);
+
   // Reset to page 1 on filter modification
   useEffect(() => {
     setCurrentPage(1);
@@ -79,15 +156,6 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
     // Categories without provided files yet -> return [] to display the empty state matching user request
     if (category === "tour-gio-chot") {
       return [];
-    }
-    if (category === "tour-hanh-huong") {
-      return TOUR_DATASET.Tour_Hanh_Huong;
-    }
-    if (category === "tour-hanh-huong-cong-giao") {
-      return TOUR_DATASET.Tour_Hanh_Huong.filter(t => t.cats.includes("hanh-huong-cong-giao"));
-    }
-    if (category === "tour-hanh-huong-phat-giao") {
-      return TOUR_DATASET.Tour_Hanh_Huong.filter(t => t.cats.includes("hanh-huong-phat-giao"));
     }
     if (category === "tour-trong-nuoc") {
       return TOUR_DATASET.Tour_Trong_Nuoc;
@@ -159,7 +227,7 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
         return c === "hong kong" || c === "hongkong" || cats.includes("hong-kong") || tour.id.startsWith("tour-hk-");
 
       case "thái lan":
-        return c === "thái lan" || cats.includes("thai-lan") || tour.id.startsWith("tour-th-");
+        return c === "thái lan" || c.includes("thái lan") || cats.includes("thai-lan") || tour.id.startsWith("tour-th-");
 
       case "singapore":
         return c.includes("singapore") || cats.includes("singapore") || tour.id.startsWith("tour-sin-");
@@ -201,16 +269,111 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
         return region.includes("châu âu") || cats.includes("chau-au") || tour.id.startsWith("tour-eu-");
 
       case "hoa kỳ":
-        return c.includes("hoa kỳ") || c.includes("mỹ") || cats.includes("chau-my") || cats.includes("hoa-ky") || tour.id.startsWith("tour-us-");
+        return c.includes("hoa kỳ") || c.includes("nước mỹ") || c === "mỹ" || c.includes("(mỹ)") || cats.includes("chau-my") || cats.includes("hoa-ky") || tour.id.startsWith("tour-us-");
 
       default:
         return c.includes(target);
     }
   };
 
+  // Keyword matching with Vietnamese accent normalization & country/region recognition
+  const matchesKeyword = (tour: TourItem, rawQuery: string): boolean => {
+    const q = normalizeVi(rawQuery);
+    if (!q) return true;
+
+    const matchedCountry = findMatchingCountryByKeyword(rawQuery);
+    if (matchedCountry) {
+      if (matchesCountry(tour, matchedCountry)) return true;
+      // Avoid "my" (USA) falsely matching "My Tho"
+      if (q === "my") return false;
+    }
+
+    const matchesTitle = normalizeVi(tour.title).includes(q);
+    const matchesItinerary = normalizeVi(tour.itinerary).includes(q);
+    const matchesTourCountry = normalizeVi(tour.country).includes(q);
+    const matchesRegion = normalizeVi(tour.region || "").includes(q);
+    const matchesCode = normalizeVi(tour.code).includes(q);
+    const matchesHighlights = tour.highlights.some(hl => normalizeVi(hl).includes(q));
+    const matchesCats = (tour.cats || []).some(cat => normalizeVi(cat.replace(/-/g, " ")).includes(q));
+    return matchesTitle || matchesItinerary || matchesTourCountry || matchesRegion || matchesCode || matchesHighlights || matchesCats;
+  };
+
+  // When a specific country OR search keyword is active inside any submenu, search across ALL_TOURS
+  // so users can freely search/jump to any country or destination from any nested submenu.
+  const searchPool = useMemo(() => {
+    if (selectedCountry !== "Tất cả quốc gia" || searchText.trim() !== "") {
+      return ALL_TOURS;
+    }
+    return baseTours;
+  }, [baseTours, selectedCountry, searchText]);
+
+  const keywordMatchedCountry = useMemo(
+    () => findMatchingCountryByKeyword(searchText),
+    [searchText]
+  );
+
+  const isOutsideCategoryScope = useMemo(() => {
+    if (category === "tour") return false;
+    const hasCountryFilter = selectedCountry !== "Tất cả quốc gia";
+    const hasKeywordFilter = searchText.trim() !== "";
+    if (!hasCountryFilter && !hasKeywordFilter) return false;
+
+    const matchesActiveFilters = (tour: TourItem) => {
+      if (hasCountryFilter && !matchesCountry(tour, selectedCountry)) return false;
+      if (hasKeywordFilter && !matchesKeyword(tour, searchText)) return false;
+      return true;
+    };
+
+    const baseMatches = baseTours.filter(matchesActiveFilters).length;
+    const allMatches = ALL_TOURS.filter(matchesActiveFilters).length;
+    return baseMatches === 0 || allMatches > baseMatches;
+  }, [baseTours, category, selectedCountry, searchText]);
+
+  const displayTitle = useMemo(() => {
+    if (!isOutsideCategoryScope) return pageTitle;
+    if (selectedCountry !== "Tất cả quốc gia") {
+      return { vi: `Tour Du Lịch ${selectedCountry}`, en: `${selectedCountry} Tours` };
+    }
+    if (keywordMatchedCountry) {
+      return { vi: `Tour Du Lịch ${keywordMatchedCountry}`, en: `${keywordMatchedCountry} Tours` };
+    }
+    const trimmed = searchText.trim();
+    return { vi: `Tìm Kiếm: "${trimmed}"`, en: `Search: "${trimmed}"` };
+  }, [isOutsideCategoryScope, pageTitle, selectedCountry, keywordMatchedCountry, searchText]);
+
+  const handleSearchTextChange = (nextVal: string) => {
+    setSearchText(nextVal);
+    if (selectedCountry !== "Tất cả quốc gia" && nextVal.trim()) {
+      const bothMatch = ALL_TOURS.some(
+        tour => matchesCountry(tour, selectedCountry) && matchesKeyword(tour, nextVal)
+      );
+      if (!bothMatch) {
+        const keywordOnlyMatches = ALL_TOURS.some(tour => matchesKeyword(tour, nextVal));
+        if (keywordOnlyMatches) {
+          setSelectedCountry("Tất cả quốc gia");
+        }
+      }
+    }
+  };
+
+  const handleCountryChange = (nextCountry: string) => {
+    setSelectedCountry(nextCountry);
+    if (nextCountry !== "Tất cả quốc gia" && searchText.trim()) {
+      const bothMatch = ALL_TOURS.some(
+        tour => matchesCountry(tour, nextCountry) && matchesKeyword(tour, searchText)
+      );
+      if (!bothMatch) {
+        const countryOnlyMatches = ALL_TOURS.some(tour => matchesCountry(tour, nextCountry));
+        if (countryOnlyMatches) {
+          setSearchText("");
+        }
+      }
+    }
+  };
+
   // Main filter pipeline
   const filteredTours = useMemo(() => {
-    return baseTours.filter(tour => {
+    return searchPool.filter(tour => {
       // 1. Strict Country Filter
       if (selectedCountry !== "Tất cả quốc gia") {
         if (!matchesCountry(tour, selectedCountry)) {
@@ -249,22 +412,16 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
         }
       }
 
-      // 5. Keyword search: title, itinerary, highlights, country, code
+      // 5. Keyword search: normalized title, itinerary, highlights, country, region, code
       if (searchText.trim()) {
-        const q = searchText.toLowerCase().trim();
-        const matchesTitle = tour.title.toLowerCase().includes(q);
-        const matchesItinerary = tour.itinerary.toLowerCase().includes(q);
-        const matchesTourCountry = tour.country.toLowerCase().includes(q);
-        const matchesCode = tour.code.toLowerCase().includes(q);
-        const matchesHighlights = tour.highlights.some(hl => hl.toLowerCase().includes(q));
-        if (!matchesTitle && !matchesItinerary && !matchesTourCountry && !matchesCode && !matchesHighlights) {
+        if (!matchesKeyword(tour, searchText)) {
           return false;
         }
       }
 
       return true;
     });
-  }, [baseTours, selectedCountry, selectedPriceRange, selectedDuration, selectedAirline, searchText]);
+  }, [searchPool, selectedCountry, selectedPriceRange, selectedDuration, selectedAirline, searchText]);
 
   // Sorting
   const sortedTours = useMemo(() => {
@@ -320,7 +477,7 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
             transition={{ duration: 0.25 }}
           >
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-[#003B5C] tracking-tight mb-1.5">
-              {t(lang, pageTitle.vi, pageTitle.en)}
+              {t(lang, displayTitle.vi, displayTitle.en)}
             </h1>
             <p className="text-[#134E6F] text-xs sm:text-sm md:text-[15px] max-w-2xl mx-auto font-medium">
               {t(
@@ -402,14 +559,14 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
                   <input
                     type="text"
                     value={searchText}
-                    onChange={(e) => setSearchText(e.target.value)}
+                    onChange={(e) => handleSearchTextChange(e.target.value)}
                     placeholder={t(lang, "Tên tour, điểm đến, Phú Sĩ...", "Tour name, destination...")}
                     className="w-full pl-10 pr-9 py-3 rounded-2xl text-xs font-bold text-[#003B5C] placeholder:text-gray-400 bg-white border border-gray-200/80 focus:border-[#00A651] focus:outline-none focus:ring-2 focus:ring-[#00A651]/20 transition-all shadow-xs"
                   />
                   <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                   {searchText && (
                     <button
-                      onClick={() => setSearchText("")}
+                      onClick={() => handleSearchTextChange("")}
                       className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
                     >
                       <X className="w-4 h-4" />
@@ -427,7 +584,7 @@ export function TourPage({ category = "tour", openForm }: { category?: string; o
                 <div className="relative">
                   <select
                     value={selectedCountry}
-                    onChange={(e) => setSelectedCountry(e.target.value)}
+                    onChange={(e) => handleCountryChange(e.target.value)}
                     className="w-full pl-4 pr-10 py-3 rounded-2xl text-xs font-bold text-[#003B5C] bg-white border border-gray-200/80 appearance-none cursor-pointer focus:border-[#1e64ae] focus:outline-none focus:ring-2 focus:ring-[#1e64ae]/20 transition-all shadow-xs"
                   >
                     {COUNTRIES.map((c) => (
