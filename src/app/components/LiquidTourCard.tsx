@@ -4,26 +4,24 @@ import { Clock, Plane, Navigation, ArrowRight, Star, CheckCircle } from "lucide-
 import { TourItem } from "../../data/toursData";
 import { useLang, t } from "../App";
 
-// Danh sách ảnh phong cảnh du lịch thực tế độ phân giải cao thay thế hoàn toàn placeholder 600x400
+// Danh sách ảnh phong cảnh du lịch thực tế độ phân giải cao, sáng rực rỡ thay thế hoàn toàn placeholder 600x400
 export const SCENIC_TRAVEL_FALLBACKS = [
-  "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=1000&q=85", // Đài Bắc / Tháp 101 lung linh
-  "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1000&q=85", // Núi Phú Sỹ & Chùa Chureito
-  "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1000&q=85", // Hoa anh đào Nhật Bản nở rộ
-  "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1000&q=85", // Cố đô Kyoto mùa thu lá đỏ Momiji
-  "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1000&q=85", // Đền Fushimi Inari Kyoto
-  "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&q=85", // Biển đảo nhiệt đới Bali / Phuket
-  "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1000&q=85", // Tháp Eiffel Paris tráng lệ
-  "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1000&q=85", // Làng ven biển Cinque Terre Ý
-  "https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=1000&q=85", // Đảo Nami Hàn Quốc mùa thu
-  "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1000&q=85", // Bờ Tây Hoa Kỳ hẻm núi Grand Canyon
+  "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=1000&q=85", // Đài Bắc rực rỡ
+  "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85", // Núi Phú Sỹ & Hoa anh đào trời xanh
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg", // Làng cổ Shirakawa-go nắng vàng
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg", // Chùa Wat Arun Bangkok rực nắng
+  "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=1000&q=85", // Biển xanh ngọc Phuket
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg", // Quảng trường Seville Tây Ban Nha
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg", // Làng sắc màu Gamcheon Busan
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg", // Horseshoe Bend Bờ Tây Hoa Kỳ
 ];
 
 export const DOMESTIC_TRAVEL_FALLBACKS = [
-  "https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&q=85", // Vịnh Hạ Long
+  "https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&q=85", // Vịnh Hạ Long nắng xanh
   "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=1000&q=85", // Tràng An Ninh Bình
-  "https://images.unsplash.com/photo-1643799297057-374040b7db1b?w=1000&q=85", // Đà Lạt
-  "https://images.unsplash.com/photo-1603852452378-a4e8d84324a2?w=1000&q=85", // Cầu Vàng Đà Nẵng
-  "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85", // Miền Tây Sông Nước
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg/960px-The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg", // Cầu Vàng Bà Nà Đà Nẵng
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg/960px-M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg", // Chợ nổi Cái Răng Miền Tây
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tr%C3%A0_S%C6%B0_1.jpg/960px-Tr%C3%A0_S%C6%B0_1.jpg", // Rừng tràm Trà Sư An Giang
 ];
 
 export function getSafeTourImage(tour: TourItem, idx = 0): string {

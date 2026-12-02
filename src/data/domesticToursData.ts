@@ -1,4 +1,5 @@
 import type { TourItem } from "./toursData";
+import dalatFlowerImg from "../assets/images/dalat_flower_park_1796186703789.jpg";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // DANH SÁCH 9 TOUR DU LỊCH TRONG NƯỚC CHÍNH THỨC TỪ FILE PDF ÉN VIỆT GROUP
@@ -154,13 +155,13 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-trung", "mien-nam", "da-lat", "viet-nam"],
     badge: "Xe Limousine / Ghế Ngồi",
-    image: "https://images.unsplash.com/photo-1643799297057-374040b7db1b?w=1000&q=85",
+    image: dalatFlowerImg,
     departure: "Tối Thứ 5 hàng tuần",
     isFeatured: true,
     pdfFile: "ĐÀ LẠT – LẠC HƯ CỔ TRẤN EV - HDT.pdf",
     pdfUrl: "/assets/aistudio/_A__LA_T___LA_C_HU__CO___TRA__N_EV_-_HDT_ab682049.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1643799297057-374040b7db1b?w=1000&q=85",
+      dalatFlowerImg,
       "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
       "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=1000&q=85"
     ],
@@ -249,13 +250,13 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-trung", "da-nang", "hoi-an", "hue", "viet-nam"],
     badge: "KS 3 Sao ĐN & 4 Sao Huế",
-    image: "https://images.unsplash.com/photo-1603852452378-a4e8d84324a2?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg/960px-The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg",
     departure: "Thứ 4 & Thứ 7 hàng tuần",
     isFeatured: true,
     pdfFile: "TOUR ĐÀ NẴNG - HUẾ 4N3D EVG - SB.pdf",
     pdfUrl: "/assets/aistudio/TOUR__A__NA__NG_-_HUE___4N3D_EVG_-_SB_62579f9a.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1603852452378-a4e8d84324a2?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg/960px-The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg",
       "https://images.unsplash.com/photo-1787057438775-c278a5f17e0c?w=1000&q=85",
       "https://images.unsplash.com/photo-1752154970559-20c5b80b7db2?w=1000&q=85",
       "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=1000&q=85"
@@ -351,12 +352,12 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-nam", "mien-tay", "can-tho", "viet-nam"],
     badge: "Khởi Hành Hàng Ngày",
-    image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg/960px-M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg",
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 1 NGÀY CHỢ NỔI - CỒN SƠN.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_1_NGA_Y_CHO___NO__I_-_CO__N_SO_N_900dfb2f.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg/960px-M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg",
       "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
       "https://images.unsplash.com/photo-1533669955142-6a73332af4db?w=1000&q=85"
     ],
@@ -412,12 +413,12 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-nam", "mien-tay", "my-tho", "ben-tre", "viet-nam"],
     badge: "Khởi Hành Hàng Ngày",
-    image: "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg/960px-Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg",
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 1 NGÀY MỸ THO BẾN TRE.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_1_NGA_Y_MY__THO_BE__N_TRE_7a227f5c.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg/960px-Ph%C6%B0%E1%BB%9Dng_M%E1%BB%B9_Tho.jpg",
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
       "https://images.unsplash.com/photo-1555921015-5532091f6026?w=1000&q=85"
     ],
@@ -474,12 +475,12 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-nam", "mien-tay", "my-tho", "ben-tre", "can-tho", "viet-nam"],
     badge: "Hàng Ngày • KS 3 Sao",
-    image: "https://images.unsplash.com/photo-1555921015-5532091f6026?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg",
     departure: "Khởi hành hàng ngày",
     pdfFile: "EV - TNB MIỀN TÂY 2N1D MỸ THO - CỒN SƠN - CẦN THƠ.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_MIE__N_TA_Y_2N1D_MY__THO_-_CO__N_SO_N_-_CA__N_THO__1faac024.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1555921015-5532091f6026?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/960px-Can-tho-tuonglamphotos.jpg",
       "https://images.unsplash.com/photo-1626743656249-5d8fa287b941?w=1000&q=85",
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85"
     ],
@@ -548,12 +549,12 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-nam", "mien-tay", "my-tho", "can-tho", "ca-mau", "viet-nam"],
     badge: "T3, T6, CN • KS 3 Sao",
-    image: "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg/960px-Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg",
     departure: "Thứ 3, Thứ 6 & Chủ Nhật",
     pdfFile: "EV - TNB Mỹ Tho - Cần Thơ – Sóc Trăng - Bạc Liêu – Cà Mau 3N2D.pdf",
     pdfUrl: "/assets/aistudio/EV_-_TNB_My__Tho_-_Ca__n_Tho____So_c_Tra_ng_-_Ba_c_Lie_u___Ca__Mau_3N2D_ac506dbc.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg/960px-Ch%C3%B9a_D%C6%A1i_%2845715215502%29.jpg",
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85",
       "https://images.unsplash.com/photo-1787285006254-db088233fa8d?w=1000&q=85"
     ],
@@ -633,12 +634,12 @@ export const TOUR_TRONG_NUOC_DATASET: TourItem[] = [
     category: "trong-nuoc",
     cats: ["all", "trong-nuoc", "mien-nam", "mien-tay", "my-tho", "ben-tre", "chau-doc", "can-tho", "ca-mau", "viet-nam"],
     badge: "T2, T5, T7 • KS 3 Sao",
-    image: "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tr%C3%A0_S%C6%B0_1.jpg/960px-Tr%C3%A0_S%C6%B0_1.jpg",
     departure: "Thứ 2, Thứ 5 & Thứ 7",
     pdfFile: "EVG TNB MỸ THO – BẾN TRE – CHÂU ĐỐC - CẦN THƠ – SÓC TRĂNG – BẠC LIÊU – CÀ MAU 4N3D.pdf",
     pdfUrl: "/assets/aistudio/EVG_TNB_MY__THO___BE__N_TRE___CHA_U__O__C_-_CA__N_THO____SO_C_TRA_NG___BA_C_LIE_U___CA__MAU_4N3D_fc6dd0cd.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tr%C3%A0_S%C6%B0_1.jpg/960px-Tr%C3%A0_S%C6%B0_1.jpg",
       "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?w=1000&q=85",
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1000&q=85"
     ],

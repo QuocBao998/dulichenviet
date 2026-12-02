@@ -1,4 +1,7 @@
 import { TOUR_TRONG_NUOC_DATASET } from "./domesticToursData";
+import parisSunnyImg from "../assets/images/paris_sunny_blossoms_1796186703426.jpg";
+import namiAutumnImg from "../assets/images/nami_golden_autumn_1796186705314.jpg";
+import dubaiSunnyImg from "../assets/images/dubai_sunny_skyline_1796186705318.jpg";
 
 export interface FlightInfo {
   airline: string;
@@ -234,12 +237,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dai-loan", "chau-a"],
     badge: "Giá Siêu Ưu Đãi",
-    image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg",
     departure: "Khởi hành định kỳ thứ 5 hàng tuần",
     isFeatured: true,
     pdfFile: "ĐÀO VIÊN - ĐÀI BẮC - ĐÀI TRUNG - CAO HÙNG 5N4D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg",
       "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?w=800&q=80",
       "https://images.unsplash.com/photo-1549693578-d683be217e58?w=800&q=80",
       "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=800&q=80"
@@ -364,12 +367,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Mùa Đông Tuyết Trắng",
-    image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
     departure: "Mùa Đông & Tết Nguyên Đán",
     isFeatured: true,
     pdfFile: "MÙA ĐÔNG CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
       "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80",
       "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
       "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80"
@@ -502,12 +505,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Mùa Thu Lá Đỏ",
-    image: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1080&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg",
     departure: "Mùa Thu (Tháng 9, 10, 11)",
     isFeatured: true,
     pdfFile: "MÙA THU CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1080&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg",
       "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1000&q=85",
       "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80",
       "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
@@ -639,12 +642,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Hoa Anh Đào Sakura",
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1000&q=85",
+    image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
     departure: "Mùa Xuân & Tết 2027",
     isFeatured: true,
     pdfFile: "MÙA XUÂN CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1000&q=85",
+      "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
       "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
       "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=80",
       "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800&q=80"
@@ -778,12 +781,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dubai", "chau-a"],
     badge: "Đẳng Cấp 5 Sao",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1000&q=85",
+    image: dubaiSunnyImg,
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "EVG - THT DUBAI 5N4D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1000&q=85",
+      dubaiSunnyImg,
       "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
       "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
       "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800&q=80"
@@ -909,12 +912,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "bhutan", "chau-a"],
     badge: "Vương Quốc Hạnh Phúc",
-    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
     departure: "Khởi hành định kỳ hàng tháng",
     isFeatured: true,
     pdfFile: "EVG -SB BHUTAN 5N4D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
       "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80",
       "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80"
     ],
@@ -1039,12 +1042,12 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "tho-nhi-ky", "chau-a"],
     badge: "Khinh Khí Cầu Á - Âu",
-    image: "https://images.unsplash.com/photo-1527838832700-5059252407fa?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "ISTANBUL - BURSA - KUSADASI - PAMUKKALE - CAPPADOCIA 8N7D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1527838832700-5059252407fa?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/960px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
       "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80",
       "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&q=80",
       "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80"
@@ -1203,12 +1206,12 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "chau-au", "tay-ban-nha", "bo-dao-nha", "maroc"],
     badge: "Liên Lục Địa Âu - Phi",
-    image: "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
     departure: "20/10 – 01/11",
     isFeatured: true,
     pdfFile: "HANH TRINH KHAM PHA NAM AU MAROC - TAY BAN NHA - BO DAO NHA 13N12D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
       "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800&q=80",
       "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
       "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800&q=80"
@@ -1430,12 +1433,12 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "chau-au", "ao", "sec", "duc", "hungary"],
     badge: "Kiệt Tác Sông Danube",
-    image: "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
     departure: "15/8, 19/9, 17/10, 14/11/2026",
     isFeatured: true,
     pdfFile: "LANG MAN SONG DANUBE MOT KIET TAC DONG AU 10N9D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
       "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800&q=80",
       "https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?w=800&q=80",
       "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
@@ -1633,12 +1636,12 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "chau-au", "phap", "thuy-sy", "y", "vatican"],
     badge: "Cung Đường Vàng Tây Âu",
-    image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1000&q=85",
+    image: parisSunnyImg,
     departure: "15/10/2026",
     isFeatured: true,
     pdfFile: "HANH TRINH TAY AU PHAP - THUY SY - Y - VATICAN 10N9D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1000&q=85",
+      parisSunnyImg,
       "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&q=80",
       "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800&q=80",
       "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"
@@ -2186,13 +2189,13 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "chau-my", "hoa-ky", "my"],
     badge: "Kỳ Quan Bờ Tây Sa Mạc",
-    // Ảnh đại diện phù hợp: Tuyệt tác Hẻm núi Linh Dương Antelope Canyon sa thạch đỏ rực kỳ ảo
-    image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000&q=85",
+    // Ảnh đại diện phù hợp: Tuyệt tác Khúc quanh Móng Ngựa Horseshoe Bend rực rỡ ánh nắng
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg",
     departure: "Tháng 11 (01, 22) & Tháng 12 (11, 27)",
     isFeatured: true,
     pdfFile: "DU LICH BO TAY HOA KY 8N7D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000&q=85", // Antelope Canyon
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg", // Horseshoe Bend Grand Canyon
       "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80", // Monument Valley
       "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80", // Horseshoe Bend
       "https://images.unsplash.com/photo-1546412414-e1885259563a?w=800&q=80"  // San Diego USS Midway
@@ -2364,12 +2367,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "thai-lan"],
     badge: "Siêu Hot Bán Chạy",
-    image: "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "XU SO CHUA VANG THAI LAN BANGKOK PATTAYA 5N4D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
       "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80",
       "https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=800&q=80",
       "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&q=80"
@@ -2643,12 +2646,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "campuchia"],
     badge: "Giá Cực Tốt · Khởi Hành Thường Xuyên",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
     departure: "Khởi hành Thứ 5 hàng tuần",
     isFeatured: true,
     pdfFile: "XU SO CHUA THAP CAMPUCHIA SIEM REAP PHNOM PENH 4N3D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
       "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80",
       "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80",
       "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800&q=80"
@@ -2920,12 +2923,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "indonesia", "bali"],
     badge: "Bay Thẳng Vietnam Airlines",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Broken_Bay%2C_Nusa_Penida.jpg/960px-Broken_Bay%2C_Nusa_Penida.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "KHAM PHA BALI VUOT THAC D TUKAD CLUB 4N3D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Broken_Bay%2C_Nusa_Penida.jpg/960px-Broken_Bay%2C_Nusa_Penida.jpg",
       "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80",
       "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&q=80",
       "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80"
@@ -3058,12 +3061,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "lao"],
     badge: "Tàu Cao Tốc Hiện Đại",
-    image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "DU LICH LAO VIENG CHAN LUANG PRABANG VANG VIENG 5N4D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
       "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80",
       "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=800&q=80",
       "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80"
@@ -3209,12 +3212,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "malaysia", "singapore"],
     badge: "Liên Tuyến 2 Quốc Gia",
-    image: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "DU LICH MALAYSIA SINGAPORE 5N4D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
       "https://images.unsplash.com/photo-1565967511849-76a60a516170?w=800&q=80",
       "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?w=800&q=80",
       "https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800&q=80"
@@ -3360,12 +3363,12 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "singapore"],
     badge: "Cuối Tuần Hấp Dẫn",
-    image: "https://images.unsplash.com/photo-1565967511849-76a60a516170?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "DU LICH KHAM PHA SINGAPORE 3N2D EVG-THT.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1565967511849-76a60a516170?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
       "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&q=80",
       "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?w=800&q=80",
       "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80"
@@ -3668,12 +3671,12 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Đầu Đông Tuyệt Sắc",
-    image: "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg",
     departure: "Khởi hành Thứ 3 & Thứ 6 hàng tuần (Tháng 11, 12)",
     isFeatured: true,
     pdfFile: "EV - TH ĐẦU ĐÔNG BUSAN - SEOUL.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg",
       "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
       "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
       "https://images.unsplash.com/photo-1583037189850-1921ae7c6c22?w=800&q=80"
@@ -3833,12 +3836,12 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Mùa Thu Lãng Mạn",
-    image: "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=1000&q=85",
+    image: namiAutumnImg,
     departure: "Khởi hành Thứ 5 & Thứ 7 hàng tuần (Mùa Thu Tháng 9, 10, 11)",
     isFeatured: true,
     pdfFile: "EV - TH MÙA THU HÀN QUỐC SEOUL - NAMI.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=1000&q=85",
+      namiAutumnImg,
       "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
       "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
       "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80"
@@ -3983,12 +3986,12 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Vui Chơi Everland",
-    image: "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
     departure: "Khởi hành Thứ 4 & Thứ 6 hàng tuần",
     isFeatured: true,
     pdfFile: "EVG - THT EVERLAND SEOUL NAMI.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
       "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&q=80",
       "https://images.unsplash.com/photo-1548115184-bc6544d06a58?w=800&q=80",
       "https://images.unsplash.com/photo-1578637387939-43c525550085?w=800&q=80"
@@ -4146,12 +4149,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "trung-quoc", "chau-a"],
     badge: "5★ Ô Trấn & No Shopping",
-    image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg/960px-Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg",
     departure: "Tháng 11: Ngày 04 & 11/11",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI - NAM KINH - Ô TRẤN - HÀNG CHÂU 6N5D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg/960px-Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg",
       "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
       "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
       "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80"
@@ -4300,12 +4303,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "trung-quoc", "chau-a"],
     badge: "Phim Trường Tam Quốc",
-    image: "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg/960px-%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg",
     departure: "Khởi hành định kỳ thứ 4 & thứ 7 hàng tuần (Tháng 5 - Tháng 12)",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI – VÔ TÍCH – TÔ CHÂU – HÀNG CHÂU 5N4D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg/960px-%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg",
       "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
       "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
       "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?w=800&q=80"
@@ -4445,12 +4448,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "trung-quoc", "chau-a"],
     badge: "Mì Cua Lông & 5★ Ô Trấn",
-    image: "https://images.unsplash.com/photo-1548013146-72479768bada?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
     departure: "Khởi hành hàng tuần Tháng 10, 11, 12",
     isFeatured: true,
     pdfFile: "THƯỢNG HẢI – Ô TRẤN – HÀNG CHÂU NO SHOPPING 6N5D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1548013146-72479768bada?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
       "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
       "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
       "https://images.unsplash.com/photo-1513415277900-a62401e19be4?w=800&q=80"
@@ -4602,12 +4605,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "hong-kong", "trung-quoc", "chau-a"],
     badge: "Cathay 5★ & No Shopping",
-    image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Island_Skyline_201108.jpg/960px-Hong_Kong_Island_Skyline_201108.jpg",
     departure: "Khởi hành Tháng 11: Ngày 05/11",
     isFeatured: true,
     pdfFile: "KHÁM PHÁ XỨ CẢNG THƠM HONGKONG FREEDAY.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Island_Skyline_201108.jpg/960px-Hong_Kong_Island_Skyline_201108.jpg",
       "https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=800&q=80",
       "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80",
       "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80"
@@ -4740,12 +4743,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "trung-quoc", "chau-a"],
     badge: "Đông Nhạc Thái Sơn",
-    image: "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/960px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg",
     departure: "Khởi hành hàng tuần (Tháng 9, 10, 11, 12)",
     isFeatured: true,
     pdfFile: "TẾ NAM – KHÚC PHỤ – THÁI SƠN – THANH ĐẢO 6N6D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/960px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg",
       "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
       "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
       "https://images.unsplash.com/photo-1544986581-efac024faf62?w=800&q=80"
@@ -4901,12 +4904,12 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "trung-quoc", "chau-a"],
     badge: "Thiên Đường Cửu Trại Câu",
-    image: "https://images.unsplash.com/photo-1544986581-efac024faf62?w=1000&q=85",
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
     departure: "Khởi hành hàng tuần (Tháng 8, 9, 10, 11, 12)",
     isFeatured: true,
     pdfFile: "THÀNH ĐÔ – CỬU TRẠI CÂU – CÔNG VIÊN GẤU TRÚC – LẠC SƠN ĐẠI PHẬT 6N5D.pdf",
     galleryImages: [
-      "https://images.unsplash.com/photo-1544986581-efac024faf62?w=1000&q=85",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
       "https://images.unsplash.com/photo-1527684651001-731c474bbb5a?w=800&q=80",
       "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80",
       "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80"
