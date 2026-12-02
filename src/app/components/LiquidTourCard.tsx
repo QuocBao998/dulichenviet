@@ -3,25 +3,29 @@ import { motion as Motion } from "motion/react";
 import { Clock, Plane, Navigation, ArrowRight, Star, CheckCircle } from "lucide-react";
 import { TourItem } from "../../data/toursData";
 import { useLang, t } from "../App";
+import namiAutumnFallbackImg from "../../assets/images/nami_golden_autumn_1796186705314.jpg";
+import parisSunnyFallbackImg from "../../assets/images/paris_sunny_blossoms_1796186703426.jpg";
+import dubaiSunnyFallbackImg from "../../assets/images/dubai_sunny_skyline_1796186705318.jpg";
+import dalatFlowerFallbackImg from "../../assets/images/dalat_flower_park_1796186703789.jpg";
 
 // Danh sách ảnh phong cảnh du lịch thực tế độ phân giải cao, sáng rực rỡ thay thế hoàn toàn placeholder 600x400
 export const SCENIC_TRAVEL_FALLBACKS = [
   "https://images.unsplash.com/photo-1508248467877-aec1b08de376?w=1000&q=85", // Đài Bắc rực rỡ
+  namiAutumnFallbackImg, // Đảo Nami mùa thu vàng Hàn Quốc
   "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85", // Núi Phú Sỹ & Hoa anh đào trời xanh
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg", // Làng cổ Shirakawa-go nắng vàng
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg", // Chùa Wat Arun Bangkok rực nắng
+  parisSunnyFallbackImg, // Paris nắng đẹp hoa nở
   "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=1000&q=85", // Biển xanh ngọc Phuket
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg", // Quảng trường Seville Tây Ban Nha
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg", // Làng sắc màu Gamcheon Busan
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg", // Horseshoe Bend Bờ Tây Hoa Kỳ
+  dubaiSunnyFallbackImg, // Dubai trời xanh rực rỡ
+  "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=1000&q=85", // Seoul Hàn Quốc rực nắng
+  "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=1000&q=85", // Đường phố Seoul nắng đẹp
 ];
 
 export const DOMESTIC_TRAVEL_FALLBACKS = [
   "https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&q=85", // Vịnh Hạ Long nắng xanh
+  dalatFlowerFallbackImg, // Công viên hoa Đà Lạt rực rỡ
   "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=1000&q=85", // Tràng An Ninh Bình
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg/960px-The_Golden_Bridge%2C_Ba_Na_Hills%2C_Vietnam.jpg", // Cầu Vàng Bà Nà Đà Nẵng
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg/960px-M%E1%BB%99t_c%E1%BA%A3nh_%E1%BB%9F_ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng.jpg", // Chợ nổi Cái Răng Miền Tây
-  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tr%C3%A0_S%C6%B0_1.jpg/960px-Tr%C3%A0_S%C6%B0_1.jpg", // Rừng tràm Trà Sư An Giang
 ];
 
 export function getSafeTourImage(tour: TourItem, idx = 0): string {
@@ -182,19 +186,29 @@ export const LiquidTourCard = React.forwardRef<HTMLDivElement, LiquidTourCardPro
       className="group relative flex flex-col rounded-[2.2rem] overflow-hidden bg-white border border-gray-100 shadow-[0_12px_40px_-10px_rgba(0,0,0,0.07)] hover:shadow-[0_20px_50px_-10px_rgba(30,100,174,0.18)] transition-all duration-300 cursor-pointer"
     >
       {/* ── Media slot with Top & Bottom Overlays ── */}
-      <div className="relative h-60 md:h-64 w-full overflow-hidden shrink-0 rounded-t-[2.2rem]">
+      <div className="relative h-60 md:h-64 w-full overflow-hidden shrink-0 rounded-t-[2.2rem] bg-gradient-to-br from-[#e6f2fa] via-[#f1f8fd] to-[#e4f3ea]">
         <img
+          key={tourImg}
           src={tourImg}
           alt={tour.title}
           referrerPolicy="no-referrer"
+          decoding="async"
+          loading={index < 6 ? "eager" : "lazy"}
           onError={(e) => {
             const target = e.currentTarget as HTMLImageElement;
-            target.onerror = null;
             const pool = tour.category === "trong-nuoc" ? DOMESTIC_TRAVEL_FALLBACKS : SCENIC_TRAVEL_FALLBACKS;
-            target.src = pool[index % pool.length];
+            const attempt = Number(target.dataset.fallbackAttempt || "0");
+            if (attempt < pool.length) {
+              target.dataset.fallbackAttempt = String(attempt + 1);
+              const nextSrc = pool[(index + attempt) % pool.length];
+              if (nextSrc && target.src !== nextSrc) {
+                target.src = nextSrc;
+                return;
+              }
+            }
+            target.onerror = null;
           }}
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-          loading="lazy"
         />
 
         {/* Diagonal Liquid Glass Sheen on Hover */}

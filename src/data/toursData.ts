@@ -5073,11 +5073,7 @@ export const COUNTRIES = [
   "Dubai - UAE",
   "Bhutan",
   "Thổ Nhĩ Kỳ",
-  "Châu Âu",
-  "Tây Âu",
-  "Đông Âu",
-  "Nam Âu",
-  "Hoa Kỳ"
+  "Châu Âu"
 ];
 
 export const PRICE_RANGES = [

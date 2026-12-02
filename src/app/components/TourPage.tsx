@@ -280,7 +280,18 @@ export function TourPage({
         return cats.includes("nam-au") || tour.id === "tour-eu-nam-au" || (region.includes("châu âu") && title.includes("nam âu"));
 
       case "châu âu":
-        return region.includes("châu âu") || cats.includes("chau-au") || tour.id.startsWith("tour-eu-");
+        return (
+          region.includes("châu âu") ||
+          cats.includes("chau-au") ||
+          tour.id.startsWith("tour-eu-") ||
+          c.includes("hoa kỳ") ||
+          c.includes("nước mỹ") ||
+          c === "mỹ" ||
+          c.includes("(mỹ)") ||
+          cats.includes("chau-my") ||
+          cats.includes("hoa-ky") ||
+          tour.id.startsWith("tour-us-")
+        );
 
       case "hoa kỳ":
         return c.includes("hoa kỳ") || c.includes("nước mỹ") || c === "mỹ" || c.includes("(mỹ)") || cats.includes("chau-my") || cats.includes("hoa-ky") || tour.id.startsWith("tour-us-");

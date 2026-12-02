@@ -708,10 +708,6 @@ function HomePage({
     { value: "Bhutan", label: "Bhutan", enLabel: "Bhutan" },
     { value: "Thổ Nhĩ Kỳ", label: "Thổ Nhĩ Kỳ", enLabel: "Turkey" },
     { value: "Châu Âu", label: "Châu Âu", enLabel: "Europe" },
-    { value: "Tây Âu", label: "Tây Âu (Pháp - Thụy Sĩ - Ý)", enLabel: "Western Europe (France - Switzerland - Italy)" },
-    { value: "Đông Âu", label: "Đông Âu (Áo - Séc - Đức - Hungary)", enLabel: "Eastern Europe (Austria - Czech - Germany - Hungary)" },
-    { value: "Nam Âu", label: "Nam Âu (Tây Ban Nha - Bồ Đào Nha - Maroc)", enLabel: "Southern Europe (Spain - Portugal - Morocco)" },
-    { value: "Hoa Kỳ", label: "Hoa Kỳ (Mỹ)", enLabel: "United States (USA)" },
   ];
 
   const handleSearchTours = () => {
@@ -730,10 +726,8 @@ function HomePage({
       nav("tour-trong-nuoc", undefined, targetCountry);
     } else if (type.includes("Ngoài Nước") || type.includes("International")) {
       nav("tour-nuoc-ngoai", undefined, targetCountry);
-    } else if (["Châu Âu", "Tây Âu", "Đông Âu", "Nam Âu"].includes(dest)) {
+    } else if (dest === "Châu Âu") {
       nav("tour-chau-au", undefined, targetCountry);
-    } else if (dest === "Hoa Kỳ") {
-      nav("tour-chau-my", undefined, targetCountry);
     } else if (dest) {
       nav("tour", undefined, targetCountry);
     } else {
