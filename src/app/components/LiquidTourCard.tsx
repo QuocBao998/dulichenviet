@@ -40,12 +40,14 @@ interface LiquidTourCardProps {
   index?: number;
   badgeType?: "hot" | "new" | "price" | "local" | "trend" | "unique";
   featuredHighlight?: boolean;
+  priceColorBlink?: boolean;
 }
 
 export const LiquidTourCard = React.forwardRef<HTMLDivElement, LiquidTourCardProps>(
-  function LiquidTourCard({ tour, onSelect, onBook, index = 0, badgeType, featuredHighlight = false }, ref) {
+  function LiquidTourCard({ tour, onSelect, onBook, index = 0, badgeType, featuredHighlight = false, priceColorBlink = false }, ref) {
   const { lang } = useLang();
   const isContact = tour.price === null || tour.priceFormatted === "Liên hệ";
+  const hasColorBlinkPrice = featuredHighlight || priceColorBlink;
   const tourImg = getSafeTourImage(tour, index);
 
   const originalPriceFormatted = React.useMemo(() => {
@@ -173,17 +175,11 @@ export const LiquidTourCard = React.forwardRef<HTMLDivElement, LiquidTourCardPro
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.45, delay: Math.min(index * 0.07, 0.35), ease: "easeOut" }}
       whileHover={{
-        y: featuredHighlight ? -10 : -8,
-        transition: featuredHighlight
-          ? { type: "spring", stiffness: 320, damping: 22 }
-          : { duration: 0.25 }
+        y: -8,
+        transition: { duration: 0.25 }
       }}
       onClick={() => onSelect(tour)}
-      className={`group relative flex flex-col rounded-[2.2rem] overflow-hidden bg-white border transition-all duration-300 cursor-pointer ${
-        featuredHighlight
-          ? "border-gray-100/90 shadow-[0_14px_42px_-12px_rgba(0,59,92,0.09)] hover:border-red-200/80 hover:shadow-[0_26px_58px_-12px_rgba(30,100,174,0.2),0_12px_28px_-8px_rgba(220,38,38,0.16)]"
-          : "border-gray-100 shadow-[0_12px_40px_-10px_rgba(0,0,0,0.07)] hover:shadow-[0_20px_50px_-10px_rgba(30,100,174,0.18)]"
-      }`}
+      className="group relative flex flex-col rounded-[2.2rem] overflow-hidden bg-white border border-gray-100 shadow-[0_12px_40px_-10px_rgba(0,0,0,0.07)] hover:shadow-[0_20px_50px_-10px_rgba(30,100,174,0.18)] transition-all duration-300 cursor-pointer"
     >
       {/* ── Media slot with Top & Bottom Overlays ── */}
       <div className="relative h-60 md:h-64 w-full overflow-hidden shrink-0 rounded-t-[2.2rem]">
@@ -281,119 +277,85 @@ export const LiquidTourCard = React.forwardRef<HTMLDivElement, LiquidTourCardPro
         </div>
 
         {/* Price & Arrow Action Button */}
-        {featuredHighlight && !isContact ? (
-          <div className="relative pt-3 mt-1 border-t border-gray-100/90">
-            <div className="transition-transform duration-300 ease-out group-hover:-translate-y-0.5">
-              <div
-                className="group/redbox featured-price-capsule relative"
-                style={{ animationDelay: `${(index % 4) * 0.55}s` }}
-              >
-                <div className="featured-ticket-mask relative overflow-hidden bg-gradient-to-r from-[#8E0C17] via-[#D92027] to-[#F34822] py-3 pl-4 pr-3.5 sm:py-3.5 sm:pl-4.5 sm:pr-4">
-                  {/* Subtle inner ticket border frame */}
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-y-[4px] inset-x-[11px] border border-white/20"
-                  />
-                  {/* Top specular glass highlight edge */}
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-white/65 to-transparent"
-                  />
-                  {/* Soft ambient inner corner glow */}
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute -top-6 -right-4 w-24 h-24 rounded-full bg-amber-300/25 blur-xl"
-                  />
-                  {/* Diagonal traveling sheen across the red gradient */}
-                  <div
-                    aria-hidden="true"
-                    className="featured-price-shimmer pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-transparent via-white/30 to-transparent"
-                    style={{ animationDelay: `${(index % 4) * 0.6}s` }}
-                  />
-
-                  <div className="relative z-10 flex items-center justify-between gap-2">
-                    {/* Price Content */}
-                    <div className="min-w-0 flex-1 flex flex-col">
-                      <div className="flex items-center mb-1">
-                        <span className="h-1.5 rounded-full bg-[#FFE066] shadow-[0_0_8px_rgba(255,224,102,0.95)] shrink-0 w-0 opacity-0 scale-0 mr-0 group-hover/redbox:w-1.5 group-hover/redbox:opacity-100 group-hover/redbox:scale-100 group-hover/redbox:mr-1.5 transition-all duration-300" />
-                        <span className="text-[10px] font-extrabold text-rose-50/95 uppercase tracking-[0.12em] leading-none">
-                          {t(lang, "GIÁ TỪ", "FROM")}
-                        </span>
-                        {originalPriceFormatted && (
-                          <span className="ml-1.5 text-[10px] font-bold text-white/75 line-through decoration-white/85 decoration-[1.5px] tabular-nums leading-none truncate">
-                            {originalPriceFormatted}
-                          </span>
-                        )}
-                      </div>
-
-                      {/* Oversized Yellow-Orange Gradient Price Digits + VNĐ */}
-                      <div className="inline-flex items-baseline gap-1 whitespace-nowrap">
-                        <span className="text-[21px] sm:text-[23px] lg:text-[17px] xl:text-[22px] 2xl:text-[25px] font-black tracking-[-0.03em] tabular-nums leading-none bg-gradient-to-b from-[#FFF9C4] via-[#FFD039] to-[#FF7A00] bg-clip-text text-transparent drop-shadow-[0_2px_3px_rgba(88,8,6,0.72)]">
-                          {tour.priceFormatted.replace(/\s*VNĐ$/i, "").trim()}
-                        </span>
-                        <span className="text-[10px] lg:text-[9px] xl:text-[11px] font-black tracking-wide leading-none bg-gradient-to-b from-[#FFF9C4] via-[#FFD039] to-[#FF8800] bg-clip-text text-transparent drop-shadow-[0_1.5px_2px_rgba(88,8,6,0.72)]">
-                          VNĐ
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Cleanly Nested White-Gold Arrow CTA */}
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onSelect(tour);
-                      }}
-                      aria-label="Xem chi tiết"
-                      className="w-8 h-8 xl:w-9 xl:h-9 rounded-xl bg-white/95 text-[#C91822] group-hover:bg-[#FFE066] group-hover:text-[#7D0A14] flex items-center justify-center transition-all duration-300 shadow-[0_6px_14px_rgba(90,8,10,0.28)] group-hover:scale-105 shrink-0 cursor-pointer"
-                    >
-                      <ArrowRight className="w-4 h-4 xl:w-5 xl:h-5 group-hover:translate-x-0.5 transition-transform" />
-                    </button>
-                  </div>
-                </div>
+        <div className="flex items-end justify-between gap-2 pt-3 border-t border-gray-100/80">
+          <div className="min-w-0 flex-1">
+            {featuredHighlight && !isContact ? (
+              <div className="flex items-center flex-wrap gap-x-1.5 gap-y-0.5 text-[11px] font-bold text-gray-600 mb-0.5">
+                <span className="uppercase tracking-wider">{t(lang, "GIÁ TỪ", "FROM")}</span>
+                {originalPriceFormatted && (
+                  <span className="line-through decoration-gray-500 decoration-[1.5px] tabular-nums">
+                    {originalPriceFormatted}
+                  </span>
+                )}
               </div>
-            </div>
+            ) : (
+              <div className="text-[10px] text-gray-400 font-bold uppercase tracking-wider mb-0.5">
+                {t(lang, "GIÁ TỪ", "FROM")}
+              </div>
+            )}
+
+            {hasColorBlinkPrice ? (
+              <div className={`relative inline-block ${isContact ? "text-xl" : "text-2xl"} font-black tabular-nums leading-tight`}>
+                <span className="invisible select-none">
+                  {isContact ? t(lang, "Liên hệ", "Contact") : tour.priceFormatted}
+                </span>
+                <span
+                  className="featured-price-layer-brand absolute inset-0 text-transparent bg-clip-text bg-gradient-to-r from-[#1e64ae] to-[#77c14d]"
+                  style={{ animationDelay: `${(index % 4) * 0.45}s` }}
+                >
+                  {isContact ? t(lang, "Liên hệ", "Contact") : tour.priceFormatted}
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="featured-price-layer-green pointer-events-none select-none absolute inset-0 text-transparent bg-clip-text bg-gradient-to-r from-[#00A651] to-[#77c14d]"
+                  style={{ animationDelay: `${(index % 4) * 0.45}s` }}
+                >
+                  {isContact ? t(lang, "Liên hệ", "Contact") : tour.priceFormatted}
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="featured-price-layer-blue pointer-events-none select-none absolute inset-0 text-transparent bg-clip-text bg-gradient-to-r from-[#1e64ae] to-[#0284c7]"
+                  style={{ animationDelay: `${(index % 4) * 0.45}s` }}
+                >
+                  {isContact ? t(lang, "Liên hệ", "Contact") : tour.priceFormatted}
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="featured-price-layer-red pointer-events-none select-none absolute inset-0 text-transparent bg-clip-text bg-gradient-to-r from-[#D92027] to-[#FF3B30]"
+                  style={{ animationDelay: `${(index % 4) * 0.45}s` }}
+                >
+                  {isContact ? t(lang, "Liên hệ", "Contact") : tour.priceFormatted}
+                </span>
+              </div>
+            ) : isContact ? (
+              <div className="text-xl font-black text-[#1e64ae]">
+                {t(lang, "Liên hệ", "Contact")}
+              </div>
+            ) : (
+              <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#1e64ae] to-[#00A651] tabular-nums">
+                {tour.priceFormatted}
+              </div>
+            )}
 
             {tour.priceNote && (
-              <div className="text-[11px] text-gray-500 font-medium mt-2 line-clamp-1" title={tour.priceNote}>
+              <div className="text-[11px] text-gray-500 font-medium mt-0.5 line-clamp-1" title={tour.priceNote}>
                 {tour.priceNote}
               </div>
             )}
           </div>
-        ) : (
-          <div className="flex items-end justify-between gap-2 pt-3 border-t border-gray-100/80">
-            <div className="min-w-0 flex-1">
-              <div className="text-[10px] text-gray-400 font-bold uppercase tracking-wider mb-0.5">
-                {t(lang, "GIÁ TỪ", "FROM")}
-              </div>
-              {isContact ? (
-                <div className="text-xl font-black text-[#1e64ae]">
-                  {t(lang, "Liên hệ", "Contact")}
-                </div>
-              ) : (
-                <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#1e64ae] to-[#00A651] tabular-nums">
-                  {tour.priceFormatted}
-                </div>
-              )}
-              {tour.priceNote && (
-                <div className="text-[11px] text-gray-500 font-medium mt-0.5 line-clamp-1" title={tour.priceNote}>
-                  {tour.priceNote}
-                </div>
-              )}
-            </div>
 
-            {/* Rounded square arrow button */}
-            <button
-              onClick={(e) => {
-                e.stopPropagation();
-                onSelect(tour);
-              }}
-              aria-label="Xem chi tiết"
-              className="w-11 h-11 rounded-2xl bg-[#EEF4FB] text-[#1e64ae] group-hover:bg-[#1e64ae] group-hover:text-white flex items-center justify-center transition-all duration-300 shadow-sm shrink-0"
-            >
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
-            </button>
-          </div>
-        )}
+          {/* Rounded square arrow button */}
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              onSelect(tour);
+            }}
+            aria-label="Xem chi tiết"
+            className="w-11 h-11 rounded-2xl bg-[#EEF4FB] text-[#1e64ae] group-hover:bg-[#1e64ae] group-hover:text-white flex items-center justify-center transition-all duration-300 shadow-sm shrink-0 cursor-pointer"
+          >
+            <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
+          </button>
+        </div>
       </div>
     </Motion.div>
   );

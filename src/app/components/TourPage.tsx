@@ -111,11 +111,13 @@ function findMatchingCountryByKeyword(rawQuery: string): string | null {
 export function TourPage({
   category = "tour",
   defaultCountry = "Tất cả quốc gia",
+  defaultTourId = null,
   resetKey = 0,
   openForm,
 }: {
   category?: string;
   defaultCountry?: string;
+  defaultTourId?: string | null;
   resetKey?: number;
   openForm?: () => void;
 }) {
@@ -129,7 +131,9 @@ export function TourPage({
   const [selectedAirline, setSelectedAirline] = useState<string>("all");
   const [sortBy, setSortBy] = useState<SortOpt>("newest");
   const [currentPage, setCurrentPage] = useState(1);
-  const [selectedTour, setSelectedTour] = useState<TourItem | null>(null);
+  const [selectedTour, setSelectedTour] = useState<TourItem | null>(() =>
+    defaultTourId ? ALL_TOURS.find((tour) => tour.id === defaultTourId) || null : null
+  );
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
 
   const resultsRef = useRef<HTMLDivElement>(null);
@@ -141,10 +145,20 @@ export function TourPage({
     return ["Tất cả hãng", ...list];
   }, []);
 
-  // Sync country filter when navigating from HomePage search or submenus (including re-clicking same menu)
+  // Sync country filter & direct tour jump when navigating from HomePage, submenus, or Footer Featured Tours
   useEffect(() => {
     setSelectedCountry(defaultCountry || "Tất cả quốc gia");
-  }, [category, defaultCountry, resetKey]);
+    if (defaultTourId) {
+      setSearchText("");
+      setSelectedPriceRange("all");
+      setSelectedDuration("all");
+      setSelectedAirline("all");
+      setCurrentPage(1);
+      setSelectedTour(ALL_TOURS.find((tour) => tour.id === defaultTourId) || null);
+    } else {
+      setSelectedTour(null);
+    }
+  }, [category, defaultCountry, defaultTourId, resetKey]);
 
   // Reset to page 1 on filter modification
   useEffect(() => {

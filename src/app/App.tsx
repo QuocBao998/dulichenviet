@@ -74,21 +74,75 @@ function isUnifiedSubpageRoute(p: Page): boolean {
   return p.startsWith("tour") || p === "ve-may-bay" || p === "thong-tin";
 }
 
+/**
+ * Xác định chuẩn xác thiết bị Desktop (Cốc Cốc, Chrome, Edge, Firefox, Safari trên máy tính)
+ * để luôn hiển thị thanh menu ngang kiểu Hình 2 (kể cả khi Windows scale DPI 125%/150% khiến viewport ~1024-1279px),
+ * còn điện thoại & máy tính bảng (iPad/Tablet dù xoay ngang hay dọc) hiển thị kiểu Hình 3.
+ */
+function detectDesktopNavLayout(): boolean {
+  if (typeof window === "undefined") return true;
+  const ua = typeof navigator !== "undefined" ? navigator.userAgent || "" : "";
+  const maxTouchPoints = typeof navigator !== "undefined" ? navigator.maxTouchPoints || 0 : 0;
+
+  const isMobileOrTabletUA =
+    /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini|Tablet|Silk|Kindle|PlayBook/i.test(ua);
+  // iPadOS Safari ("Request Desktop Website") tự nhận diện là Macintosh nhưng có >1 điểm cảm ứng (macOS thực tế <= 1)
+  const isIPadOS = /Macintosh/i.test(ua) && maxTouchPoints > 1;
+  // Thiết bị thuần cảm ứng (không có chuột/trackpad tinh chỉnh)
+  const hasFinePointer = window.matchMedia?.("(any-pointer: fine)")?.matches ?? true;
+  const isTouchOnlyCoarse =
+    (window.matchMedia?.("(hover: none) and (pointer: coarse)")?.matches ?? false) && !hasFinePointer;
+
+  if (isMobileOrTabletUA || isIPadOS || isTouchOnlyCoarse) {
+    return false;
+  }
+
+  // Trên máy tính desktop: hiển thị thanh menu đầy đủ (Hình 2) từ 900px trở lên;
+  // chỉ thu gọn về nút hamburger (Hình 3) nếu người dùng thu cửa sổ trình duyệt quá hẹp (< 900px).
+  return window.innerWidth >= 900;
+}
+
+function useDesktopNavLayout(): boolean {
+  const [isDesktopNav, setIsDesktopNav] = useState<boolean>(() => detectDesktopNavLayout());
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const sync = () => setIsDesktopNav(detectDesktopNavLayout());
+    sync();
+    window.addEventListener("resize", sync, { passive: true });
+    window.addEventListener("orientationchange", sync, { passive: true });
+    return () => {
+      window.removeEventListener("resize", sync);
+      window.removeEventListener("orientationchange", sync);
+    };
+  }, []);
+
+  return isDesktopNav;
+}
+
 /* ── Header ── */
 function Header({
   current,
   nav,
   headerBarRef,
+  showDesktopNav,
 }: {
   current: Page;
   nav: (p: Page, tab?: string) => void;
   headerBarRef?: RefObject<HTMLDivElement | null>;
+  showDesktopNav: boolean;
 }) {
   const { lang, setLang } = useLang();
   const [open, setOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
   const isUnifiedSubpage = isUnifiedSubpageRoute(current);
+
+  useEffect(() => {
+    if (showDesktopNav && open) {
+      setOpen(false);
+    }
+  }, [showDesktopNav, open]);
 
   const subMenus: Record<string, { label: string; enLabel: string; page: Page; sub?: { label: string; enLabel: string; page: Page }[] }[]> = {
     "tour": [
@@ -162,139 +216,142 @@ function Header({
             <div className="absolute inset-0 bg-white/40 rounded-full blur-2xl opacity-60 scale-150 group-hover:opacity-100 transition-opacity" />
             <ImageWithFallback 
               src={LogoImage} 
-              className="w-20 h-20 md:w-28 md:h-28 object-contain relative z-10 drop-shadow-[0_10px_20px_rgba(255,255,255,0.5)]" 
+              className="w-20 h-20 md:w-24 xl:w-28 md:h-24 xl:h-28 object-contain relative z-10 drop-shadow-[0_10px_20px_rgba(255,255,255,0.5)]" 
               alt="Én Việt Logo" 
             />
           </button>
         </Motion.div>
 
-        {/* Navigation Bar - Sleek Glass Pill */}
-        <Motion.div 
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className={`hidden xl:flex w-full max-w-[1440px] mx-auto h-[62px] 2xl:h-[68px] rounded-full bg-white/20 backdrop-blur-xl border border-white/35 items-center justify-between px-4 2xl:px-6 py-2 gap-4 relative z-20 ${
-            isUnifiedSubpage
-              ? "shadow-[0_6px_18px_-8px_rgba(0,59,92,0.10)]"
-              : "shadow-[0_15px_35px_-5px_rgba(0,0,0,0.12)]"
-          }`}
-        >
-          {/* Main Menu */}
-          <nav className="flex items-center justify-start gap-1 2xl:gap-3 flex-1 overflow-visible">
-            {NAV.map((item, index) => {
-              // Position submenus perfectly: middle items centered, right items align-right
-              const popoverPos = index > NAV.length - 3 ? "right-0" : index < 2 ? "left-0" : "left-1/2 -translate-x-1/2";
-              const isItemActive =
-                item.page === "tour"
-                  ? current.startsWith("tour")
-                  : current === item.page;
-              return (
-              <div 
-                key={item.page} 
-                className="relative group h-full flex items-center"
-                onMouseEnter={() => setActiveMenu(item.page)}
-                onMouseLeave={() => setActiveMenu(null)}
-              >
-                <button
-                  onClick={() => nav(item.page)}
-                  className={`relative z-10 px-3.5 xl:px-4 2xl:px-5 py-2.5 text-[13px] 2xl:text-[14px] font-black rounded-full transition-colors duration-300 whitespace-nowrap flex items-center gap-1.5 shrink-0 ${
-                    isItemActive
-                      ? "text-white shadow-md"
-                      : "text-white hover:text-white hover:bg-white/30"
-                  }`}
+        {/* Desktop Navigation Bar (Hình 2) - Nhất quán trên Cốc Cốc, Chrome, Edge, Firefox, Safari */}
+        {showDesktopNav ? (
+          <Motion.div 
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+            className={`flex w-full max-w-[1440px] mx-auto h-[54px] lg:h-[58px] xl:h-[62px] 2xl:h-[68px] rounded-full bg-white/22 backdrop-blur-xl border border-white/35 items-center justify-between px-2.5 lg:px-3.5 xl:px-4 2xl:px-6 py-2 gap-1.5 lg:gap-2.5 xl:gap-4 relative z-20 ${
+              isUnifiedSubpage
+                ? "shadow-[0_6px_18px_-8px_rgba(0,59,92,0.10)]"
+                : "shadow-[0_15px_35px_-5px_rgba(0,0,0,0.12)]"
+            }`}
+          >
+            {/* Main Menu */}
+            <nav className="flex items-center justify-start gap-0.5 lg:gap-1 xl:gap-1.5 2xl:gap-3 flex-1 min-w-0 overflow-visible">
+              {NAV.map((item, index) => {
+                // Position submenus perfectly: middle items centered, right items align-right
+                const popoverPos = index > NAV.length - 3 ? "right-0" : index < 2 ? "left-0" : "left-1/2 -translate-x-1/2";
+                const isItemActive =
+                  item.page === "tour"
+                    ? current.startsWith("tour")
+                    : current === item.page;
+                return (
+                <div 
+                  key={item.page} 
+                  className="relative group h-full flex items-center"
+                  onMouseEnter={() => setActiveMenu(item.page)}
+                  onMouseLeave={() => setActiveMenu(null)}
                 >
-                  {isItemActive && (
-                    <Motion.div 
-                      layoutId="nav-bg"
-                      className="absolute inset-0 bg-gradient-to-r from-[#1e64ae] to-[#77c14d] rounded-full z-0" 
-                    />
-                  )}
-                  <span className="relative z-10">{t(lang, item.label, item.enLabel)}</span>
+                  <button
+                    onClick={() => nav(item.page)}
+                    className={`relative z-10 px-2 lg:px-2.5 xl:px-3.5 2xl:px-5 py-2 xl:py-2.5 text-[11px] lg:text-[12px] xl:text-[13px] 2xl:text-[14px] font-black rounded-full transition-colors duration-300 whitespace-nowrap flex items-center gap-1 xl:gap-1.5 shrink-0 cursor-pointer ${
+                      isItemActive
+                        ? "text-white shadow-md"
+                        : "text-white hover:text-white hover:bg-white/30"
+                    }`}
+                  >
+                    {isItemActive && (
+                      <Motion.div 
+                        layoutId="nav-bg"
+                        className="absolute inset-0 bg-gradient-to-r from-[#1e64ae] to-[#77c14d] rounded-full z-0" 
+                      />
+                    )}
+                    <span className="relative z-10">{t(lang, item.label, item.enLabel)}</span>
+                    {subMenus[item.page] && (
+                      <ChevronDown className="relative z-10 w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform" />
+                    )}
+                  </button>
+
+                  {/* Submenu Popover */}
                   {subMenus[item.page] && (
-                    <ChevronDown className="relative z-10 w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform" />
-                  )}
-                </button>
-
-                {/* Submenu Popover */}
-                {subMenus[item.page] && (
-                  <div className={`absolute top-[110%] ${popoverPos} pt-3 opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 z-[100]`}>
-                    <div className="backdrop-blur-3xl border border-white/60 rounded-2xl shadow-2xl py-2 min-w-[240px] bg-white/95 ring-1 ring-black/5 overflow-visible">
-                      {subMenus[item.page].map((sub) => (
-                        <div key={t(lang, sub.label, sub.enLabel)} className="group/sub relative">
-                          <button
-                            onClick={() => { nav(sub.page, (sub as any).tab); setActiveMenu(null); }}
-                            className="w-full text-left px-5 py-2.5 text-[13px] font-bold text-[#003B5C] hover:bg-gradient-to-r hover:from-[#1e64ae] hover:to-[#77c14d] hover:text-white transition-all flex items-center justify-between cursor-pointer rounded-xl mx-auto"
-                          >
-                            <span>{t(lang, sub.label, sub.enLabel)}</span>
-                            {sub.sub ? (
-                              <ChevronRight className="w-3.5 h-3.5 opacity-60 group-hover/sub:text-white group-hover/sub:translate-x-0.5 transition-all" />
-                            ) : (
-                              <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover/sub:opacity-100 group-hover/sub:translate-x-1 transition-all" />
-                            )}
-                          </button>
-                          
-                          {/* Nested Submenu (bay ra bên phải mượt mà khi hover) */}
-                          {sub.sub && (
-                            <div className="absolute top-0 left-full pl-2 opacity-0 -translate-x-2 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:translate-x-0 group-hover/sub:pointer-events-auto transition-all duration-200 z-[110]">
-                              <div className="backdrop-blur-3xl border border-white/60 rounded-2xl shadow-2xl py-2 min-w-[220px] bg-white/95 ring-1 ring-black/5">
-                                {sub.sub.map((deepSub) => (
-                                  <button 
-                                    key={t(lang, deepSub.label, deepSub.enLabel)}
-                                    onClick={(e) => { e.stopPropagation(); nav(deepSub.page); setActiveMenu(null); }}
-                                    className="w-full text-left px-5 py-2.5 text-[13px] font-bold text-[#003B5C] hover:bg-gradient-to-r hover:from-[#1e64ae] hover:to-[#77c14d] hover:text-white transition-all flex items-center justify-between group/deep cursor-pointer"
-                                  >
-                                    <span>{t(lang, deepSub.label, deepSub.enLabel)}</span>
-                                    <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover/deep:opacity-100 group-hover/deep:translate-x-1 transition-all" />
-                                  </button>
-                                ))}
+                    <div className={`absolute top-[110%] ${popoverPos} pt-3 opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 z-[100]`}>
+                      <div className="backdrop-blur-3xl border border-white/60 rounded-2xl shadow-2xl py-2 min-w-[240px] bg-white/95 ring-1 ring-black/5 overflow-visible">
+                        {subMenus[item.page].map((sub) => (
+                          <div key={t(lang, sub.label, sub.enLabel)} className="group/sub relative">
+                            <button
+                              onClick={() => { nav(sub.page, (sub as any).tab); setActiveMenu(null); }}
+                              className="w-full text-left px-5 py-2.5 text-[13px] font-bold text-[#003B5C] hover:bg-gradient-to-r hover:from-[#1e64ae] hover:to-[#77c14d] hover:text-white transition-all flex items-center justify-between cursor-pointer rounded-xl mx-auto"
+                            >
+                              <span>{t(lang, sub.label, sub.enLabel)}</span>
+                              {sub.sub ? (
+                                <ChevronRight className="w-3.5 h-3.5 opacity-60 group-hover/sub:text-white group-hover/sub:translate-x-0.5 transition-all" />
+                              ) : (
+                                <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover/sub:opacity-100 group-hover/sub:translate-x-1 transition-all" />
+                              )}
+                            </button>
+                            
+                            {/* Nested Submenu (bay ra bên phải mượt mà khi hover) */}
+                            {sub.sub && (
+                              <div className="absolute top-0 left-full pl-2 opacity-0 -translate-x-2 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:translate-x-0 group-hover/sub:pointer-events-auto transition-all duration-200 z-[110]">
+                                <div className="backdrop-blur-3xl border border-white/60 rounded-2xl shadow-2xl py-2 min-w-[220px] bg-white/95 ring-1 ring-black/5">
+                                  {sub.sub.map((deepSub) => (
+                                    <button 
+                                      key={t(lang, deepSub.label, deepSub.enLabel)}
+                                      onClick={(e) => { e.stopPropagation(); nav(deepSub.page); setActiveMenu(null); }}
+                                      className="w-full text-left px-5 py-2.5 text-[13px] font-bold text-[#003B5C] hover:bg-gradient-to-r hover:from-[#1e64ae] hover:to-[#77c14d] hover:text-white transition-all flex items-center justify-between group/deep cursor-pointer"
+                                    >
+                                      <span>{t(lang, deepSub.label, deepSub.enLabel)}</span>
+                                      <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover/deep:opacity-100 group-hover/deep:translate-x-1 transition-all" />
+                                    </button>
+                                  ))}
+                                </div>
                               </div>
-                            </div>
-                          )}
-                        </div>
-                      ))}
+                            )}
+                          </div>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                )}
+                  )}
+                </div>
+              )})}
+            </nav>
+
+            {/* Right Utilities */}
+            <div className="flex items-center justify-end gap-1.5 lg:gap-2.5 xl:gap-3 2xl:gap-4 shrink-0">
+              {/* Lang */}
+              <div className="flex items-center bg-white/20 hover:bg-white/30 transition-all border border-white/40 rounded-full p-1 h-[38px] lg:h-[40px] xl:h-[42px] 2xl:h-[46px] shrink-0">
+                <button onClick={() => setLang("vi")} className={`px-2.5 lg:px-3 xl:px-3.5 2xl:px-4 h-full text-[11px] xl:text-[12px] 2xl:text-[13px] font-black rounded-full transition-colors cursor-pointer ${lang === "vi" ? "bg-white text-[#1e64ae] shadow-sm" : "text-white/80 hover:text-white"}`}>VN</button>
+                <button onClick={() => setLang("en")} className={`px-2.5 lg:px-3 xl:px-3.5 2xl:px-4 h-full text-[11px] xl:text-[12px] 2xl:text-[13px] font-black rounded-full transition-colors cursor-pointer ${lang === "en" ? "bg-white text-[#1e64ae] shadow-sm" : "text-white/80 hover:text-white"}`}>EN</button>
               </div>
-            )})}
-          </nav>
 
-          {/* Right Utilities */}
-          <div className="flex items-center justify-end gap-3 2xl:gap-4 shrink-0">
-            {/* Lang */}
-            <div className="flex items-center bg-white/20 hover:bg-white/30 transition-all border border-white/40 rounded-full p-1 h-[42px] 2xl:h-[46px] shrink-0">
-              <button onClick={() => setLang("vi")} className={`px-3.5 2xl:px-4 h-full text-[12px] 2xl:text-[13px] font-black rounded-full transition-colors ${lang === "vi" ? "bg-white text-[#1e64ae] shadow-sm" : "text-white/80 hover:text-white"}`}>VN</button>
-              <button onClick={() => setLang("en")} className={`px-3.5 2xl:px-4 h-full text-[12px] 2xl:text-[13px] font-black rounded-full transition-colors ${lang === "en" ? "bg-white text-[#1e64ae] shadow-sm" : "text-white/80 hover:text-white"}`}>EN</button>
+              {/* CTA */}
+              <Motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                onClick={() => nav("tour")}
+                className="bg-gradient-to-r from-[#1e64ae] to-[#77c14d] hover:brightness-110 text-white text-[11px] lg:text-[12px] xl:text-[13px] 2xl:text-[14px] font-black px-3.5 lg:px-5 xl:px-6 2xl:px-8 h-[38px] lg:h-[40px] xl:h-[42px] 2xl:h-[46px] rounded-full transition-all shadow-lg whitespace-nowrap uppercase tracking-tight shrink-0 flex items-center justify-center cursor-pointer"
+              >
+                {t(lang, "ĐẶT TOUR", "BOOK TOUR")}
+              </Motion.button>
             </div>
-
-            {/* CTA */}
-            <Motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() => nav("tour")}
-              className="bg-gradient-to-r from-[#1e64ae] to-[#77c14d] hover:brightness-110 text-white text-[12px] xl:text-[13px] 2xl:text-[14px] font-black px-6 2xl:px-8 h-[42px] 2xl:h-[46px] rounded-full transition-all shadow-lg whitespace-nowrap uppercase tracking-tight shrink-0 flex items-center justify-center cursor-pointer"
-            >
-              {t(lang, "ĐẶT TOUR", "BOOK TOUR")}
-            </Motion.button>
+          </Motion.div>
+        ) : (
+          /* Mobile & Tablet Menu Toggle (Hình 3) */
+          <div className="w-full flex justify-end px-4 text-[16px]">
+             <button 
+               aria-label="Menu"
+               className="w-12 h-12 flex items-center justify-center rounded-2xl bg-white/85 backdrop-blur-md border border-white shadow-xl cursor-pointer" 
+               onClick={() => setOpen(!open)}
+             >
+               {open ? <X className="w-6 h-6 text-[#003B5C]" /> : <Menu className="w-6 h-6 text-[#003B5C]" />}
+             </button>
           </div>
-        </Motion.div>
-
-        {/* Mobile Menu Toggle */}
-        <div className="xl:hidden w-full flex justify-end px-4 text-[16px]">
-           <button 
-             className="w-12 h-12 flex items-center justify-center rounded-2xl bg-white/80 backdrop-blur-md border border-white shadow-xl" 
-             onClick={() => setOpen(!open)}
-           >
-             {open ? <X className="w-6 h-6 text-[#003B5C]" /> : <Menu className="w-6 h-6 text-[#003B5C]" />}
-           </button>
-        </div>
+        )}
       </div>
 
-      {open && (
+      {!showDesktopNav && open && (
         <Motion.div 
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="xl:hidden mt-4 max-w-7xl mx-4 overflow-hidden rounded-2xl border border-white/50 bg-white/95 backdrop-blur-2xl shadow-2xl relative z-40 max-h-[70vh] overflow-y-auto"
+          className="mt-4 max-w-7xl mx-4 md:mx-auto overflow-hidden rounded-2xl border border-white/50 bg-white/95 backdrop-blur-2xl shadow-2xl relative z-40 max-h-[70vh] overflow-y-auto"
         >
           <div className="p-3 flex flex-col gap-1">
             {NAV.map((item) => {
@@ -387,8 +444,54 @@ function Header({
   );
 }
 
+const FEATURED_HIGHLIGHT_ITEMS: {
+  id: string;
+  fallbackId?: string;
+  footerLabelVi: string;
+  footerLabelEn: string;
+  targetPage: Page;
+  targetCountry: string;
+}[] = [
+  {
+    id: "tour-tw-starlux",
+    footerLabelVi: "Đài Loan: Đài Bắc – Đài Trung – Cao Hùng",
+    footerLabelEn: "Taiwan: Taipei – Taichung – Kaohsiung",
+    targetPage: "tour-chau-a",
+    targetCountry: "Đài Loan",
+  },
+  {
+    id: "tour-jp-xuan",
+    footerLabelVi: "Mùa Xuân Nhật Bản – Cung Đường Vàng",
+    footerLabelEn: "Spring in Japan – Golden Route",
+    targetPage: "tour-chau-a",
+    targetCountry: "Nhật Bản",
+  },
+  {
+    id: "tour-cn-chengdu-jiuzhaigou-6n5d",
+    fallbackId: "tour-cn-pek-sha",
+    footerLabelVi: "Trung Quốc: Thành Đô – Cửu Trại Câu – Lạc Sơn Đại Phật",
+    footerLabelEn: "China: Chengdu – Jiuzhaigou – Leshan Giant Buddha",
+    targetPage: "tour-chau-a",
+    targetCountry: "Trung Quốc",
+  },
+  {
+    id: "tour-kr-everland-seoul-nami",
+    fallbackId: "tour-kr-seoul-nami-autumn",
+    footerLabelVi: "Hàn Quốc: Seoul – Công Viên Everland – Đảo Nami",
+    footerLabelEn: "Korea: Seoul – Everland – Nami Island",
+    targetPage: "tour-chau-a",
+    targetCountry: "Hàn Quốc",
+  },
+];
+
 /* ── Footer ── */
-function Footer({ nav }: { nav: (p: Page) => void }) {
+function Footer({
+  nav,
+  openTour,
+}: {
+  nav: (p: Page, tab?: string, country?: string) => void;
+  openTour: (tourId: string, p: Page, country?: string) => void;
+}) {
   const { lang } = useLang();
   return (
     <footer className="bg-[#001D2E] text-white mt-0 relative overflow-hidden">
@@ -450,14 +553,29 @@ function Footer({ nav }: { nav: (p: Page) => void }) {
           <h4 className="text-white font-extrabold text-sm uppercase tracking-wider mb-6 flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#1e64ae]" />{t(lang, "Tour Nổi Bật", "Featured Tours")}</h4>
           <ul className="space-y-3 text-sm text-gray-400">
-            {["Nhật Bản Mùa Hoa Tử Đằng", "Thổ Nhĩ Kỳ 8N7Đ", "Hàn Quốc Busan–Seoul", "Thái Lan Bangkok–Pattaya", "Đà Lạt Săn Mây", "Hà Giang Vòng Cung"].map((t) => (
-              <li key={t}>
-                <button onClick={() => nav("tour")} className="hover:text-white transition-colors flex items-center gap-2 group">
-                  <ChevronRight className="w-3 h-3 text-[#1e64ae] group-hover:translate-x-1 transition-transform" />
-                  {t}
-                </button>
-              </li>
-            ))}
+            {FEATURED_HIGHLIGHT_ITEMS.map((item) => {
+              const matchedTour =
+                ALL_TOURS.find((tour) => tour.id === item.id) ||
+                (item.fallbackId ? ALL_TOURS.find((tour) => tour.id === item.fallbackId) : undefined);
+              return (
+                <li key={item.id}>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (matchedTour) {
+                        openTour(matchedTour.id, item.targetPage, item.targetCountry);
+                      } else {
+                        nav(item.targetPage, undefined, item.targetCountry);
+                      }
+                    }}
+                    className="hover:text-white transition-colors flex items-start gap-2 group text-left cursor-pointer"
+                  >
+                    <ChevronRight className="w-3 h-3 text-[#1e64ae] group-hover:translate-x-1 transition-transform shrink-0 mt-1" />
+                    <span>{t(lang, item.footerLabelVi, item.footerLabelEn)}</span>
+                  </button>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </div>
@@ -483,11 +601,13 @@ function HomePage({
   openForm,
   isPromoActive,
   onOpenPromo,
+  showDesktopNav,
 }: {
   nav: (p: Page, tab?: string, country?: string) => void;
   openForm: () => void;
   isPromoActive: boolean;
   onOpenPromo: () => void;
+  showDesktopNav: boolean;
 }) {
   const { lang } = useLang();
   const [dest, setDest] = useState("");
@@ -526,12 +646,11 @@ function HomePage({
 
   // Cụm 1: Tour Nổi Bật Nhất (4 tour nổi bật đặc sắc: Đài Loan, Nhật Bản, Trung Quốc, Hàn Quốc)
   const noiBatTours = useMemo(() => {
-    return [
-      TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-tw-starlux")!,
-      TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-jp-xuan")!,
-      (TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-cn-chengdu-jiuzhaigou-6n5d") || TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-cn-pek-sha"))!,
-      (TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-kr-everland-seoul-nami") || TOUR_DATASET.Tour_Ngoai_Nuoc.find(t => t.id === "tour-kr-seoul-nami-autumn"))!,
-    ].filter(Boolean);
+    return FEATURED_HIGHLIGHT_ITEMS.map(
+      (item) =>
+        TOUR_DATASET.Tour_Ngoai_Nuoc.find((tour) => tour.id === item.id) ||
+        (item.fallbackId ? TOUR_DATASET.Tour_Ngoai_Nuoc.find((tour) => tour.id === item.fallbackId) : undefined)
+    ).filter((tour): tour is TourItem => Boolean(tour));
   }, []);
 
   // Cụm 2: TREND TOUR - TOUR CHÂU ÂU & HOA KỲ ĐẲNG CẤP (Đầy đủ 4 tour chuẩn)
@@ -655,7 +774,13 @@ function HomePage({
         />
 
         {/* Centered Two-Line Slogan (without description box or action buttons) */}
-        <div className="relative z-10 w-full max-w-5xl mx-auto px-3 sm:px-4 pt-[118px] pb-[82px] sm:pt-[135px] sm:pb-[92px] md:pt-[142px] md:pb-[105px] lg:pt-[148px] lg:pb-[120px] xl:pt-[150px] xl:pb-[132px] flex justify-center">
+        <div
+          className={`relative z-10 w-full max-w-5xl mx-auto px-3 sm:px-4 flex justify-center ${
+            showDesktopNav
+              ? "pt-[162px] pb-[108px] lg:pt-[168px] lg:pb-[122px] xl:pt-[174px] xl:pb-[134px]"
+              : "pt-[118px] pb-[82px] sm:pt-[135px] sm:pb-[92px] md:pt-[142px] md:pb-[105px]"
+          }`}
+        >
           <Motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -710,7 +835,7 @@ function HomePage({
               <div className="relative">
                 <MapPin className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4.5 h-4.5 text-[#00A651] group-focus-within:text-[#1e64ae] transition-colors pointer-events-none" />
                 <select
-                  className="w-full min-w-0 pl-10 pr-9 py-3.5 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold appearance-none cursor-pointer transition-all shadow-sm group-hover:shadow-md truncate"
+                  className="w-full h-[50px] min-w-0 pl-10 pr-9 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold appearance-none cursor-pointer transition-all shadow-sm group-hover:shadow-md truncate"
                   value={dest}
                   onChange={(e) => setDest(e.target.value)}
                 >
@@ -732,7 +857,7 @@ function HomePage({
               <div className="relative">
                 <Globe className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4.5 h-4.5 text-[#00A651] group-focus-within:text-[#1e64ae] transition-colors pointer-events-none" />
                 <select
-                  className="w-full min-w-0 pl-10 pr-9 py-3.5 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold appearance-none cursor-pointer transition-all shadow-sm group-hover:shadow-md truncate"
+                  className="w-full h-[50px] min-w-0 pl-10 pr-9 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold appearance-none cursor-pointer transition-all shadow-sm group-hover:shadow-md truncate"
                   value={type}
                   onChange={(e) => setType(e.target.value)}
                 >
@@ -756,7 +881,7 @@ function HomePage({
                 <Calendar className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4.5 h-4.5 text-[#00A651] group-focus-within:text-[#1e64ae] transition-colors pointer-events-none" />
                 <input
                   type="date"
-                  className="w-full min-w-0 pl-10 pr-3 py-3.5 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold transition-all shadow-sm group-hover:shadow-md"
+                  className="w-full h-[50px] min-w-0 pl-10 pr-3 bg-[#f8fbfd] hover:bg-white border border-gray-200/80 rounded-2xl text-[13px] sm:text-[14px] focus:outline-none focus:ring-4 focus:ring-[#00A651]/20 text-[#003B5C] font-bold transition-all shadow-sm group-hover:shadow-md"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
                 />
@@ -919,6 +1044,7 @@ function HomePage({
               key={tour.id}
               tour={tour}
               index={index}
+              priceColorBlink
               badgeType={index === 0 ? "trend" : index === 1 ? "price" : index === 2 ? "hot" : "price"}
               onSelect={(t) => setSelectedHomeTour(t)}
               onBook={(t) => setSelectedHomeTour(t)}
@@ -961,6 +1087,7 @@ function HomePage({
               key={tour.id}
               tour={tour}
               index={index}
+              priceColorBlink
               badgeType={index === 0 ? "unique" : index === 1 ? "unique" : index === 2 ? "new" : "hot"}
               onSelect={(t) => setSelectedHomeTour(t)}
               onBook={(t) => setSelectedHomeTour(t)}
@@ -1004,6 +1131,7 @@ function HomePage({
                 key={tour.id}
                 tour={tour}
                 index={index}
+                priceColorBlink
                 onSelect={(t) => setSelectedHomeTour(t)}
                 onBook={(t) => setSelectedHomeTour(t)}
               />
@@ -1122,9 +1250,11 @@ export default function App() {
 
 function AppContent() {
   const { lang, setLang } = useLang();
+  const showDesktopNav = useDesktopNavLayout();
 
   const [page, setPage] = useState<Page>("home");
   const [tourCountry, setTourCountry] = useState<string>("Tất cả quốc gia");
+  const [selectedTourId, setSelectedTourId] = useState<string | null>(null);
   const [tourResetKey, setTourResetKey] = useState<number>(0);
   const [visaTab, setVisaTab] = useState<string>("Tư vấn Visa");
   const [thongTinTab, setThongTinTab] = useState<string>("Tất cả");
@@ -1206,10 +1336,19 @@ function AppContent() {
   const navigateTo = (p: Page, tab?: string, country?: string) => {
     setPage(p);
     setTourCountry(country || "Tất cả quốc gia");
+    setSelectedTourId(null);
     setTourResetKey((k) => k + 1);
     if (tab && p === "visa") setVisaTab(tab);
     if (tab && p === "thong-tin") setThongTinTab(tab);
     if (!tab && p === "thong-tin") setThongTinTab("Tất cả");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const openTourDetail = (tourId: string, p: Page, country?: string) => {
+    setPage(p);
+    setTourCountry(country || "Tất cả quốc gia");
+    setSelectedTourId(tourId);
+    setTourResetKey((k) => k + 1);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -1465,7 +1604,7 @@ function AppContent() {
           </div>
         )}
 
-        <Header current={page} nav={navigateTo} headerBarRef={headerBarRef} />
+        <Header current={page} nav={navigateTo} headerBarRef={headerBarRef} showDesktopNav={showDesktopNav} />
         
         {page === "home" && (
           <HomePage
@@ -1473,6 +1612,7 @@ function AppContent() {
             openForm={() => setIsFormOpen(true)}
             isPromoActive={isPromoActive}
             onOpenPromo={() => setIsPromoOpen(true)}
+            showDesktopNav={showDesktopNav}
           />
         )}
         {page === "gioi-thieu" && <GioiThieuPage />}
@@ -1480,6 +1620,7 @@ function AppContent() {
           <TourPage
             category={page}
             defaultCountry={tourCountry}
+            defaultTourId={selectedTourId}
             resetKey={tourResetKey}
             openForm={() => setIsFormOpen(true)}
           />
@@ -1548,11 +1689,11 @@ function AppContent() {
         </a>
       </div>
 
-      <Footer nav={navigateTo} />
+      <Footer nav={navigateTo} openTour={openTourDetail} />
       {/* Registration Form Modal */}
       <AnimatePresence>
         {isFormOpen && (
-          <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+          <div className="fixed inset-0 z-[200] flex items-center justify-center p-4">
             <Motion.div 
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               className="absolute inset-0 bg-black/60 backdrop-blur-sm"

@@ -34,74 +34,139 @@
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
 }
 
-/* ── Featured Tour Crimson Glass Price Capsule: Twinkle + Wiggle + Shimmer + Ticket Corners ── */
-@keyframes featuredCapsuleTwinkleWiggle {
-  0%, 56%, 100% {
-    transform: translateY(0) rotate(0deg) scale(1);
-    filter: brightness(1) drop-shadow(0 8px 14px rgba(220, 38, 38, 0.34));
+/* ── Featured Tour Price: Brand Blue-Green Gradient + Color-Blinking (Green, Blue, Red) without Shake ── */
+@keyframes featuredColorBrand {
+  0%, 34% {
+    opacity: 1;
+    filter: brightness(1);
   }
-  10% {
-    transform: translateY(-2px) rotate(-1.2deg) scale(1.022);
-    filter: brightness(1.16) drop-shadow(0 12px 20px rgba(239, 68, 68, 0.56)) drop-shadow(0 0 10px rgba(255, 210, 63, 0.38));
+  8% {
+    opacity: 1;
+    filter: brightness(1.24) drop-shadow(0 0 8px rgba(30, 100, 174, 0.32));
   }
-  20% {
-    transform: translateY(0px) rotate(1.1deg) scale(1.012);
-    filter: brightness(0.96) drop-shadow(0 8px 14px rgba(220, 38, 38, 0.36));
+  17% {
+    opacity: 1;
+    filter: brightness(0.92);
   }
-  30% {
-    transform: translateY(-1.5px) rotate(-0.9deg) scale(1.018);
-    filter: brightness(1.18) drop-shadow(0 12px 22px rgba(239, 68, 68, 0.58)) drop-shadow(0 0 12px rgba(255, 224, 102, 0.42));
+  26% {
+    opacity: 1;
+    filter: brightness(1.22) drop-shadow(0 0 8px rgba(119, 193, 77, 0.36));
   }
-  42% {
-    transform: translateY(0px) rotate(0.5deg) scale(1.004);
-    filter: brightness(1) drop-shadow(0 8px 14px rgba(220, 38, 38, 0.34));
-  }
-}
-
-@keyframes featuredPriceShimmer {
-  0%, 58% {
-    transform: translate3d(-130%, 0, 0) skewX(-22deg);
+  37%, 96% {
     opacity: 0;
-  }
-  65% {
-    opacity: 1;
-  }
-  92% {
-    transform: translate3d(230%, 0, 0) skewX(-22deg);
-    opacity: 1;
+    filter: brightness(1);
   }
   100% {
-    transform: translate3d(230%, 0, 0) skewX(-22deg);
-    opacity: 0;
+    opacity: 1;
+    filter: brightness(1);
   }
 }
 
-.featured-price-capsule {
-  animation: featuredCapsuleTwinkleWiggle 3.1s ease-in-out infinite;
-  transform-origin: center center;
-  will-change: transform, filter;
+@keyframes featuredColorGreen {
+  0%, 33% {
+    opacity: 0;
+    filter: brightness(1);
+  }
+  36%, 55% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  42% {
+    opacity: 1;
+    filter: brightness(1.28) drop-shadow(0 0 10px rgba(0, 166, 81, 0.45));
+  }
+  48% {
+    opacity: 1;
+    filter: brightness(0.92);
+  }
+  58%, 100% {
+    opacity: 0;
+    filter: brightness(1);
+  }
 }
 
-.featured-ticket-mask {
-  -webkit-mask-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 88' preserveAspectRatio='none'%3E%3Cpath fill='black' d='M0,0 L0,5.6 A2.4,2.4 0 0 1 0,10.4 L0,14.1 A2.4,2.4 0 0 1 0,18.9 L0,22.6 A2.4,2.4 0 0 1 0,27.4 L0,35 A9,9 0 0 1 0,53 L0,60.6 A2.4,2.4 0 0 1 0,65.4 L0,69.1 A2.4,2.4 0 0 1 0,73.9 L0,77.6 A2.4,2.4 0 0 1 0,82.4 L0,88 L12,88 L12,0 Z'/%3E%3C/svg%3E"),
-    linear-gradient(black, black),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 88' preserveAspectRatio='none'%3E%3Cpath fill='black' d='M0,0 L12,0 L12,5.6 A2.4,2.4 0 0 0 12,10.4 L12,14.1 A2.4,2.4 0 0 0 12,18.9 L12,22.6 A2.4,2.4 0 0 0 12,27.4 L12,35 A9,9 0 0 0 12,53 L12,60.6 A2.4,2.4 0 0 0 12,65.4 L12,69.1 A2.4,2.4 0 0 0 12,73.9 L12,77.6 A2.4,2.4 0 0 0 12,82.4 L12,88 L0,88 Z'/%3E%3C/svg%3E");
-  mask-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 88' preserveAspectRatio='none'%3E%3Cpath fill='black' d='M0,0 L0,5.6 A2.4,2.4 0 0 1 0,10.4 L0,14.1 A2.4,2.4 0 0 1 0,18.9 L0,22.6 A2.4,2.4 0 0 1 0,27.4 L0,35 A9,9 0 0 1 0,53 L0,60.6 A2.4,2.4 0 0 1 0,65.4 L0,69.1 A2.4,2.4 0 0 1 0,73.9 L0,77.6 A2.4,2.4 0 0 1 0,82.4 L0,88 L12,88 L12,0 Z'/%3E%3C/svg%3E"),
-    linear-gradient(black, black),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 88' preserveAspectRatio='none'%3E%3Cpath fill='black' d='M0,0 L12,0 L12,5.6 A2.4,2.4 0 0 0 12,10.4 L12,14.1 A2.4,2.4 0 0 0 12,18.9 L12,22.6 A2.4,2.4 0 0 0 12,27.4 L12,35 A9,9 0 0 0 12,53 L12,60.6 A2.4,2.4 0 0 0 12,65.4 L12,69.1 A2.4,2.4 0 0 0 12,73.9 L12,77.6 A2.4,2.4 0 0 0 12,82.4 L12,88 L0,88 Z'/%3E%3C/svg%3E");
-  -webkit-mask-position: left top, 11px top, right top;
-  mask-position: left top, 11px top, right top;
-  -webkit-mask-size: 12px 100%, calc(100% - 22px) 100%, 12px 100%;
-  mask-size: 12px 100%, calc(100% - 22px) 100%, 12px 100%;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
+@keyframes featuredColorBlue {
+  0%, 54% {
+    opacity: 0;
+    filter: brightness(1);
+  }
+  57%, 76% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  63% {
+    opacity: 1;
+    filter: brightness(1.28) drop-shadow(0 0 10px rgba(30, 100, 174, 0.45));
+  }
+  69% {
+    opacity: 1;
+    filter: brightness(0.92);
+  }
+  79%, 100% {
+    opacity: 0;
+    filter: brightness(1);
+  }
 }
 
-.featured-price-shimmer {
-  animation: featuredPriceShimmer 4.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-  will-change: transform, opacity;
+@keyframes featuredColorRed {
+  0%, 75% {
+    opacity: 0;
+    filter: brightness(1);
+  }
+  78%, 96% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  84% {
+    opacity: 1;
+    filter: brightness(1.26) drop-shadow(0 0 10px rgba(220, 38, 38, 0.45));
+  }
+  90% {
+    opacity: 1;
+    filter: brightness(0.92);
+  }
+  99%, 100% {
+    opacity: 0;
+    filter: brightness(1);
+  }
+}
+
+.featured-price-layer-brand {
+  animation: featuredColorBrand 4s ease-in-out infinite;
+  will-change: opacity, filter;
+}
+
+.featured-price-layer-green {
+  animation: featuredColorGreen 4s ease-in-out infinite;
+  will-change: opacity, filter;
+}
+
+.featured-price-layer-blue {
+  animation: featuredColorBlue 4s ease-in-out infinite;
+  will-change: opacity, filter;
+}
+
+.featured-price-layer-red {
+  animation: featuredColorRed 4s ease-in-out infinite;
+  will-change: opacity, filter;
+}
+
+.featured-price-layer-brand,
+.featured-price-layer-green,
+.featured-price-layer-blue,
+.featured-price-layer-red,
+.headline-twinkle-wiggle {
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Cross-browser consistency for Safari/Firefox date inputs */
+input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: flex;
+  align-items: center;
 }
 
 @keyframes headlineTwinkleWiggle {
@@ -159,8 +224,18 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .featured-price-capsule,
-  .featured-price-shimmer,
+  .featured-price-layer-brand {
+    animation: none;
+    opacity: 1;
+  }
+
+  .featured-price-layer-green,
+  .featured-price-layer-blue,
+  .featured-price-layer-red {
+    animation: none;
+    opacity: 0;
+  }
+
   .headline-twinkle-wiggle {
     animation: none;
   }

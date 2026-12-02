@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { createPortal } from "react-dom";
 import { motion as Motion, AnimatePresence } from "motion/react";
 import {
   X, Clock, Calendar, MapPin, Plane, CheckCircle, Phone, Sparkles, Shield,
@@ -44,8 +45,8 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
     const pdfFileName = tour.pdfFile || `CHUONG_TRINH_TOUR_${tour.code}.pdf`;
     const isPdfPending = tour.pdfUrl === "" && (!tour.itineraryDays || tour.itineraryDays.length === 0);
 
-    return (
-      <div ref={ref} className="fixed inset-0 z-[100] flex items-center justify-center">
+    const modalContent = (
+      <div ref={ref} className="fixed inset-0 z-[150] flex items-center justify-center p-2 sm:p-4">
         {/* Backdrop */}
         <Motion.div
           initial={{ opacity: 0 }}
@@ -380,7 +381,7 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
         {/* ── MODAL XEM CHI TIẾT FILE PDF VỚI TOÀN BỘ NỘI DUNG VÀ HÌNH ẢNH ── */}
         <AnimatePresence>
           {showPdfViewer && (
-            <div className="fixed inset-0 z-[120] flex items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-md">
+            <div className="fixed inset-0 z-[170] flex items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-md">
               <Motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
@@ -921,5 +922,11 @@ export const LiquidTourModal = React.forwardRef<HTMLDivElement, LiquidTourModalP
         </AnimatePresence>
       </div>
     );
+
+    if (typeof document !== "undefined") {
+      return createPortal(modalContent, document.body);
+    }
+
+    return modalContent;
   }
 );
