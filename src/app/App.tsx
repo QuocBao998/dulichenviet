@@ -150,8 +150,7 @@ function Header({
         label: "Tour ngoài nước", enLabel: "International Tours", page: "tour-nuoc-ngoai",
         sub: [
           { label: "Tour Châu Á", enLabel: "Asia Tours", page: "tour-chau-a" },
-          { label: "Tour Châu Âu", enLabel: "Europe Tours", page: "tour-chau-au" },
-          { label: "Tour Châu Mỹ", enLabel: "Americas Tours", page: "tour-chau-my" }
+          { label: "Tour Châu Âu", enLabel: "Europe Tours", page: "tour-chau-au" }
         ]
       },
       { 
@@ -858,7 +857,6 @@ function HomePage({
                   <option value="">{t(lang, "Tất cả loại tour", "All tour types")}</option>
                   <option>{t(lang, "Tour Châu Á", "Asia Tours")}</option>
                   <option>{t(lang, "Tour Châu Âu", "Europe Tours")}</option>
-                  <option>{t(lang, "Tour Châu Mỹ", "Americas Tours")}</option>
                   <option>{t(lang, "Tour Nước Ngoài", "International")}</option>
                   <option>{t(lang, "Tour Trong Nước", "Domestic")}</option>
                   <option>Golf Trip</option>

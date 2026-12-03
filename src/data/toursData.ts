@@ -1150,7 +1150,8 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
     departure: "20/10 – 01/11",
     isFeatured: true,
-    pdfFile: "HANH TRINH KHAM PHA NAM AU MAROC - TAY BAN NHA - BO DAO NHA 13N12D.pdf",
+    pdfFile: "MAROC - TÂY BAN NHA - BỒ ĐÀO NHA 13N12D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/MAROC_-TA_Y_BAN_NHA_-_BO____A_O_NHA_13N12D_EVG-THT_3f02ecf9.pdf",
     flightInfo: {
       airline: "Emirates Airlines 5★",
       outbound: "EK 393 SGN – DXB 23:50 – 03:45 // EK 751 DXB – CMN 07:30 – 12:40 (TP.HCM – Dubai – Casablanca)",
@@ -1361,7 +1362,8 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
     departure: "15/8, 19/9, 17/10, 14/11/2026",
     isFeatured: true,
-    pdfFile: "LANG MAN SONG DANUBE MOT KIET TAC DONG AU 10N9D.pdf",
+    pdfFile: "Munich - Cesky Krumlov - Prague - Bratislava - Budapest - Áo 10N9D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/Munich_-_Cesky_Krumlov_-_Prague_-_Bratislava_-_Budapest_-_A_o_10N9D_EVG-THT_1f620d7e.pdf",
     flightInfo: {
       airline: "Vietnam Airlines 4★ (Chuyến bay thẳng trực tiếp)",
       outbound: "VN 33 SGN – MUC 23:35 – 06:40+ (Tân Sơn Nhất – Munich Đức)",
@@ -1551,7 +1553,8 @@ export const TOUR_CHAU_AU_DATASET: TourItem[] = [
     image: parisSunnyImg,
     departure: "15/10/2026",
     isFeatured: true,
-    pdfFile: "HANH TRINH TAY AU PHAP - THUY SY - Y - VATICAN 10N9D.pdf",
+    pdfFile: "PHÁP - THỤY SỸ - Ý - VATICAN 10N9D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/PHA_P_-_THU_Y_SY__-_Y__-_VATICAN_10N9D_EVG-THT_5b74c9df.pdf",
     flightInfo: {
       airline: "Turkish Airlines 5★",
       outbound: "TK 163 SGN – IST 22:15 – 05:30 // TK 1823 IST – CDG 10:10 – 12:50 (TP.HCM – Istanbul – Paris)",
@@ -1736,7 +1739,8 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     image: "https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=1000&q=85",
     departure: "Tháng 11 (13, 25) & Tháng 12 (06, 23)",
     isFeatured: true,
-    pdfFile: "TRAI NGHIEM NET DEP HAI BO NUOC MY 11N10D.pdf",
+    pdfFile: "EVG - THT LIÊN TUYẾN ĐÔNG TÂY HOA KÌ.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_LIE_N_TUYE__N__O_NG_TA_Y_HOA_KI__7b0e33e3.pdf",
     flightInfo: {
       airline: "Eva Air 5★ (Transit Đài Loan)",
       outbound: "TP.HCM – Đài Bắc (TPE) – New York (JFK) cùng Eva Air 5 sao",
@@ -1927,7 +1931,8 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     image: "https://images.unsplash.com/photo-1557160854-e1e89fdd3286?w=1000&q=85",
     departure: "12/11/2026",
     isFeatured: true,
-    pdfFile: "TRAI NGHIEM VE DEP BO DONG NUOC MY 7N6D.pdf",
+    pdfFile: "EVG-THT BỜ ĐÔNG HOA KÌ 7N6D.pdf",
+    pdfUrl: "/assets/aistudio/EVG-THT_BO____O_NG_HOA_KI__7N6D_51988783.pdf",
     flightInfo: {
       airline: "Emirates Airlines 5★",
       outbound: "TP.HCM – New York (JFK) cùng Emirates 5 sao",
@@ -2069,7 +2074,8 @@ export const TOUR_CHAU_MY_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg",
     departure: "Tháng 11 (01, 22) & Tháng 12 (11, 27)",
     isFeatured: true,
-    pdfFile: "DU LICH BO TAY HOA KY 8N7D.pdf",
+    pdfFile: "EVG-THT BỜ TÂY HOA KÌ 8N7D.pdf",
+    pdfUrl: "/assets/aistudio/EVG-THT_BO___TA_Y_HOA_KI__8N7D_e2b66a0c.pdf",
     flightInfo: {
       airline: "Starlux Airlines 5★ / Eva Air",
       outbound: "TP.HCM – Phoenix (PHX) máy bay hiện đại thân rộng",
@@ -2235,7 +2241,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
-    pdfFile: "XU SO CHUA VANG THAI LAN BANGKOK PATTAYA 5N4D EVG-THT.pdf",
+    pdfFile: "EVG - SB BANGKOK - PATTAYA - SUAN THAI - WAT ARUN 5N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_SB_BANGKOK_-_PATTAYA_-_SUAN_THAI_-_WAT_ARUN_5N4D_27195cbd.pdf",
     flightInfo: {
       airline: "Vé máy bay đoàn khứ hồi SGN – BKK – SGN",
       outbound: "Chuyến bay thẳng Tân Sơn Nhất (SGN) – Bangkok (BKK)",
@@ -2373,7 +2380,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=1000&q=85",
     departure: "Khởi hành định kỳ hàng tháng",
     isFeatured: true,
-    pdfFile: "DU LICH KHAM PHA PHUKET PHI PHI 4N3D EVG-THT.pdf",
+    pdfFile: "EVG-THT PHUKET - PHIHI 4N3D.pdf",
+    pdfUrl: "/assets/aistudio/EVG-THT_PHUKET_-_PHIHI_4N3D_40acc76d.pdf",
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 621 SGN – HKT 16:00 – 17:50 (Tân Sơn Nhất – Phuket)",
@@ -2502,7 +2510,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
     departure: "Khởi hành Thứ 5 hàng tuần",
     isFeatured: true,
-    pdfFile: "XU SO CHUA THAP CAMPUCHIA SIEM REAP PHNOM PENH 4N3D EVG-THT.pdf",
+    pdfFile: "EVG - SB CAMPHUCHIA 4N3D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_SB_CAMPHUCHIA_4N3D_e3222048.pdf",
     flightInfo: {
       airline: "Xe du lịch đời mới cao cấp (Cửa khẩu quốc tế Mộc Bài)",
       outbound: "Xe đón tại TP.HCM 04:00 sáng – Cửa khẩu Mộc Bài – Siem Reap",
@@ -2635,7 +2644,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=1000&q=85",
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
-    pdfFile: "KHAM PHA DAI DUONG PHILIPPINES CEBU OSLOB MOALBOAL 4N4D EVG-THT.pdf",
+    pdfFile: "EVG - SB PHILIPPINES 4N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_SB_PHILIPPINES_4N4D_c67bc23c.pdf",
     flightInfo: {
       airline: "Vietjet Air / Cebu Pacific",
       outbound: "VJ 1892 SGN – CEB 22:00 – 02:00+ (Tân Sơn Nhất – Mactan Cebu)",
@@ -2767,7 +2777,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Broken_Bay%2C_Nusa_Penida.jpg/960px-Broken_Bay%2C_Nusa_Penida.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
-    pdfFile: "KHAM PHA BALI VUOT THAC D TUKAD CLUB 4N3D EVG-THT.pdf",
+    pdfFile: "EVG - THT BALI VƯỢT THÁC D'TUKAD CLUB.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_BALI_VU_O__T_THA_C_D_TUKAD_CLUB_11bebd3c.pdf",
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 641 SGN – DPS 10:10 – 15:00 (Tân Sơn Nhất – Bali Ngurah Rai)",
@@ -2899,7 +2910,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
-    pdfFile: "DU LICH LAO VIENG CHAN LUANG PRABANG VANG VIENG 5N4D EVG-THT.pdf",
+    pdfFile: "EVG - THT LÀO- VIÊNG CHĂN - VĂNG VIÊNG 5N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_LA_O-_VIE_NG_CHA_N_-_VA_NG_VIE_NG_5N4D_604736e7.pdf",
     flightInfo: {
       airline: "Vietjet Air & Tàu cao tốc",
       outbound: "VJ 1831 SGN – VTE 16:00 – 17:45 (Tân Sơn Nhất – Sân bay Wattay Viêng Chăn)",
@@ -3044,7 +3056,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
-    pdfFile: "DU LICH MALAYSIA SINGAPORE 5N4D EVG-THT.pdf",
+    pdfFile: "EVG-THT SINGAPOR - MALAYSIA.pdf",
+    pdfUrl: "/assets/aistudio/EVG-THT_SINGAPOR_-_MALAYSIA_c42dbd9a.pdf",
     flightInfo: {
       airline: "VietJet Air",
       outbound: "VJ 825 SGN – KUL 09:40 – 12:45 (Tân Sơn Nhất – Kuala Lumpur)",
@@ -4683,7 +4696,7 @@ export const TOUR_DATASET = {
   Tour_Han_Quoc: TOUR_HAN_QUOC_DATASET,
   Tour_Chau_A: [...TOUR_CHAU_A_DATASET, ...TOUR_TRUNG_QUOC_DATASET, ...TOUR_HAN_QUOC_DATASET, ...TOUR_DONG_NAM_A_DATASET].filter(Boolean),
   Tour_Dong_Nam_A: TOUR_DONG_NAM_A_DATASET,
-  Tour_Chau_Au: TOUR_CHAU_AU_DATASET,
+  Tour_Chau_Au: [...TOUR_CHAU_AU_DATASET, ...TOUR_CHAU_MY_DATASET],
   Tour_Chau_My: TOUR_CHAU_MY_DATASET
 };
 
