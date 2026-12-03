@@ -2,6 +2,7 @@ import { TOUR_TRONG_NUOC_DATASET } from "./domesticToursData";
 import parisSunnyImg from "../assets/images/paris_sunny_blossoms_1796186703426.jpg";
 import namiAutumnImg from "../assets/images/nami_golden_autumn_1796186705314.jpg";
 import dubaiSunnyImg from "../assets/images/dubai_sunny_skyline_1796186705318.jpg";
+import singaporeCoverImg from "../assets/images/tour-18-singapore.jpg";
 
 export interface FlightInfo {
   airline: string;
@@ -3164,7 +3165,7 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
   {
     id: "tour-sg-3n2d",
     code: "EVG-SG-3N2D",
-    title: "DU LỊCH KHÁM PHÁ ĐẢO QUỐC SINGAPORE NĂNG ĐỘNG",
+    title: "DU LỊCH KHÁM SINGAPORE",
     itinerary: "Singapore - Merlion Park - Gardens by the Bay - Sentosa - Jewel Changi",
     duration: "03 Ngày 02 Đêm",
     durationDays: 3,
@@ -3199,10 +3200,11 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     category: "nuoc-ngoai",
     cats: ["all", "nuoc-ngoai", "dong-nam-a", "singapore"],
     badge: "Cuối Tuần Hấp Dẫn",
-    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    image: singaporeCoverImg,
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
-    pdfFile: "DU LICH KHAM PHA SINGAPORE 3N2D EVG-THT.pdf",
+    pdfFile: "MONO SINGAPORE 3N2D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/MONO_SINGAPORE_3N2D_EVG-THT_a19916fa.pdf",
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng)",
       outbound: "VJ 811 SGN – SIN 08:50 – 12:05 (Tân Sơn Nhất – Changi Singapore)",

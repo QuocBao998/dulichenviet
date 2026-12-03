@@ -92,7 +92,8 @@ export const LiquidTourCard = React.forwardRef<HTMLDivElement, LiquidTourCardPro
     if (country.includes("Philippines") || country.includes("Cebu")) return "🇵🇭 " + country;
     if (country.includes("Indonesia") || country.includes("Bali")) return "🇮🇩 " + country;
     if (country.includes("Lào")) return "🇱🇦 " + country;
-    if (country.includes("Malaysia") || country.includes("Singapore")) return "🇸🇬 🇲🇾 " + country;
+    if (country.includes("Malaysia") && country.includes("Singapore")) return "🇸🇬 🇲🇾 " + country;
+    if (country.includes("Malaysia")) return "🇲🇾 " + country;
     if (country.includes("Singapore")) return "🇸🇬 " + country;
     if (country.includes("Thổ Nhĩ Kỳ")) return "🇹🇷 " + country;
     if (country.includes("Châu Âu")) return "🇪🇺 " + country;
