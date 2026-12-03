@@ -82,21 +82,21 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     price: 14990000,
     priceFormatted: "14.990.000 VNĐ",
     highlights: [
-      "Tháp Taipei 101 – Biểu tượng kiêu hãnh của Đài Loan",
-      "Du thuyền thưởng ngoạn vẻ đẹp thơ mộng Hồ Nhật Nguyệt",
-      "Trải nghiệm tự tay làm bánh dứa DIY truyền thống",
-      "Thả đèn Thiên Đăng cầu may mắn tại Phố cổ Thập Phần",
-      "Khám phá Phố cổ Cửu Phần (Jiufen) & Chợ đêm Tây Môn Đinh",
-      "Tặng 01 bữa Lẩu Đài Loan Shabu Shabu thanh ngọt hảo hạng"
+      "Tặng bữa ăn “Lẩu Đài Loan”, “Mì – Bò Bít Tết”, “hấp thủy nhiệt Hongkong”",
+      "Tặng ly “trà sữa truyền thống” & “đèn Thiên Đăng” tại phố cổ Thập Phần",
+      "Tặng vé tham quan Bảo tàng Kỳ Mỹ (Chimei Museum)",
+      "Chiêm bái “Phật Quang Sơn Tự” & Du thuyền Hồ Nhật Nguyệt",
+      "DIY bánh dứa tại “Lâu đài Dứa Vàng Vigor Kobo” & Toà tháp Taipei 101",
+      "2 đêm Đài Bắc, tham quan Nhà tưởng niệm Tưởng Giới Thạch & Chợ đêm Tây Môn Đinh"
     ],
     giftMeals: [
-      "Trải nghiệm hãng hàng không thế hệ mới 5 sao Starlux Airlines",
-      "Tặng 01 bữa Lẩu Shabu Shabu Đài Loan thượng hạng",
-      "Tặng trải nghiệm tự tay làm bánh dứa thơm ngon mang về",
-      "Tặng 01 đèn lồng Thiên Đăng cho 04 khách tại Phố Cổ Thập Phần",
-      "Tặng vé du thuyền ngắm cảnh Hồ Nhật Nguyệt thơ mộng",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi suốt tuyến",
-      "Bảo hiểm du lịch quốc tế quyền lợi tối đa 10.000 USD/vụ"
+      "Trải nghiệm đẳng cấp của hãng hàng không 5 sao – Starlux Airlines",
+      "Tặng bữa ăn “Lẩu Đài Loan”",
+      "Tặng bữa ăn “Mì – Bò Bít Tết”",
+      "Tặng bữa ăn “hấp thủy nhiệt Hongkong”",
+      "Tặng ly “trà sữa truyền thống” lâu đời tại Đài Loan",
+      "Tặng “đèn Thiên Đăng” tại điểm phố cổ Thập Phần (4 khách được 1 đèn lồng)",
+      "Tặng vé tham quan Bảo tàng Kỳ Mỹ (Chimei Museum)"
     ],
     country: "Đài Loan",
     region: "Tour Châu Á",
@@ -107,91 +107,109 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Thứ 4 & Thứ 7 hàng tuần",
     isFeatured: true,
     pdfFile: "ĐÀI BẮC - ĐÀI TRUNG - CAO HÙNG 5N4D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/_A_I_BA__C_-__A_I_TRUNG_-_CAO_HU_NG_5N4D_EVG-THT_01ef75d4.pdf",
     flightInfo: {
-      airline: "Starlux Airlines 5★ (Máy bay thân rộng hiện đại)",
-      outbound: "JX 712 SGN – TPE 12:05 – 16:30 (Tân Sơn Nhất – Đào Viên Đài Bắc)",
-      returnFlight: "JX 713 TPE – SGN 08:30 – 11:05 (Đào Viên Đài Bắc – Tân Sơn Nhất)",
-      baggage: "Hành lý ký gửi 23kg + 07kg hành lý xách tay"
+      airline: "Starlux Airlines 5★",
+      outbound: "JX 712 SGNTPE 11:30 – 16:00 (Tân Sơn Nhất – Đào Viên)",
+      returnFlight: "JX 713 TPESGN 14:20 – 16:55 (Đào Viên – Tân Sơn Nhất)",
+      baggage: "Theo tiêu chuẩn hãng hàng không 5 sao Starlux Airlines"
     },
-    singleRoomSurcharge: "4.500.000 VNĐ / phòng / suốt tuyến",
+    singleRoomSurcharge: "4.000.000 VNĐ/khách/tour (Lễ Tết: 6.000.000 VNĐ/khách/tour)",
     pricingTable: [
-      { month: "Khởi hành hàng tuần", dates: "Thứ 4, Thứ 7", adult: "14.990.000", child: "13.490.000", infant: "4.500.000" }
+      { month: "Tháng 05", dates: "06, 13, 20, 27", adult: "14.990.000", child: "13.990.000", infant: "4.590.000" },
+      { month: "Tháng 06", dates: "03, 10, 24", adult: "14.990.000", child: "13.990.000", infant: "4.590.000" },
+      { month: "Tháng 06 (Tết Đoan Ngọ)", dates: "17", adult: "16.490.000", child: "15.490.000", infant: "5.090.000" },
+      { month: "Tháng 07", dates: "01, 08, 15, 22", adult: "14.990.000", child: "13.990.000", infant: "4.590.000" },
+      { month: "Tháng 07", dates: "29", adult: "15.490.000", child: "14.490.000", infant: "4.790.000" },
+      { month: "Tháng 07", dates: "10, 17, 24", adult: "15.990.000", child: "14.990.000", infant: "4.890.000" },
+      { month: "Tháng 07", dates: "31", adult: "16.990.000", child: "15.990.000", infant: "5.490.000" },
+      { month: "Tháng 08", dates: "05, 12, 26", adult: "15.490.000", child: "14.490.000", infant: "4.790.000" },
+      { month: "Tháng 08", dates: "28", adult: "16.990.000", child: "15.990.000", infant: "5.490.000" },
+      { month: "Tháng 09", dates: "09, 16, 30", adult: "14.990.000", child: "13.990.000", infant: "4.590.000" },
+      { month: "Tháng 09 (Tết Trung Thu)", dates: "23", adult: "15.990.000", child: "14.990.000", infant: "4.890.000" },
+      { month: "Tháng 10", dates: "07, 21, 28", adult: "15.990.000", child: "14.990.000", infant: "4.890.000" },
+      { month: "Tháng 10", dates: "14", adult: "14.990.000", child: "13.990.000", infant: "4.590.000" },
+      { month: "Tháng 11", dates: "04, 11, 18, 25", adult: "15.890.000", child: "14.890.000", infant: "4.790.000" },
+      { month: "Tháng 12", dates: "02, 09, 16", adult: "15.890.000", child: "14.890.000", infant: "4.790.000" },
+      { month: "Tháng 12 (Noel)", dates: "23", adult: "20.990.000", child: "19.990.000", infant: "6.390.000" },
+      { month: "Tháng 12 (Tết Dương Lịch)", dates: "30", adult: "21.990.000", child: "20.990.000", infant: "6.690.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ ĐÀI BẮC – CHỢ ĐÊM TÂY MÔN ĐINH",
-        meals: "Ăn nhẹ trên máy bay, Ăn tối",
-        hotel: "Khách sạn 3-4 sao Đài Bắc",
+        title: "TP. HỒ CHÍ MINH ✈ ĐÀO VIÊN – ĐÀI TRUNG",
+        meals: "Ăn trưa trên máy bay, tối",
+        hotel: "Khách sạn 3 sao Đài Trung",
         activities: [
-          { desc: "09:00 Quý khách tập trung tại Ga quốc tế Sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt làm thủ tục đáp chuyến bay JX 712 đi Đài Bắc." },
-          { desc: "16:30 Đến sân bay quốc tế Đào Viên, xe và HDV địa phương đón đoàn di chuyển vào trung tâm Đài Bắc.", highlight: true },
-          { desc: "Dạo chơi khu phố đi bộ Tây Môn Đinh (Ximending) – thiên đường mua sắm sầm uất và thưởng thức các món ăn vặt trứ danh Đài Loan.", highlight: true }
+          { desc: "08:30: Quý khách tập trung tại sân bay Quốc tế Tân Sơn Nhất, làm thủ tục chuyến bay dự kiến JX 712 SGNTPE (11:30 – 16:00) đi Đài Loan." },
+          { desc: "16:00: Đoàn đáp sân bay quốc tế Đào Viên, xe và HDV địa phương đón đoàn di chuyển về thành phố Đài Trung, dùng bữa tối tại nhà hàng địa phương và nhận phòng nghỉ ngơi.", highlight: true },
+          { desc: "Quý khách tự do trải nghiệm Chợ đêm Nhất Trung (Yizhong Night Market). Quà tặng cuối ngày: Tặng ly trà sữa truyền thống với thương hiệu lâu đời của Đài Loan.", highlight: true }
         ]
       },
       {
         day: 2,
-        title: "ĐÀI BẮC – PHỐ CỔ THẬP PHẦN – THÁP TAIPEI 101",
-        meals: "Ăn sáng, trưa, tối (Tặng Lẩu Đài Loan)",
-        hotel: "Khách sạn 3-4 sao Đài Bắc",
+        title: "ĐÀI TRUNG – CAO HÙNG",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 3 sao Cao Hùng",
         activities: [
-          { desc: "Tham quan Phố cổ Thập Phần (Shifen Old Street) – trải nghiệm nét đẹp văn hóa truyền thống thả đèn Thiên Đăng viết lời ước nguyện (Én Việt tặng 04 khách/1 đèn).", highlight: true },
-          { desc: "Khám phá Phố cổ Cửu Phần (Jiufen) – ngôi làng cổ cheo leo bên sườn núi với muôn ánh đèn lồng đỏ lung linh như trong thế giới hoạt hình Spirited Away." },
-          { desc: "Check-in Tháp Taipei 101 tầng – kỳ quan kiến trúc từng là tòa nhà cao nhất thế giới (chụp ảnh lưu niệm bên ngoài).", highlight: true },
-          { desc: "Thưởng thức bữa tối Lẩu Shabu Shabu Đài Loan thượng hạng với nguyên liệu tươi ngon thanh ngọt." }
+          { desc: "Sáng: Tham quan Phật Quang Sơn Tự với pho tượng Phật bằng đồng cao nhất thế giới (108m) và tham dự lớp học làm bánh dứa tại Virgo Pineapple Cake DIY.", highlight: true },
+          { desc: "Trưa & Chiều: Dùng bữa trưa tại nhà hàng địa phương. Tiếp tục tham quan Bảo tàng Kỳ Mỹ (Chimei Museum) – đã bao gồm vé tham quan bảo tàng.", highlight: true },
+          { desc: "Tối: Tặng bữa ăn “Lẩu Đài Loan”. Về khách sạn nhận phòng, sau đó trải nghiệm Trạm tàu điện Formosa Boulevard và Chợ đêm Lục Hợp." }
         ]
       },
       {
         day: 3,
-        title: "ĐÀI BẮC – LÀNG DIY BÁNH DỨA – ĐÀI TRUNG – HỒ NHẬT NGUYỆT",
+        title: "CAO HÙNG – ĐÀI BẮC",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Đài Trung",
+        hotel: "Khách sạn 3 sao Đài Bắc",
         activities: [
-          { desc: "Tham quan Lớp học làm bánh dứa Virgo Pineapple Cake DIY – quý khách được trực tiếp nhào bột, nướng bánh và nhận thành phẩm thơm phức mang về.", highlight: true },
-          { desc: "Khởi hành đi Đài Trung, lên du thuyền thưởng ngoạn Hồ Nhật Nguyệt (Sun Moon Lake) – danh thắng thiên nhiên lãng mạn bậc nhất xứ Đài.", highlight: true },
-          { desc: "Viếng Miếu Văn Võ (Wenwu Temple) tôn nghiêm thờ Quan Công và Khổng Tử hướng nhìn trọn cảnh hồ." }
+          { desc: "Sáng: Khởi hành đi Đài Bắc. Trên đường tham quan và du thuyền trên Hồ Nhật Nguyệt, thưởng thức đặc sản trà Ô Long – A Lý Sơn.", highlight: true },
+          { desc: "Trưa: Tặng bữa ăn đặc biệt “hấp thủy nhiệt Hongkong”. Chiều tham quan Võ Văn Miếu và cửa hàng đặc sản địa phương nấm Linh Chi.", highlight: true },
+          { desc: "Tối: Dùng bữa tối tại nhà hàng địa phương, nhận phòng nghỉ ngơi. Tự do trải nghiệm Chợ đêm Tây Môn Đinh." }
         ]
       },
       {
         day: 4,
-        title: "ĐÀI TRUNG – CAO HÙNG – PHẬT QUANG SƠN – CHỢ ĐÊM LỤC HỢP",
-        meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Cao Hùng",
+        title: "ĐÀI BẮC – PHỐ CỔ THẬP PHẦN – THÁP TAIPEI 101",
+        meals: "Ăn sáng, trưa",
+        hotel: "Khách sạn 3 sao Đài Bắc",
         activities: [
-          { desc: "Di chuyển đến thành phố biển Cao Hùng. Chiêm bái Phật Quang Sơn Tự (Fo Guang Shan) – thánh địa Phật giáo tráng lệ với tượng đại Phật ngồi bằng đồng cao 108m.", highlight: true },
-          { desc: "Chụp ảnh tại Hồ Sen với Tháp Long Hổ mang ý nghĩa 'vào miệng Rồng ra miệng Hổ' xua đi vận rủi rước lại may mắn." },
-          { desc: "Dạo Chợ đêm Lục Hợp (Liuhe Night Market) thưởng thức sữa đu đủ, hải sản nướng và trà sữa trân châu Đài Loan." }
+          { desc: "Sáng: Tham quan Phố cổ Thập Phần và tham gia thả đèn Thiên Đăng ghi điều ước (4 khách được 1 đèn lồng).", highlight: true },
+          { desc: "Trưa: Tặng bữa trưa món ăn “Mì – Bò Bít Tết”.", highlight: true },
+          { desc: "Chiều & Tối: Tham quan Tòa tháp Taipei 101 (không bao gồm vé lên tầng 89) và trung tâm phong thủy Tỳ Hưu. Tối tự túc khám phá ẩm thực chợ đêm Raohe, Tây Môn Đinh, Sĩ Lâm." }
         ]
       },
       {
         day: 5,
-        title: "CAO HÙNG – ĐÀI BẮC ✈ TP. HỒ CHÍ MINH",
-        meals: "Ăn sáng, ăn trên máy bay",
+        title: "ĐÀI BẮC – ĐÀO VIÊN ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa trên máy bay",
         activities: [
-          { desc: "Đoàn dùng điểm tâm sáng, trả phòng khách sạn. Xe đưa quý khách ra sân bay đáp chuyến bay Starlux JX 713 về lại TP. Hồ Chí Minh." },
-          { desc: "11:05 Đến sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt hỗ trợ lấy hành lý, chia tay quý khách và hẹn gặp lại trong những hành trình tiếp theo!", highlight: true }
+          { desc: "Sáng: Khởi hành đi Đào Viên, tham quan Nhà tưởng niệm Tưởng Giới Thạch tại quảng trường Trung Chính và Trung tâm miễn thuế Vòng Từ Tính.", highlight: true },
+          { desc: "Chiều: Ra sân bay quốc tế Đào Viên đáp chuyến bay JX 713 TPESGN (14:20 – 16:55) về lại TP.HCM. Kết thúc chuyến đi, chia tay và hẹn gặp lại Quý khách!" }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi quốc tế theo đoàn của Hãng Hàng Không 5 Sao Starlux Airlines (JX)",
-      "Hành lý ký gửi 23kg + 07kg hành lý xách tay",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi (2 người lớn/phòng, lẻ nam/nữ ghép phòng 3)",
-      "Các bữa ăn theo chương trình, đặc biệt tặng 01 bữa Lẩu Shabu Shabu Đài Loan",
-      "Vé tham quan, du thuyền Hồ Nhật Nguyệt, trải nghiệm làm bánh dứa DIY, đèn lồng Thập Phần",
-      "Visa Quan Hồng nhập cảnh Đài Loan trọn gói theo đoàn",
-      "Bảo hiểm du lịch quốc tế bồi thường tối đa 10.000 USD/khách"
+      "Vé máy bay quốc tế khứ hồi theo đoàn (Starlux Airlines)",
+      "Vé tham quan Bảo tàng Kỳ Mỹ - Đài Loan",
+      "Thuế sân bay 2 nước + thuế an ninh + phí xăng dầu",
+      "Phí visa Đài Loan, thủ tục nhập cảnh Đài Loan theo đoàn",
+      "Khách sạn 3 sao tiêu chuẩn 1 phòng 2 khách (nếu lẻ nam/nữ ngủ ghép 3 khách/phòng)",
+      "Các bữa ăn theo chương trình & xe du lịch máy lạnh đạt chuẩn suốt chương trình",
+      "Vé tham quan theo chương trình + lớp học làm bánh dứa Virgo Kobo Pineapple Cake DIY",
+      "Hướng dẫn viên tiếng Việt suốt chương trình, HDV địa phương chuyên nghiệp & bảo hiểm du lịch"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn trên 6 tháng tính đến ngày kết thúc chuyến đi",
-      "Tiền bồi dưỡng (Tip) cho HDV và tài xế địa phương: 30 USD/khách/tour",
-      "Phụ thu phòng đơn cho khách có nhu cầu ở riêng",
-      "Chi phí cá nhân: giặt ủi, điện thoại, nước uống ngoài chương trình"
+      "Hóa đơn VAT (nếu xuất hóa đơn vui lòng thông báo trước ngày khởi hành), chi phí dời ngày/đổi chặng bay/phòng đơn & chi phí cá nhân",
+      "Tiền bồi dưỡng cho hướng dẫn viên và tài xế địa phương: $25/khách (các đoàn Lễ/Tết: $35/khách)",
+      "Visa tái nhập Việt Nam cho khách nước ngoài (65 USD/khách; quốc tịch Đài Loan, Trung Quốc, Hàn Quốc: 70$)",
+      "Tách đoàn không được sự đồng ý của trưởng đoàn (phí phạt 50$/ngày)"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc hoặc bản scan rõ nét còn hạn trên 6 tháng",
-      "Ảnh 4x6 nền trắng chụp trong vòng 3 tháng gần nhất",
-      "Thủ tục visa Quan Hồng thuận tiện theo đoàn do Én Việt thực hiện"
+      "Thông tin khai form xin visa Đài Loan theo mẫu & hộ chiếu scan/chụp rõ không bóng chói còn hạn trên 6 tháng",
+      "Nếu hộ chiếu không có nơi sinh: scan/chụp thêm bị chú nơi sinh hoặc CCCD gốc 2 mặt",
+      "Hình thẻ nền trắng chụp mới nhất gửi file mềm (không đeo kính, không cười nhe răng, không trùng hình hộ chiếu)",
+      "Giấy khai sinh nếu dưới 18 tuổi đi cùng bố mẹ; hồ sơ công việc (HĐLĐ + VSSID hoặc ĐKKD/Thuế) & tài chính (nếu có)"
     ]
   },
 
@@ -324,27 +342,26 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     id: "tour-jp-dong",
     code: "EVG-JP-DONG",
     title: "NHẬT BẢN CUNG ĐƯỜNG VÀNG (MÙA ĐÔNG)",
-    itinerary: "Tokyo - Núi Phú Sĩ - Nagoya - Kyoto - Osaka",
+    itinerary: "Narita - Tokyo - Yamanashi - Nagoya - Kobe - Osaka - Nara",
     duration: "06 Ngày 05 Đêm",
     durationDays: 6,
     airline: "Vietjet Air (VJ)",
     price: 42888000,
     priceFormatted: "42.888.000 VNĐ",
     highlights: [
-      "Trượt tuyết tại Fujiten Snow Resort dưới chân Núi Phú Sĩ",
-      "Thư giãn tắm suối khoáng nóng Onsen truyền thống Nhật Bản",
-      "Thưởng thức tiệc Cua Tuyết & Sashimi hải sản tươi ngon",
-      "Dạo bước giữa Rừng tre Arashiyama (Sagano) thanh tịnh",
-      "Chiêm bái Chùa Vàng Kinkaku-ji lộng lẫy soi bóng nước",
-      "Chụp ảnh Lâu đài Osaka uy nghi & Mua sắm Shinsaibashi"
+      "Chùa cổ Asakusa Kannon, Núi Phú Sĩ, Hồ Yamanaka & Làng cổ Oshino Hakkai",
+      "Trượt tuyết tại Fujiten Snow Resort (tặng máng trượt trải nghiệm) & Hái dâu",
+      "Thưởng thức đặc sản cua Tuyết, thuyền sashimi & Wagyu teppanyaki",
+      "Trải nghiệm tắm Onsen, mặc trang phục truyền thống Yukata",
+      "Rừng tre Sagano, Lâu đài Osaka, Công viên Nara & Chùa Todaiji",
+      "Shopping Shinsaibashi, Duty Free"
     ],
     giftMeals: [
-      "Tặng vé trải nghiệm trượt tuyết Fujiten Snow Resort",
-      "Tặng 01 đêm nghỉ ngơi và tắm suối nước khoáng Onsen phục hồi sức khỏe",
-      "Thực đơn thịnh soạn: Đại tiệc Cua Tuyết, Sashimi tươi sống, Lẩu Shabu Shabu Nhật",
-      "Khách sạn 3-4 sao chuẩn Nhật tiện nghi",
-      "Xe du lịch đời mới cao cấp đưa đón suốt tuyến",
-      "Bảo hiểm du lịch quốc tế bồi thường đến 1.000.000.000 VNĐ"
+      "Tặng thưởng thức đặc sản cua Tuyết và thuyền sashimi hấp dẫn",
+      "Thưởng thức phong cách ẩm thực Nhật Bản Kobe beef / Wagyu teppanyaki",
+      "Tặng máng trượt trải nghiệm tại Fujiten Snow Resort",
+      "Trải nghiệm mặc trang phục truyền thống Yukata & tắm Onsen",
+      "Khách sạn 3, 4 sao tiêu chuẩn suốt tuyến & Bảo hiểm du lịch quốc tế"
     ],
     country: "Nhật Bản",
     region: "Tour Châu Á",
@@ -352,99 +369,96 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Mùa Đông Tuyết Trắng",
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
-    departure: "Mùa Đông & Tết Nguyên Đán",
+    departure: "31/12/2026 (Tết Dương Lịch)",
     isFeatured: true,
-    pdfFile: "MÙA ĐÔNG CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
+    pdfFile: "MÙA ĐÔNG CUNG ĐƯỜNG VÀNG NHẬT BẢN 6N5D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/MU_A__O_NG_CUNG__U_O__NG_VA_NG_NHA__T_BA_N__6N5D_EVG-THT_1dd56545.pdf",
     flightInfo: {
-      airline: "Vietjet Air (Chuyến bay thẳng tiện nghi)",
-      outbound: "VJ 828 SGN – NRT 00:15 – 08:00 (TP.HCM – Tokyo Narita)",
-      returnFlight: "VJ 829 KIX – SGN 09:30 – 13:40 (Osaka Kansai – TP.HCM)",
-      baggage: "Hành lý ký gửi 20kg + 07kg hành lý xách tay"
+      airline: "Vietjet Air",
+      outbound: "VJ822 SGN – NRT 23:35 – 07:55 (TP.HCM – Tokyo Narita)",
+      returnFlight: "VJ829 KIX – SGN 09:30 – 13:30 (Osaka Kansai – TP.HCM)",
+      baggage: "07kg xách tay + ký gửi không quá 20kg"
     },
-    singleRoomSurcharge: "7.500.000 VNĐ / suốt tuyến",
+    singleRoomSurcharge: "6.950.000 VNĐ",
     pricingTable: [
-      { month: "Mùa Đông / Tết", dates: "Khởi hành hàng tuần", adult: "42.888.000", child: "38.600.000", infant: "12.800.000" }
+      { month: "31/12/2026 (Tết Tây)", dates: "31/12/2026", adult: "42.888.000", child: "36.450.000", infant: "12.866.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ TOKYO NARITA",
+        title: "TP. HỒ CHÍ MINH ✈ NARITA",
         meals: "Nghỉ đêm trên máy bay",
         activities: [
-          { desc: "21:00 Quý khách tập trung tại Tân Sơn Nhất làm thủ tục đáp chuyến bay VJ 828 đi Narita Tokyo." },
-          { desc: "Nghỉ đêm êm ái trên máy bay." }
+          { desc: "21:00 Quý khách có mặt tại sân bay quốc tế Tân Sơn Nhất. Hướng dẫn viên làm thủ tục đáp chuyến bay VJ822 cất cánh lúc 23:55 đi Narita, nghỉ đêm trên máy bay." }
         ]
       },
       {
         day: 2,
-        title: "TOKYO – CHÙA ASAKUSA KANNON – THÁP SKYTREE – AKIHABARA",
+        title: "NARITA – TOKYO – YAMANASHI",
         meals: "Ăn sáng nhẹ, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Tokyo",
+        hotel: "Khách sạn khu vực Yamanashi",
         activities: [
-          { desc: "08:00 Đến Tokyo. Đoàn viếng Chùa cổ Asakusa Kannon (Sensō-ji) lâu đời nhất Tokyo.", highlight: true },
-          { desc: "Dạo con phố Nakamise ngập tràn đồ lưu niệm truyền thống Nhật Bản, chụp ảnh Tháp Tokyo Skytree." },
-          { desc: "Thỏa sức mua sắm tại phố điện tử Akihabara và khu Ginza sang trọng bậc nhất." }
+          { desc: "07:35 Đáp sân bay Narita. Di chuyển về Tokyo tham quan Chùa cổ Asakusa Kannon (Cổng Kaminarimon) và đường mua sắm Nakamise-dori.", highlight: true },
+          { desc: "Chiều di chuyển về Yamanashi, tham quan Ngôi làng cổ Oshino Hakkai dưới chân núi Phú Sĩ." },
+          { desc: "Tối: Công ty tặng thưởng thức đặc sản cua Tuyết và thuyền sashimi hấp dẫn, sau đó mặc Yukata và tắm Onsen.", highlight: true }
         ]
       },
       {
         day: 3,
-        title: "TOKYO – NÚI PHÚ SĨ – TRƯỢT TUYẾT FUJITEN – TẮM ONSEN",
-        meals: "Ăn sáng, trưa, tiệc Cua Tuyết tối",
-        hotel: "Khách sạn Onsen khu vực Phú Sĩ",
+        title: "YAMANASHI – NAGOYA",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn tại Nagoya",
         activities: [
-          { desc: "Khởi hành đi Núi Phú Sĩ. Trải nghiệm vui chơi trượt tuyết đỉnh cao tại Fujiten Snow Resort với bạt ngàn bột tuyết trắng mịn.", highlight: true },
-          { desc: "Tham quan Làng cổ Oshino Hakkai yên bình dưới chân núi Phú Sĩ với 8 hồ nước trong vắt." },
-          { desc: "Nhận phòng khách sạn, mặc áo Yukata truyền thống, thưởng thức Đại tiệc Cua Tuyết và thư giãn tắm khoáng Onsen tự nhiên.", highlight: true }
+          { desc: "Sáng: Thưởng thức và hái trái cây theo mùa (hái dâu). Trải nghiệm trượt tuyết tại Fujiten Snow Resort (công ty tặng máng trượt trải nghiệm) và tham quan Núi Phú Sĩ (trạm 1 nếu thời tiết cho phép).", highlight: true },
+          { desc: "Chiều: Di chuyển đến Hồ Yamanaka ngắm thiên nga, check-in núi Phú Sĩ. Tối dùng bữa và nghỉ đêm tại Nagoya." }
         ]
       },
       {
         day: 4,
-        title: "NÚI PHÚ SĨ – NAGOYA – CỐ ĐÔ KYOTO – RỪNG TRE SAGANO",
+        title: "NAGOYA – KOBE – OSAKA",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Kyoto / Osaka",
+        hotel: "Khách sạn tại Osaka",
         activities: [
-          { desc: "Di chuyển đến cố đô Kyoto cổ kính. Dạo bước trong Rừng tre Arashiyama (Sagano) ngút ngàn xanh mát.", highlight: true },
-          { desc: "Chiêm bái Chùa Vàng Kinkaku-ji trứ danh – di sản thế giới thế kỷ 14 dát vàng lá rực rỡ soi bóng mặt hồ gương.", highlight: true }
+          { desc: "Sáng: Khởi hành đi Kyoto tham quan Rừng tre Sagano (Arashiyama), phố cổ Arashiyama và cầu Togetsukyo.", highlight: true },
+          { desc: "Trưa: Thưởng thức Kobe beef teppanyaki trứ danh. Chiều tham quan Bảo tàng rượu Sake Hakutsuru & Kobe Harborland. Nghỉ đêm tại Osaka.", highlight: true }
         ]
       },
       {
         day: 5,
-        title: "KYOTO – LÂU ĐÀI OSAKA – MUA SẮM SHINSAIBASHI",
+        title: "OSAKA – NARA – KANSAI",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Osaka",
+        hotel: "Khách sạn tại Kansai",
         activities: [
-          { desc: "Đến Osaka, tham quan Lâu đài Osaka uy nghi tráng lệ – biểu tượng quyền lực của tướng quân Toyotomi Hideyoshi.", highlight: true },
-          { desc: "Tự do mua sắm tại phố Dotonbori và Shinsaibashi với hàng ngàn cửa hàng miễn thuế và ẩm thực đường phố độc đáo." }
+          { desc: "Sáng: Tham quan Công viên Nara và Chùa Todaiji (Đại Phật điện Daibutsu-den) – di sản UNESCO.", highlight: true },
+          { desc: "Chiều: Tham quan Lâu đài Osaka (chụp hình bên ngoài) và tự do shopping tại Duty Free, Shinsaibashi & Dotonbori. Tối về Kansai nghỉ ngơi." }
         ]
       },
       {
         day: 6,
-        title: "OSAKA KANSAI ✈ TP. HỒ CHÍ MINH",
-        meals: "Ăn sáng, ăn trên máy bay",
+        title: "KANSAI ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa trên máy bay",
         activities: [
-          { desc: "Đoàn dùng bữa sáng, xe đưa quý khách ra sân bay quốc tế Kansai đáp chuyến bay VJ 829 về lại TP.HCM." },
-          { desc: "13:40 Về đến Tân Sơn Nhất, hoàn tất hành trình Cung Đường Vàng Mùa Đông Nhật Bản tuyệt mỹ!" }
+          { desc: "Sáng: Trả phòng, ra sân bay quốc tế Kansai làm thủ tục chuyến bay VJ829 lúc 09:30 về Việt Nam. Dự kiến 13:30 về tới Tân Sơn Nhất." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi Vietjet Air thẳng SGN – NRT // KIX – SGN kèm 20kg ký gửi + 7kg xách tay",
-      "Khách sạn tiêu chuẩn 3 - 4 sao Nhật Bản, 01 đêm trải nghiệm Onsen và mặc Yukata",
-      "Các bữa ăn theo lịch trình, bao gồm đại tiệc Cua Tuyết & Sashimi hảo hạng",
-      "Vé tham quan, vé vào cổng khu trượt tuyết Fujiten Snow Resort",
-      "Visa nhập cảnh Nhật Bản trọn gói",
-      "Bảo hiểm du lịch quốc tế bồi thường lên đến 1 tỷ đồng"
+      "Vé máy bay khứ hồi theo chương trình đã bao gồm thuế phí và hành lý (07kg xách tay, ký gửi không quá 20kg)",
+      "Khách sạn 3, 4 sao tiêu chuẩn 02 khách/phòng loại 2 giường đơn (TWIN)",
+      "Visa nhập cảnh Nhật Bản",
+      "Các bữa ăn & vé vào cổng 1 lần các điểm tham quan theo chương trình",
+      "Xe máy lạnh đưa đón suốt tuyến, bảo hiểm du lịch quốc tế & HDV Tiếng Việt suốt tuyến"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn trên 6 tháng",
-      "Tiền tip HDV và tài xế: 42 USD/khách/tour",
-      "Chi phí thuê đồ trượt tuyết chuyên dụng ngoài vé vào cổng",
-      "Chi phí cá nhân và phát sinh ngoài chương trình"
+      "Hộ chiếu còn thời hạn trên 6 tháng & phụ thu phòng đơn (6.950.000 VNĐ)",
+      "Tip cho hướng dẫn viên và tài xế: Ngày Lễ/Tết 48 USD/khách/tour",
+      "Chi phí cá nhân, trang phục và dụng cụ trượt tuyết chuyên nghiệp, visa tái nhập VN"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc còn hạn trên 6 tháng tính từ ngày kết thúc tour",
-      "2 ảnh 4.5 x 4.5 cm chụp nền trắng chuẩn Nhật",
-      "Căn cước công dân và hồ sơ chứng minh tài chính theo hướng dẫn chu đáo của Én Việt"
+      "Hộ chiếu gốc còn hạn tối thiểu 06 tháng & Form khai thông tin xin visa Nhật từ Công ty",
+      "File ảnh & 02 tấm hình thẻ 3,5 cm x 4,5 cm phông trắng (mới chụp trong 03 tháng gần nhất)",
+      "Photo CCCD, giấy chứng nhận kết hôn / giấy khai sinh (nếu có) & hồ sơ công việc (HĐLĐ / GPKD)",
+      "Chứng minh tài chính: Sao kê thu nhập 06 tháng gần nhất hoặc xác nhận số dư sổ tiết kiệm tối thiểu 100tr (mở ít nhất 03 tháng)"
     ]
   },
 
@@ -453,26 +467,25 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     id: "tour-jp-thu",
     code: "EVG-JP-THU",
     title: "ĐÓN THU NHẬT BẢN CUNG ĐƯỜNG VÀNG",
-    itinerary: "Tokyo - Shirakawa-go - Takayama - Kyoto - Osaka",
+    itinerary: "Kansai - Nara - Gifu - Shirakawa-go - Nagano - Matsumoto - Yamanashi - Tokyo",
     duration: "06 Ngày 05 Đêm",
     durationDays: 6,
     airline: "Vietjet Air (VJ)",
     price: 32888000,
     priceFormatted: "32.888.000 VNĐ",
     highlights: [
-      "Ngắm sắc lá đỏ Momiji rực rỡ khắp Cung Đường Vàng",
-      "Lạc bước vào Làng cổ tích Shirakawa-go di sản UNESCO",
-      "Dạo bước trên Phố cổ nghìn năm Takayama Sanmachi Suji",
-      "Thưởng thức biểu diễn nghệ thuật Geisha truyền thống Kyoto",
-      "Chiêm bái Chùa Vàng Kinkaku-ji & Lâu đài Osaka mùa thu lá vàng",
-      "Check-in Núi Phú Sĩ soi bóng hồ Yamanaka thơ mộng"
+      "Công viên nai Nara Park, Chùa Todaiji & 1 đêm khách sạn 4 sao Mercure Nagano",
+      "Làng cổ tích Shirakawa-go, Phố cổ Takayama & Thành Matsumoto",
+      "Núi Phú Sĩ mùa thu lá đỏ, Làng cổ Oshino Hakkai, Tắm Onsen & Hái trái cây",
+      "Thưởng thức chân cua Tuyết, Sashimi, lẩu shabu-shabu, cơm lươn Unagi don, bò Hida",
+      "Thưởng thức biểu diễn Geisha show hấp dẫn",
+      "Chùa cổ Asakusa Kannon, Tokyo Sky Tree, Đền Meiji & Icho Namiki vào thu"
     ],
     giftMeals: [
-      "Tặng buổi xem trình diễn nghệ thuật Geisha Show danh tiếng",
-      "Thực đơn mùa thu Nhật Bản: Bò Hida Takayama trứ danh, Lẩu Sukiyaki, Tempura giòn rụm",
-      "Tặng 01 đêm tắm Onsen thư giãn làn da",
-      "Khách sạn 3-4 sao tiện nghi trọn gói",
-      "Bảo hiểm du lịch quốc tế quyền lợi tối đa"
+      "Công ty tặng thưởng thức đặc sản càng cua Tuyết và thuyền sashimi hấp dẫn",
+      "Ẩm thực truyền thống Nhật Bản đặc sắc: lẩu shabu-shabu, Unagi don “cơm lươn”, bò Hida",
+      "Thưởng thức show diễn ca múa nhạc truyền thống Geisha show hấp dẫn",
+      "Trải nghiệm mặc trang phục Yukata & tắm Onsen, nghỉ 1 đêm khách sạn 4 sao nổi tiếng"
     ],
     country: "Nhật Bản",
     region: "Tour Châu Á",
@@ -480,97 +493,98 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Mùa Thu Lá Đỏ",
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/960px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg",
-    departure: "Mùa Thu (Tháng 9, 10, 11)",
+    departure: "Tháng 10 (09, 23) & Tháng 11 (13, 20, 27)",
     isFeatured: true,
-    pdfFile: "MÙA THU CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
+    pdfFile: "MÙA THU CUNG ĐƯỜNG VÀNG NHẬT BẢN 6N5D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/MU_A_THU_CUNG__U_O__NG_VA_NG_NHA__T_BA_N__6N5D_EVG-THT_36869f5e.pdf",
     flightInfo: {
-      airline: "Vietjet Air (Chuyến bay thẳng)",
-      outbound: "VJ 828 SGN – NRT 00:15 – 08:00 (TP.HCM – Narita Tokyo)",
-      returnFlight: "VJ 829 KIX – SGN 09:30 – 13:40 (Kansai Osaka – TP.HCM)",
-      baggage: "Hành lý ký gửi 20kg + 07kg xách tay"
+      airline: "Vietjet Air",
+      outbound: "VJ828 SGN – KIX 01:00 – 08:30 (TP.HCM – Kansai)",
+      returnFlight: "VJ823 NRT – SGN 08:55 – 12:55 (Narita – TP.HCM)",
+      baggage: "07kg xách tay + 20kg ký gửi"
     },
-    singleRoomSurcharge: "6.800.000 VNĐ / suốt tuyến",
+    singleRoomSurcharge: "6.950.000 VNĐ",
     pricingTable: [
-      { month: "Mùa Thu Vàng", dates: "Khởi hành hàng tuần", adult: "32.888.000", child: "29.600.000", infant: "9.800.000" }
+      { month: "Tháng 10", dates: "09, 23", adult: "32.888.000", child: "27.950.000", infant: "11.500.000" },
+      { month: "Tháng 11", dates: "13, 20, 27", adult: "34.888.000", child: "29.650.000", infant: "12.200.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ TOKYO",
+        title: "TP. HỒ CHÍ MINH ✈ KANSAI",
         meals: "Nghỉ đêm trên máy bay",
         activities: [
-          { desc: "Quý khách tập trung tại Tân Sơn Nhất, làm thủ tục bay đêm đến sân bay Narita Tokyo." }
+          { desc: "22:00 Quý khách có mặt tại sân bay quốc tế Tân Sơn Nhất làm thủ tục bay đến sân bay Quốc tế Kansai trên chuyến bay VJ828 lúc 01:00. Nghỉ đêm trên máy bay." }
         ]
       },
       {
         day: 2,
-        title: "TOKYO – CHÙA ASAKUSA – HOÀNG CUNG – ODAIBA",
-        meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Tokyo",
+        title: "KANSAI – NARA – GIFU",
+        meals: "Ăn sáng nhẹ, trưa, tối",
+        hotel: "Khách sạn tại Gifu",
         activities: [
-          { desc: "Tham quan Chùa Asakusa Kannon và ngắm toàn cảnh Tokyo từ tháp Skytree.", highlight: true },
-          { desc: "Chụp ảnh tại Quảng trường Hoàng Cung Tokyo nơi Thiên Hoàng sinh sống." },
-          { desc: "Check-in Đảo nhân tạo Odaiba với Tượng Nữ thần Tự do và Cầu Cầu Vồng (Rainbow Bridge) lộng lẫy." }
+          { desc: "08:55 Hạ cánh sân bay Kansai. Di chuyển đi Nara, tham quan Công viên Nara và Chùa Todaiji (Đại Phật điện Daibutsu-den).", highlight: true },
+          { desc: "Chiều di chuyển về Gifu dùng bữa tối và nhận phòng nghỉ ngơi." }
         ]
       },
       {
         day: 3,
-        title: "TOKYO – NÚI PHÚ SĨ – LÀNG CỔ OSHINO HAKKAI – NAGOYA",
-        meals: "Ăn sáng, trưa, tối Onsen",
-        hotel: "Khách sạn suối khoáng nóng",
+        title: "GIFU – LÀNG CỔ SHIRAKAWA-GO – NAGANO",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 4 sao Mercure Nagano",
         activities: [
-          { desc: "Lên trạm số 5 Núi Phú Sĩ (tùy thời tiết) ngắm biển mây mùa thu bồng bềnh.", highlight: true },
-          { desc: "Tham quan làng cổ Oshino Hakkai soi bóng nước thu phẳng lặng." },
-          { desc: "Thưởng thức bữa tối truyền thống và tắm Onsen thư thái." }
+          { desc: "Sáng: Tham quan Làng cổ tích Shirakawa-go với kiến trúc mái dốc Gassho-zukuri sắc thu rực rỡ.", highlight: true },
+          { desc: "Trưa & Chiều: Thưởng thức bò Hida đặc trưng, di chuyển đến Phố cổ Takayama thời Edo. Tối nhận phòng tại khách sạn 4 sao Mercure Nagano.", highlight: true }
         ]
       },
       {
         day: 4,
-        title: "LÀNG CỔ SHIRAKAWA-GO – PHỐ CỔ TAKAYAMA",
-        meals: "Ăn sáng, trưa thịt bò Hida, tối",
-        hotel: "Khách sạn 3-4 sao Gifu / Kyoto",
+        title: "NAGANO – MATSUMOTO – YAMANASHI",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn khu vực Yamanashi",
         activities: [
-          { desc: "Khám phá Làng cổ tích Shirakawa-go với những mái nhà hình bàn tay chắp Gassho-zukuri giữa sắc phong đỏ rực.", highlight: true },
-          { desc: "Dạo bước Phố cổ Takayama Sanmachi Suji bảo tồn nguyên vẹn kiến trúc thời Edo, thưởng thức món thịt bò Hida nướng thơm lừng.", highlight: true }
+          { desc: "Sáng: Tham quan Thành Matsumoto (chụp hình bên ngoài). Trưa về Yamanashi trải nghiệm hái trái cây tại vườn (lê, hồng, nho, táo...).", highlight: true },
+          { desc: "Chiều: Lên trạm 5 Núi Phú Sĩ ngắm con đường lá đỏ mùa thu & tham quan Ngôi làng cổ Oshino Hakkai.", highlight: true },
+          { desc: "Tối: Thưởng thức đặc sản càng cua Tuyết & thuyền sashimi, mặc Yukata và tắm Onsen." }
         ]
       },
       {
         day: 5,
-        title: "CỐ ĐÔ KYOTO – GEISHA SHOW – CHÙA VÀNG – LÂU ĐÀI OSAKA",
+        title: "YAMANASHI – TOKYO – NARITA",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Osaka",
+        hotel: "Khách sạn tại Narita",
         activities: [
-          { desc: "Thưởng thức màn trình diễn nghệ thuật Geisha Show truyền thống tinh hoa của cố đô Kyoto.", highlight: true },
-          { desc: "Tham quan Chùa Vàng Kinkaku-ji nép mình bên những tán phong đỏ lộng lẫy." },
-          { desc: "Đến Osaka chụp ảnh bên Lâu đài Osaka mùa thay lá vàng óng ả và shopping thả ga tại Shinsaibashi." }
+          { desc: "Sáng: Shopping tại Duty Free. Về Tokyo tham quan Chùa cổ Asakusa Kannon, phố mua sắm Nakamise-dori & Tokyo Sky Tree (chụp hình bên ngoài).", highlight: true },
+          { desc: "Trưa: Dùng bữa tại nhà hàng thưởng thức show diễn Geisha truyền thống.", highlight: true },
+          { desc: "Chiều: Check-in đại lộ bạch quả vàng Meiji Jingu Gaien Mae & Icho Namiki (tháng 10, 11) hoặc Ga Tokyo (tháng 12). Tối nghỉ đêm tại Narita." }
         ]
       },
       {
         day: 6,
-        title: "OSAKA KANSAI ✈ TP. HỒ CHÍ MINH",
-        meals: "Ăn sáng, ăn trên máy bay",
+        title: "NARITA ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa trên máy bay",
         activities: [
-          { desc: "Đoàn ra sân bay Kansai đáp chuyến bay về lại Tân Sơn Nhất. Kết thúc tour Đón Thu Nhật Bản trọn vẹn kỷ niệm đẹp!" }
+          { desc: "Sáng: Dùng điểm tâm sáng, trả phòng và ra sân bay làm thủ tục chuyến bay VJ823 lúc 08:55 về lại TP. Hồ Chí Minh." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi thẳng theo đoàn của Vietjet Air kèm 20kg ký gửi + 7kg xách tay",
-      "Khách sạn 3 - 4 sao tiện nghi chuẩn Nhật, 01 đêm trải nghiệm Onsen",
-      "Các bữa ăn theo chương trình với thực đơn bò Hida, lẩu Sukiyaki, tempura",
-      "Vé tham quan làng Shirakawa-go, Chùa Vàng, vé xem biểu diễn Geisha show",
-      "Visa nhập cảnh Nhật Bản trọn gói",
-      "Bảo hiểm du lịch quốc tế bồi thường đến 1 tỷ đồng"
+      "Vé máy bay khứ hồi theo chương trình (7kg xách tay, 20kg ký gửi)",
+      "Khách sạn 3, 4 sao địa phương (phòng 2 hoặc 3 người)",
+      "Visa nhập cảnh Nhật Bản",
+      "Các bữa ăn theo chương trình & phí tham quan vào cổng 1 lần",
+      "Xe máy lạnh đưa đón suốt tuyến, bảo hiểm du lịch & hướng dẫn viên theo suốt tuyến"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn trên 6 tháng",
-      "Tiền tip HDV và lái xe: 42 USD/khách",
-      "Chi phí cá nhân ngoài hành trình"
+      "Hộ chiếu còn thời hạn trên 6 tháng & phụ thu phòng đơn (6.950.000 VNĐ)",
+      "Tip cho hướng dẫn viên và tài xế: Ngày thường 42 USD/khách/tour; Ngày Lễ/Tết 48 USD/khách/tour",
+      "Chi phí cá nhân, visa tái nhập VN & các chi phí khác ngoài mục bao gồm"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc còn hạn trên 6 tháng",
-      "2 hình 4.5x4.5cm nền trắng",
-      "Hồ sơ tài chính và công việc được Én Việt hướng dẫn chu đáo"
+      "Hộ chiếu gốc còn hạn tối thiểu 06 tháng & Form khai thông tin xin visa Nhật từ Công ty",
+      "File ảnh & 02 tấm hình thẻ 3,5 cm x 4,5 cm phông trắng (mới chụp trong 03 tháng gần nhất)",
+      "Photo CCCD, giấy chứng nhận kết hôn / giấy khai sinh (nếu có) & hồ sơ công việc (HĐLĐ / GPKD)",
+      "Chứng minh tài chính: Sao kê thu nhập 06 tháng gần nhất hoặc xác nhận số dư sổ tiết kiệm tối thiểu 100tr (mở ít nhất 03 tháng)"
     ]
   },
 
@@ -579,27 +593,26 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     id: "tour-jp-xuan",
     code: "EVG-JP-XUAN",
     title: "MÙA XUÂN NHẬT BẢN – CUNG ĐƯỜNG VÀNG",
-    itinerary: "Tokyo - Núi Phú Sĩ - Nagoya - Kyoto - Osaka",
+    itinerary: "Narita - Tokyo - Yamanashi - Toyohashi - Kyoto - Osaka - Kobe",
     duration: "06 Ngày 05 Đêm",
     durationDays: 6,
     airline: "Vietnam Airlines 4★",
     price: 42888000,
     priceFormatted: "42.888.000 VNĐ",
     highlights: [
-      "Trải nghiệm đi tàu cao tốc Shinkansen hiện đại bậc nhất",
-      "Ngắm hoa mơ & hoa anh đào Sakura bung nở tại Lâu đài Osaka",
-      "Chiêm bái Chùa Vàng Kinkaku-ji lấp lánh giữa sắc xuân",
-      "Check-in Núi Phú Sĩ hùng vĩ quanh năm tuyết phủ",
-      "Thưởng ngoạn Vườn hoa mùa xuân rực rỡ tại Yamanashi",
-      "Bay cùng Hàng không Quốc gia Vietnam Airlines 4 sao"
+      "Chùa cổ Asakusa Kannon, Tokyo Sky Tree, Làng cổ Oshino Hakkai & Núi Phú Sĩ",
+      "Trượt tuyết tại Fujiten Snow Resort (tặng máng trượt) & Hái trái cây (hái dâu)",
+      "Trải nghiệm tàu siêu tốc Shinkansen vận tốc lên đến 250km/h",
+      "Rừng tre Sagano, Chùa vàng Kinkakuji & Thành Osaka mùa hoa mơ",
+      "Thưởng thức Wagyu teppanyaki, tặng đặc sản chân cua tuyết và thuyền sashimi",
+      "Shopping tại Shinsaibashi, Namba, Duty Free"
     ],
     giftMeals: [
-      "Hàng không Quốc gia 4 sao Vietnam Airlines phục vụ chu đáo",
-      "Tặng vé trải nghiệm Tàu siêu tốc Shinkansen 'Bullet Train'",
-      "Tặng 01 đêm thư giãn tắm suối nước khoáng Onsen tự nhiên",
-      "Thưởng thức tiệc Cua Tuyết & Ẩm thực mùa xuân Nhật Bản",
-      "Khách sạn tiêu chuẩn 3 - 4 sao quốc tế toàn chặng",
-      "Bảo hiểm du lịch bồi thường đến 1.000.000.000 VNĐ"
+      "Bay cùng Hàng không Quốc gia Vietnam Airlines (10kg xách tay + 1 kiện 23kg ký gửi)",
+      "Tặng thưởng thức đặc sản chân cua tuyết và thuyền sashimi hấp dẫn",
+      "Thưởng thức phong cách ẩm thực Nhật Bản Kobe beef / Wagyu teppanyaki",
+      "Tặng máng trượt trải nghiệm tại Fujiten Snow Resort & trải nghiệm tàu Shinkansen",
+      "Trải nghiệm mặc trang phục Yukata & tắm suối khoáng nóng Onsen"
     ],
     country: "Nhật Bản",
     region: "Tour Châu Á",
@@ -607,98 +620,99 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "nhat-ban", "chau-a"],
     badge: "Hoa Anh Đào Sakura",
     image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1000&q=85",
-    departure: "Mùa Xuân & Tết 2027",
+    departure: "Tháng 02 (01/02, 02/02, 06/02 M1 Tết, 07/02 M2 Tết, 24/02)",
     isFeatured: true,
-    pdfFile: "MÙA XUÂN CUNG ĐƯOỜNG VÀNG NHẬT BẢN  6N5D EVG-THT.pdf",
+    pdfFile: "MÙA XUÂN CUNG ĐƯỜNG VÀNG NHẬT BẢN 6N5D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/MU_A_XUA_N_CUNG__U_O__NG_VA_NG_NHA__T_BA_N__6N5D_EVG-THT_2f28f404.pdf",
     flightInfo: {
-      airline: "Vietnam Airlines 4★ (Chuyến bay thẳng thuận tiện)",
-      outbound: "VN 300 SGN – NRT 00:30 – 07:45 (TP.HCM – Narita Tokyo)",
-      returnFlight: "VN 301 KIX – SGN 10:30 – 14:15 (Kansai Osaka – TP.HCM)",
-      baggage: "Hành lý ký gửi 2 kiện (mỗi kiện 23kg) + 12kg xách tay"
+      airline: "Vietnam Airlines 4★",
+      outbound: "VN306 SGN – NRT 00:25 – 08:00 (TP.HCM – Narita)",
+      returnFlight: "VN321 KIX – SGN 10:00 – 13:45 (Kansai – TP.HCM)",
+      baggage: "10kg xách tay + 1 kiện ký gửi (mỗi kiện 23kg)"
     },
-    singleRoomSurcharge: "7.800.000 VNĐ / suốt tuyến",
+    singleRoomSurcharge: "6.950.000 VNĐ",
     pricingTable: [
-      { month: "Mùa Hoa Anh Đào / Tết", dates: "Khởi hành định kỳ", adult: "42.888.000", child: "38.600.000", infant: "12.800.000" }
+      { month: "Tháng 02", dates: "01/02 (25 Tết), 02/02 (26 Tết)", adult: "42.888.000", child: "36.450.000", infant: "12.866.000" },
+      { month: "Tháng 02 (M1 Tết)", dates: "06/02", adult: "55.888.000", child: "47.500.000", infant: "16.700.000" },
+      { month: "Tháng 02 (M2 Tết)", dates: "07/02", adult: "54.888.000", child: "46.650.000", infant: "16.460.000" },
+      { month: "Tháng 02", dates: "24/02", adult: "45.888.000", child: "39.000.000", infant: "13.766.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ TOKYO",
+        title: "TP. HỒ CHÍ MINH ✈ NARITA",
         meals: "Nghỉ đêm trên máy bay",
         activities: [
-          { desc: "21:30 Quý khách tập trung tại Tân Sơn Nhất đáp chuyến bay VN 300 đi Narita Tokyo." },
-          { desc: "Trải nghiệm dịch vụ 4 sao chu đáo của Vietnam Airlines." }
+          { desc: "21:30 Quý khách có mặt tại sân bay quốc tế Tân Sơn Nhất làm thủ tục đáp chuyến bay VN306 lúc 00:25 đến sân bay Quốc tế Narita. Nghỉ đêm trên máy bay." }
         ]
       },
       {
         day: 2,
-        title: "TOKYO – CHÙA ASAKUSA – VƯỜN UENO NGẮM HOA ANH ĐÀO",
-        meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Tokyo",
+        title: "NARITA – TOKYO",
+        meals: "Ăn sáng trên máy bay, trưa, tối",
+        hotel: "Khách sạn tại Yamanashi",
         activities: [
-          { desc: "07:45 Đến Tokyo. Đoàn tham quan Chùa Asakusa Kannon và phố Nakamise rực rỡ.", highlight: true },
-          { desc: "Dạo Công viên Ueno – thiên đường ngắm hoa anh đào lớn nhất Tokyo với hơn 1.000 gốc hoa nở rộ.", highlight: true },
-          { desc: "Chụp ảnh tháp Skytree và tự do mua sắm tại Akihabara." }
+          { desc: "08:00 Đến Narita. Tham quan Đền cổ Asakusa Kannon “Sensoji”, phố mua sắm Nakamise-dori & Tokyo Sky Tree (chụp hình view bên ngoài).", highlight: true },
+          { desc: "Trưa & Chiều: Tham quan Ngôi làng cổ Oshino Hakkai dưới chân núi Phú Sĩ." },
+          { desc: "Tối: Nghỉ đêm tại Yamanashi. Công ty tặng thưởng thức cua Tuyết và thuyền sashimi hấp dẫn, mặc Yukata và tắm Onsen.", highlight: true }
         ]
       },
       {
         day: 3,
-        title: "TOKYO – NÚI PHÚ SĨ – TRẢI NGHIỆM TÀU SHINKANSEN – TẮM ONSEN",
-        meals: "Ăn sáng, trưa, tiệc Cua Tuyết tối",
-        hotel: "Khách sạn suối khoáng Onsen",
+        title: "YAMANASHI – TOYOHASHI",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn tại Toyohashi",
         activities: [
-          { desc: "Khởi hành đi Núi Phú Sĩ, viếng thăm Làng cổ Oshino Hakkai thanh tịnh.", highlight: true },
-          { desc: "Trải nghiệm đi tàu cao tốc Shinkansen vận tốc lên đến 320km/h êm ái như bay.", highlight: true },
-          { desc: "Tối nhận phòng khách sạn phong cách truyền thống, tắm khoáng nóng Onsen và ăn tiệc Cua Tuyết." }
+          { desc: "Sáng: Thưởng thức hái dâu theo mùa, trải nghiệm trượt tuyết Fujiten Snow Resort (tặng máng trượt) & tham quan Núi Phú Sĩ (trạm 1 nếu thời tiết cho phép).", highlight: true },
+          { desc: "Chiều: Tham quan Công viên Matsuda (hoa anh đào nở sớm Kawazu) hoặc Hồ Yamanaka tùy thời tiết thực tế. Tối nghỉ đêm tại Toyohashi.", highlight: true }
         ]
       },
       {
         day: 4,
-        title: "NÚI PHÚ SĨ – CỐ ĐÔ KYOTO – CHÙA VÀNG KINKAKU-JI",
+        title: "TOYOHASHI – KYOTO – OSAKA",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Kyoto / Osaka",
+        hotel: "Khách sạn tại Osaka",
         activities: [
-          { desc: "Đến Kyoto, viếng Chùa Vàng Kinkaku-ji rực rỡ soi bóng trên hồ gương giữa sắc xuân chan hòa.", highlight: true },
-          { desc: "Dạo Đền Fushimi Inari Taisha với hàng ngàn cổng Torii màu đỏ son dẫn lên đỉnh núi linh thiêng." }
+          { desc: "Sáng: Đến Kyoto tham quan Rừng tre Sagano, Phố cổ Arashiyama & cầu Togetsukyo.", highlight: true },
+          { desc: "Chiều: Trải nghiệm tàu cao tốc Shinkansen (vận tốc đến 250km/h), tham quan Chùa vàng Kinkakuji & shopping tại Duty Free, Shinsaibashi, Dotonbori.", highlight: true }
         ]
       },
       {
         day: 5,
-        title: "KYOTO – THÀNH OSAKA HOA ANH ĐÀO – SHINSAIBASHI",
+        title: "OSAKA – KANSAI",
         meals: "Ăn sáng, trưa, tối",
-        hotel: "Khách sạn 3-4 sao Osaka",
+        hotel: "Khách sạn tại Kansai",
         activities: [
-          { desc: "Tham quan Lâu đài Osaka mùa hoa nở, ngắm hoa mơ và hoa anh đào Sakura tuyệt mỹ bên hào nước cổ.", highlight: true },
-          { desc: "Tự do mua sắm tại Shinsaibashi và thưởng thức món Takoyaki, Okonomiyaki truyền thống." }
+          { desc: "Sáng: Tham quan Thành Osaka mùa hoa mơ “Ume” nở rộ (chụp hình bên ngoài).", highlight: true },
+          { desc: "Trưa & Chiều: Di chuyển đi Kobe, thưởng thức Kobe beef teppanyaki, tham quan Kobe Harborland & Bảo tàng rượu Sake Hakutsuru. Tối nghỉ đêm tại Kansai." }
         ]
       },
       {
         day: 6,
-        title: "OSAKA KANSAI ✈ TP. HỒ CHÍ MINH",
-        meals: "Ăn sáng, ăn trên máy bay",
+        title: "KANSAI ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, ăn trưa máy bay",
         activities: [
-          { desc: "Đoàn ra sân bay Kansai đáp chuyến bay VN 301 về Tân Sơn Nhất." },
-          { desc: "14:15 Đến TP.HCM. Kết thúc chuyến du ngoạn Mùa Xuân Nhật Bản đầy kỷ niệm!" }
+          { desc: "Sáng: Trả phòng, ra sân bay quốc tế Kansai làm thủ tục chuyến bay VN321 lúc 10:00 về lại Việt Nam. Dự kiến 13:45 về tới Tân Sơn Nhất." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi Vietnam Airlines (2 kiện 23kg ký gửi + 12kg xách tay)",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi, 01 đêm tắm Onsen thư giãn",
-      "Vé trải nghiệm tàu cao tốc Shinkansen",
-      "Các bữa ăn theo chương trình kèm đại tiệc Cua Tuyết thượng hạng",
-      "Vé tham quan, visa nhập cảnh Nhật Bản trọn gói",
-      "Bảo hiểm du lịch quốc tế bồi thường đến 1 tỷ đồng"
+      "Vé máy bay khứ hồi Vietnam Airlines (10kg xách tay, 1 kiện ký gửi 23kg)",
+      "Khách sạn 3, 4 sao tiêu chuẩn (phòng 2 hoặc 3 người)",
+      "Visa nhập cảnh Nhật Bản",
+      "Các bữa ăn theo chương trình & phí tham quan vào cổng 1 lần",
+      "Xe máy lạnh đưa đón suốt tuyến, bảo hiểm du lịch quốc tế & HDV theo đoàn suốt tuyến"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn trên 6 tháng",
-      "Tiền tip HDV và lái xe: 42 USD/khách",
-      "Chi phí phòng đơn và chi tiêu cá nhân ngoài tour"
+      "Hộ chiếu còn thời hạn trên 6 tháng & phụ thu phòng đơn (6.950.000 VNĐ)",
+      "Tip cho hướng dẫn viên và tài xế: 42 USD/khách/tour (Lễ Tết: 48 USD/khách/tour)",
+      "Chi phí cá nhân, trang phục và dụng cụ trượt tuyết chuyên nghiệp, visa tái nhập VN"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc còn hạn trên 6 tháng",
-      "2 hình 4.5 x 4.5 cm nền trắng",
-      "Hồ sơ tài chính và công việc được chuyên viên Én Việt hỗ trợ hoàn thiện"
+      "Hộ chiếu gốc còn hạn tối thiểu 06 tháng & Form khai thông tin xin visa Nhật từ Công ty",
+      "File ảnh & 02 tấm hình thẻ 3,5 cm x 4,5 cm phông trắng (mới chụp trong 03 tháng gần nhất)",
+      "Photo CCCD, giấy chứng nhận kết hôn / giấy khai sinh (nếu có) & hồ sơ công việc (HĐLĐ / GPKD)",
+      "Chứng minh tài chính: Sao kê thu nhập 06 tháng gần nhất hoặc xác nhận số dư sổ tiết kiệm tối thiểu 100tr (mở ít nhất 03 tháng)"
     ]
   },
 
