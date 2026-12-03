@@ -3310,7 +3310,8 @@ export const TOUR_DONG_NAM_A_DATASET: TourItem[] = [
     image: "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1000&q=85",
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
-    pdfFile: "BAC KINH HANG CHAU O TRAN THUONG HAI 7N6D EVG-THT.pdf",
+    pdfFile: "BẮC KINH - HÀNG CHÂU - Ô TRẤN - THƯỢNG HẢI 7N6D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/BA__C_KINH_-_HA_NG_CHA_U_-_O__TRA__N_-_THU_O__NG_HA_I_7N6D_EVG-THT_3dc45664.pdf",
     flightInfo: {
       airline: "Vietnam Airlines (Chuyến bay thẳng)",
       outbound: "VN 516 SGN – PEK 00:45 – 06:30 (Tân Sơn Nhất – Bắc Kinh)",
@@ -3848,7 +3849,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg/960px-Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg",
     departure: "Tháng 11: Ngày 04 & 11/11",
     isFeatured: true,
-    pdfFile: "THƯỢNG HẢI - NAM KINH - Ô TRẤN - HÀNG CHÂU 6N5D.pdf",
+    pdfFile: "EV - TH THƯỢNG HẢI - NAM KINH - Ô TRẤN - HÀNG CHÂU FREEDAY NOSHOP 6N5D.pdf",
+    pdfUrl: "/assets/aistudio/EV_-_TH_THU_O__NG_HA_I_-_NAM_KINH_-_O__TRA__N_-_HA_NG_CHA_U_FREEDAY_NOSHOP_6N5D_bcf5d806.pdf",
     flightInfo: {
       airline: "China Eastern Airlines (Hãng Hàng Không Quốc Tế 4★)",
       outbound: "MU 6024 SGN – PVG 04:30 – 09:30 (Tân Sơn Nhất – Phố Đông Thượng Hải)",
@@ -3992,7 +3994,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg/960px-%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_%281%29.jpg",
     departure: "Khởi hành định kỳ thứ 4 & thứ 7 hàng tuần (Tháng 5 - Tháng 12)",
     isFeatured: true,
-    pdfFile: "THƯỢNG HẢI – VÔ TÍCH – TÔ CHÂU – HÀNG CHÂU 5N4D.pdf",
+    pdfFile: "EVG - THT THƯỢNG HẢI – VÔ TÍCH – TÔ CHÂU – HÀNG CHÂU 5N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_THU_O__NG_HA_I___VO__TI_CH___TO__CHA_U___HA_NG_CHA_U_5N4D_06591d69.pdf",
     flightInfo: {
       airline: "Vietjet Air (Chuyến bay thẳng Tân Sơn Nhất – Thượng Hải)",
       outbound: "VJ 3900 SGN – PVG 20:05 – 01:00 (Tân Sơn Nhất – Phố Đông Thượng Hải)",
@@ -4127,7 +4130,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/West_Lake%2C_Hangzhou_2025.jpg/960px-West_Lake%2C_Hangzhou_2025.jpg",
     departure: "Khởi hành hàng tuần Tháng 10, 11, 12",
     isFeatured: true,
-    pdfFile: "THƯỢNG HẢI – Ô TRẤN – HÀNG CHÂU NO SHOPPING 6N5D.pdf",
+    pdfFile: "EVG THT THƯỢNG HẢI – Ô TRẤN – HÀNG CHÂU 6N5D NO SHOP.pdf",
+    pdfUrl: "/assets/aistudio/EVG_THT_THU_O__NG_HA_I___O__TRA__N___HA_NG_CHA_U_6N5D_NO_SHOP_50fdc44a.pdf",
     flightInfo: {
       airline: "Sun PhuQuoc Airways (9G)",
       outbound: "9G 634 SGN – PVG 23:40 – 04:40 (Tân Sơn Nhất – Thượng Hải)",
@@ -4273,7 +4277,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hong_Kong_Island_Skyline_201108.jpg/960px-Hong_Kong_Island_Skyline_201108.jpg",
     departure: "Khởi hành Tháng 11: Ngày 05/11",
     isFeatured: true,
-    pdfFile: "KHÁM PHÁ XỨ CẢNG THƠM HONGKONG FREEDAY.pdf",
+    pdfFile: "HONGKONG NOSHOP 4N3D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/HONGKONG_NOSHOP_4N3D_EVG-THT_9e1e8eaa.pdf",
     flightInfo: {
       airline: "Cathay Pacific 5★ (Hãng bay quốc tế hàng đầu thế giới)",
       outbound: "CX 766 SGN – HKG 11:35 – 15:20 (Tân Sơn Nhất – Chek Lap Kok)",
@@ -4402,7 +4407,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/960px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg",
     departure: "Khởi hành hàng tuần (Tháng 9, 10, 11, 12)",
     isFeatured: true,
-    pdfFile: "TẾ NAM – KHÚC PHỤ – THÁI SƠN – THANH ĐẢO 6N6D.pdf",
+    pdfFile: "TẾ NAM - KHÚC PHỤ - THÁI SƠN - THANH ĐẢO EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/TE___NAM_-_KHU_C_PHU__-_THA_I_SO_N_-_THANH__A_O_EVG-THT_82575216.pdf",
     flightInfo: {
       airline: "Shandong Airlines (SC)",
       outbound: "SC 8074 SGN – TNA 01:30 – 07:20 (Tân Sơn Nhất – Tế Nam)",
@@ -4552,7 +4558,8 @@ export const TOUR_TRUNG_QUOC_DATASET: TourItem[] = [
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/960px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
     departure: "Khởi hành hàng tuần (Tháng 8, 9, 10, 11, 12)",
     isFeatured: true,
-    pdfFile: "THÀNH ĐÔ – CỬU TRẠI CÂU – CÔNG VIÊN GẤU TRÚC – LẠC SƠN ĐẠI PHẬT 6N5D.pdf",
+    pdfFile: "THÀNH ĐÔ - CỬU TRẠI CÂU - CÔNG VIÊN GẤU TRÚC - LẠC SƠN ĐẠI PHẬT 6N5D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/THA_NH__O__-_CU__U_TRA_I_CA_U_-_CO_NG_VIE_N_GA__U_TRU_C_-_LA_C_SO_N__A_I_PHA__T_6N5D_EVG-THT_bb579a21.pdf",
     flightInfo: {
       airline: "Sichuan Airlines (3U)",
       outbound: "3U 3904 SGN – TFU 07:50 – 12:50 (Tân Sơn Nhất – Thiên Phủ Thành Đô)",
