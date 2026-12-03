@@ -3448,31 +3448,26 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     id: "tour-kr-busan-seoul",
     code: "EVG-KR-PUS-ICN-6N5D",
     title: "HÀN QUỐC ĐẦU ĐÔNG: BUSAN – DAEGU – SEOUL – ĐẢO NAMI",
-    itinerary: "Busan - Daegu - Seoul - Đảo Nami",
+    itinerary: "Busan - Seoul - Đảo Nami - Incheon",
     duration: "06 Ngày 05 Đêm",
     durationDays: 6,
     airline: "Vietnam Airlines 4★",
     price: 18990000,
     priceFormatted: "18.990.000 VNĐ",
     highlights: [
-      "Làng bích họa Gamcheon – 'Santorini của Hàn Quốc' rực rỡ sắc màu bên sườn đồi",
-      "Trải nghiệm tàu ven biển Haeundae Blue Line Park ngắm nhìn trọn vẹn vịnh biển Busan",
-      "Chiêm bái Chùa Haedong Yonggungsa cổ kính tọa lạc trên ghềnh đá sát biển",
-      "Cầu treo đi bộ trên biển Songdo Skywalk & Chợ cá Jagalchi lớn nhất xứ sở kim chi",
-      "Tháp N Seoul (Namsan Tower) lãng mạn ngắm toàn cảnh Seoul và hàng ngàn ổ khóa tình yêu",
-      "Cung điện Cảnh Phúc Cung (Gyeongbokgung) nguy nga & Trải nghiệm mặc Hanbok cổ trang",
-      "Đảo Nami thơ mộng bối cảnh phim 'Bản Tình Ca Mùa Đông' mùa chớm đông tuyết phủ",
-      "Thưởng thức tiệc ẩm thực Hàn: Thịt nướng Samgyeopsal, Gà hầm sâm Samgyetang, Lẩu Bulgogi"
+      "Tặng mặc trang phục Hanbok & Khách sạn 3-4 sao gần Trung Tâm",
+      "Chùa Haedong Yonggungsa linh thiêng sát vách biển & Làng bích họa Gamcheon",
+      "Trải nghiệm tàu cao tốc KTX từ Busan-Seoul & Cầu kính Daritdol Skywalk",
+      "Trải nghiệm tàu ven biển Haeundae & Làng văn hóa Huinnyeoul Busan",
+      "Trải nghiệm Chợ cá Jagalchi, phà Wonmido & cho hải âu ăn tại Incheon",
+      "Cung điện Cảnh Phúc (Gyeongbok), Đảo Nami, Tháp Namsan & Thư viện Starfield Gangnam"
     ],
     giftMeals: [
-      "Bay thẳng tiêu chuẩn Quốc Gia Vietnam Airlines 4 sao (hành lý 23kg ký gửi + 10kg xách tay)",
-      "Tặng vé tàu ven biển Haeundae Blue Line Park ngắm trọn vẹn vịnh biển Busan",
-      "Tặng vé tham quan Làng bích họa Gamcheon văn hóa rực rỡ",
-      "Tặng vé cáp treo hoặc vé tham quan Tháp N Seoul lãng mạn",
-      "Tặng trải nghiệm mặc quốc phục Hanbok chụp ảnh tại Hoàng cung Gyeongbokgung",
-      "Tặng lớp học tự tay làm Kim Chi và thưởng thức bánh truyền thống",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi suốt tuyến",
-      "Tặng nón du lịch cao cấp Én Việt Group và bảo hiểm quốc tế trị giá 10.000 USD"
+      "Vé máy bay khứ hồi Vietnam Airlines (SGN-PUS-ICN-SGN) & Tàu KTX Busan – Seoul",
+      "Tặng mặc trang phục Hanbok truyền thống & trải nghiệm làm Kimchi",
+      "Khách sạn tiêu chuẩn 3-4* quốc tế 2-3 người/phòng gần trung tâm",
+      "Các bữa ăn chính theo văn hóa người Hàn như chương trình",
+      "Phục vụ 1 chai nước suối/khách/ngày & bảo hiểm du lịch"
     ],
     country: "Hàn Quốc",
     region: "Tour Hàn Quốc",
@@ -3480,121 +3475,98 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Đầu Đông Tuyệt Sắc",
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg",
-    departure: "Khởi hành Thứ 3 & Thứ 6 hàng tuần (Tháng 11, 12)",
+    departure: "Tháng 12 (04/12)",
     isFeatured: true,
     pdfFile: "EV - TH ĐẦU ĐÔNG BUSAN - SEOUL.pdf",
+    pdfUrl: "/assets/aistudio/EV_-_TH__A__U__O_NG_BUSAN_-_SEOUL_e9b4c28d.pdf",
     flightInfo: {
-      airline: "Vietnam Airlines 4★ (Hàng không Quốc gia)",
-      outbound: "VN 422 SGN – PUS 00:35 – 07:00 (TP.HCM – Sân bay Gimhae Busan)",
-      returnFlight: "VN 405 ICN – SGN 17:55 – 21:40 (Incheon Seoul – TP.HCM)",
-      baggage: "Hành lý ký gửi 23kg + 10kg hành lý xách tay"
+      airline: "Vietnam Airlines 4★",
+      outbound: "VN422 SGN – PUS 00:50 – 07:10 (TP.HCM – Busan)",
+      returnFlight: "VN403 ICN – SGN 17:55 – 21:25 (Incheon – TP.HCM)",
+      baggage: "Theo tiêu chuẩn Vietnam Airlines"
     },
-    singleRoomSurcharge: "4.800.000 VNĐ / phòng / suốt tuyến",
+    singleRoomSurcharge: "8.800.000 VNĐ/khách/tour",
     pricingTable: [
-      { month: "Tháng 11", dates: "05, 12, 19, 26/11", adult: "18.990.000", child: "17.090.000", infant: "5.690.000" },
-      { month: "Tháng 12", dates: "03, 10, 17, 24/12", adult: "19.490.000", child: "17.540.000", infant: "5.850.000" },
-      { month: "Tết Dương Lịch", dates: "30/12, 31/12", adult: "21.990.000", child: "19.790.000", infant: "6.590.000" }
+      { month: "Tháng 12", dates: "04/12 (Vietnam Airlines)", adult: "21.990.000", child: "19.790.000", infant: "6.590.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ BUSAN (Ăn nhẹ trên máy bay)",
-        meals: "Ăn nhẹ và nghỉ đêm trên chuyến bay",
-        hotel: "Nghỉ đêm trên máy bay Vietnam Airlines",
+        title: "TP. HỒ CHÍ MINH ✈ BUSAN",
+        meals: "Nghỉ ngơi trên máy bay",
         activities: [
-          { desc: "21:30 Quý khách tập trung tại Ga quốc tế, Sân bay Tân Sơn Nhất. Trưởng đoàn Én Việt đón quý khách, làm thủ tục check-in đáp chuyến bay VN 422 đi Busan – thành phố cảng lớn nhất Hàn Quốc." },
-          { desc: "Quý khách nghỉ đêm, dùng bữa ăn nhẹ và thư giãn trên máy bay Vietnam Airlines thân rộng hiện đại.", highlight: true }
+          { desc: "Tối: Quý khách có mặt tại sân bay Tân Sơn Nhất ga đi quốc tế. Trưởng Đoàn hướng dẫn làm thủ tục check in đáp chuyến bay đi Hàn Quốc, nghỉ ngơi trên máy bay." }
         ]
       },
       {
         day: 2,
-        title: "BUSAN – LÀNG GAMCHEON – CHÙA HAEDONG YONGGUNGSA – TÀU BLUE LINE PARK",
-        meals: "Ăn sáng, trưa, tối (Thịt nướng Samgyeopsal)",
-        hotel: "Khách sạn 3-4 sao trung tâm Busan",
+        title: "BUSAN – CITY TOUR",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 3-4 sao Busan",
         activities: [
-          { desc: "07:00 Đến sân bay quốc tế Gimhae (Busan), đoàn làm thủ tục nhập cảnh Hàn Quốc. Xe và hướng dẫn viên địa phương đón đoàn đi dùng bữa sáng với món Canh thịt hầm Dwaeji Gukbap trứ danh Busan." },
-          { desc: "Tham quan Làng bích họa Gamcheon (Gamcheon Culture Village) – được ví như 'Santorini của Hàn Quốc' với hàng trăm ngôi nhà bậc thang rực rỡ sắc màu và bức tượng Hoàng Tử Bé nhìn ra biển.", highlight: true },
-          { desc: "Chiêm bái Chùa Haedong Yonggungsa – ngôi chùa cổ Phật giáo linh thiêng được xây dựng vào năm 1376 trên ghềnh đá sát mép sóng biển.", highlight: true },
-          { desc: "Trải nghiệm Tàu điện ven biển Haeundae Blue Line Park – ngắm nhìn trọn vẹn dải bờ biển xanh biếc và cảnh quan thiên nhiên kỳ vĩ.", highlight: true },
-          { desc: "Dạo bước trên Cầu treo Songdo Skywalk uốn lượn trên mặt biển và ghé thăm Chợ cá Jagalchi nhộn nhịp." },
-          { desc: "Thưởng thức bữa tối Thịt heo nướng Samgyeopsal thơm lừng đúng chuẩn Hàn Quốc." }
+          { desc: "Sáng: Tham quan Haedong Yonggungsa Temple và Làng bích họa Gamcheon Village ('Santorini của xứ Kim Chi').", highlight: true },
+          { desc: "Trưa & Chiều: Trải nghiệm đi tàu điện ven biển bãi biển Haeundae và tham quan Chợ cá Jagalchi.", highlight: true },
+          { desc: "Tối: Dùng bữa tối tại nhà hàng và nhận phòng khách sạn nghỉ ngơi." }
         ]
       },
       {
         day: 3,
-        title: "BUSAN – DAEGU – THỦ ĐÔ SEOUL – THÁP N SEOUL",
-        meals: "Ăn sáng, trưa, tối (Gà hầm sâm Samgyetang)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "BUSAN – SEOUL (TÀU CAO TỐC KTX)",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 3-4 sao Seoul",
         activities: [
-          { desc: "Đoàn dùng điểm tâm sáng, làm thủ tục trả phòng. Khởi hành đi thành phố Daegu – cố đô văn hóa miền Nam xứ sở Kim Chi." },
-          { desc: "Trải nghiệm hành trình di chuyển hiện đại tiến về Thủ đô Seoul sầm uất." },
-          { desc: "Dùng bữa trưa bổ dưỡng với món Gà hầm sâm Samgyetang gia truyền với nhân sâm tươi Hàn Quốc.", highlight: true },
-          { desc: "Check-in Tháp truyền hình N Seoul (Namsan Tower) – ngọn tháp biểu tượng tọa lạc trên đỉnh núi Namsan, nơi lưu giữ hàng triệu chiếc khóa tình yêu rực rỡ sắc màu.", highlight: true },
-          { desc: "Tự do dạo bộ và mua sắm tại Khu phố đi bộ Myeongdong sôi động bậc nhất Seoul." }
+          { desc: "Sáng: Tham quan Cầu kính Daritdol Skywalk và Làng văn hóa Huinnyeoul Busan.", highlight: true },
+          { desc: "Chiều: Di chuyển về Seoul bằng tàu cao tốc KTX, tham quan Suối Cheonggyecheon và Quảng trường Gwanghwamun.", highlight: true },
+          { desc: "Tối: Dùng bữa tối tại nhà hàng địa phương và nhận phòng nghỉ ngơi." }
         ]
       },
       {
         day: 4,
-        title: "SEOUL – ĐẢO NAMI THƠ MỘNG – LÀM KIM CHI & MẶC HANBOK",
-        meals: "Ăn sáng, trưa, tối (Gà nướng Nami)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "SEOUL CITY TOUR – ĐẢO NAMI",
+        meals: "Ăn sáng, trưa, tối (Gà nướng)",
+        hotel: "Khách sạn 3-4 sao Seoul",
         activities: [
-          { desc: "Dùng bữa sáng buffet tại khách sạn. Đoàn khởi hành đi tham quan Đảo Nami (Nami Island) – hòn đảo lãng mạn hình bán nguyệt, nổi tiếng khắp châu Á qua bộ phim kinh điển 'Bản Tình Ca Mùa Đông'.", highlight: true },
-          { desc: "Tản bộ dưới hai hàng cây ngân hạnh và tùng bách thẳng tắp, hít thở không khí đầu đông trong lành và chụp ảnh bên bức tượng đồng của hai diễn viên chính Bae Yong Joon & Choi Ji Woo.", highlight: true },
-          { desc: "Thưởng thức bữa trưa đặc sản Gà nướng bắp cải Dakgalbi nức tiếng vùng Chuncheon." },
-          { desc: "Tham gia Lớp học làm Kim Chi truyền thống dưới sự hướng dẫn của nghệ nhân Hàn Quốc và khoác lên mình trang phục Hanbok truyền thống chụp ảnh lưu niệm.", highlight: true },
-          { desc: "Tham quan và tìm hiểu về Tinh dầu thông đỏ Hàn Quốc – bí quyết tăng cường sức khỏe của người dân bản địa." }
+          { desc: "Sáng: Tham quan cửa hàng tinh dầu thông đỏ, Cung điện Kyeongbok (Cảnh Phúc Cung), Nhà xanh (chụp hình bên ngoài) và Viện bảo tàng truyền thống dân gian Quốc Gia Hàn Quốc.", highlight: true },
+          { desc: "Chiều: Tham quan Đảo Nami và Phố mua sắm sầm uất Hongdae (hoặc Myeongdong). Tối dùng món gà nướng.", highlight: true }
         ]
       },
       {
         day: 5,
-        title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – KHU PHỐ MYEONGDONG",
-        meals: "Ăn sáng, trưa, tối (Lẩu Shabu Shabu)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "SEOUL – INCHEON",
+        meals: "Ăn sáng, trưa, tối (Gà nướng)",
+        hotel: "Khách sạn tại Incheon",
         activities: [
-          { desc: "Đoàn dùng điểm tâm sáng. Khởi hành tham quan Cung điện Gyeongbokgung (Cảnh Phúc Cung) – cung điện hoàng gia lớn nhất và tráng lệ nhất triều đại Joseon.", highlight: true },
-          { desc: "Tham quan Bảo tàng Dân gian Quốc gia (National Folk Museum) và chụp ảnh lưu niệm bên ngoài Nhà Xanh (Cheongwadae – Dinh Tổng Thống Hàn Quốc)." },
-          { desc: "Tìm hiểu và mua sắm tại Trung tâm Nhân sâm Chính phủ Hàn Quốc & Cửa hàng mỹ phẩm nội địa cao cấp." },
-          { desc: "Thưởng ngoạn dòng Suối Thanh Khê Cheonggyecheon – công trình kiến trúc xanh kỳ diệu giữa lòng đô thị phồn hoa và Quảng trường Gwanghwamun uy nghiêm.", highlight: true },
-          { desc: "Thưởng thức bữa tối Lẩu nấm Bulgogi thanh ngọt đậm đà." }
+          { desc: "Sáng: Trải nghiệm làm Kimchi – mặc đồ Hanbok, tham quan cửa hàng mỹ phẩm nội địa, sâm chính phủ, Duty free.", highlight: true },
+          { desc: "Chiều: Tham quan Tháp NamSan (không bao gồm phí thang máy lên tháp) và Thư viện Starfield Gangnam. Tối di chuyển về Incheon nhận phòng.", highlight: true }
         ]
       },
       {
         day: 6,
-        title: "SEOUL ✈ TP. HỒ CHÍ MINH (Ăn sáng, Ăn trưa)",
-        meals: "Ăn sáng, ăn trưa nhẹ, ăn trên máy bay",
+        title: "INCHEON ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa, tối nhẹ",
         activities: [
-          { desc: "Đoàn dùng điểm tâm sáng tại khách sạn, hoàn tất thủ tục trả phòng." },
-          { desc: "Xe đưa đoàn đi mua sắm đặc sản bánh kẹo Hàn Quốc tại Siêu thị bách hóa Cheongha Souvenir Shop." },
-          { desc: "Đoàn di chuyển ra Sân bay quốc tế Incheon. Hướng dẫn viên Én Việt hỗ trợ quý khách làm thủ tục xuất cảnh và hoàn thuế mua sắm." },
-          { desc: "17:55 Đoàn đáp chuyến bay VN 405 của Vietnam Airlines về lại TP. Hồ Chí Minh.", highlight: true },
-          { desc: "21:40 Về đến sân bay Tân Sơn Nhất. Trưởng đoàn hỗ trợ lấy hành lý, chia tay đoàn và hẹn gặp lại trong những chuyến du lịch tuyệt vời tiếp theo!" }
+          { desc: "Sáng: Khám phá Incheon Chinatown và trải nghiệm phà Wonmido & cho hải âu ăn.", highlight: true },
+          { desc: "Chiều: Mua sắm đóng hàng tại tạp hóa Polim, ra sân bay đáp chuyến bay VN403 (17:55 – 21:25) về lại TP.HCM." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi quốc tế theo đoàn của Vietnam Airlines 4★ (SGN - PUS // ICN - SGN)",
-      "Hành lý ký gửi 23kg + 10kg hành lý xách tay tiêu chuẩn hãng hàng không quốc gia",
-      "Khách sạn tiêu chuẩn 3 - 4 sao Hàn Quốc tiện nghi (phòng 2 người, trường hợp lẻ ngủ phòng 3)",
-      "Các bữa ăn thịnh soạn theo chương trình: Samgyeopsal nướng, Gà hầm sâm, Lẩu Bulgogi, Gà nướng Dakgalbi Nami",
-      "Vé tàu Haeundae Blue Line Park, vé tham quan Gamcheon, Cảnh Phúc Cung, Đảo Nami, Tháp Namsan",
-      "Trải nghiệm mặc Hanbok cổ trang và lớp học làm Kim Chi do nghệ nhân hướng dẫn",
-      "Visa nhập cảnh Hàn Quốc trọn gói theo đoàn do Én Việt Group bảo lãnh",
-      "Xe du lịch đời mới máy lạnh đưa đón đoàn theo suốt hành trình tại Hàn Quốc",
-      "Trưởng đoàn Én Việt và hướng dẫn viên địa phương nhiệt tình, chu đáo suốt tuyến",
-      "Bảo hiểm du lịch quốc tế quyền lợi tối đa 10.000 USD/khách"
+      "Vé máy bay khứ hồi theo đúng chương trình của hãng hàng không Vietnam Airlines (SGN-PUS-ICN-SGN)",
+      "Phí an ninh sân bay, thuế phi trường 2 nước & Tàu KTX từ Busan về Seoul",
+      "Khách sạn tiêu chuẩn 3-4* quốc tế 2-3 người/phòng (Busan, Seoul, Incheon)",
+      "Visa nhập cảnh Hàn Quốc, 1 chai nước suối/khách/ngày & các bữa ăn chính theo chương trình",
+      "Xe máy lạnh vận chuyển suốt tuyến, vé tham quan, bảo hiểm du lịch, Trưởng đoàn VN và HDV địa phương"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn sử dụng trên 6 tháng tính từ ngày kết thúc tour",
-      "Tiền tip bồi dưỡng bắt buộc cho HDV và tài xế địa phương: 48 USD/khách/suốt tour",
-      "Phụ thu phòng đơn: 4.800.000 VNĐ (dành cho khách có nhu cầu ở riêng phòng)",
-      "Chi phí cá nhân: giặt là, điện thoại, thức uống trong minibar khách sạn, hành lý quá cước"
+      "Chi phí cá nhân, hành lý quá cước, điện thoại, giặt ủi, tham quan ngoài chương trình & phụ thu phòng đơn: 8.800.000vnđ/khách/tour",
+      "Tips cho tài xế địa phương và hướng dẫn viên: 42 USD/KHÁCH/TOUR (Ngày thường) – 49 USD/KHÁCH/TOUR (Lễ/Tết)",
+      "Visa tái nhập Việt Nam cho khách quốc tịch nước ngoài & phụ thu khách nước ngoài 200 USD; tách đoàn 200 USD/khách/ngày"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc còn hạn trên 6 tháng tính từ ngày kết thúc chuyến đi",
-      "02 hình 3.5 x 4.5cm phông nền trắng, chụp mới trong vòng 3 tháng gần nhất",
-      "Căn cước công dân gắn chip & Giấy xác nhận thông tin cư trú (CT07) hoặc VNeID",
-      "Hồ sơ tài chính và công việc được đội ngũ chuyên viên visa Én Việt hướng dẫn tận tình, tỉ lệ đậu cao"
+      "Hộ chiếu bản gốc còn giá trị sử dụng trên 6 tháng tính đến ngày kết thúc chuyến đi + hộ chiếu cũ (nếu có)",
+      "02 hình khổ 3,5cm x 4,5cm (nền trắng, chụp mới trong vòng 3 tháng gần nhất), CMND/CCCD photo công chứng + bản gốc đối chiếu",
+      "Bản sao công chứng giấy đăng ký kết hôn/khai sinh (nếu có) & tờ khai thông tin xin visa Hàn Quốc theo mẫu",
+      "Chứng minh công việc (GPKD/thuế hoặc xác nhận nhân viên, sao kê lương 6 tháng, VSSID) & tài chính (nhà đất, STK, xe ô tô...)"
     ]
   },
 
@@ -3603,30 +3575,26 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     id: "tour-kr-seoul-nami-autumn",
     code: "EVG-KR-AUTUMN-5N4D",
     title: "MÙA THU HÀN QUỐC: SEOUL – ĐẢO NAMI – CÔNG VIÊN BẦU TRỜI HANEUL",
-    itinerary: "Seoul - Đảo Nami - Công viên Haneul Park",
-    duration: "05 Ngày 04 Đêm",
-    durationDays: 5,
-    airline: "Vietjet Air 4★",
+    itinerary: "Seoul - Đảo Nami - Tháp Namsan - Làng Hanok - Incheon",
+    duration: "04 Ngày 04 Đêm",
+    durationDays: 4,
+    airline: "Sun PhuQuoc Airways",
     price: 15990000,
     priceFormatted: "15.990.000 VNĐ",
     highlights: [
-      "Đảo Nami ngập tràn sắc vàng ngân hạnh & lá phong đỏ rực mùa thu (Bản Tình Ca Mùa Đông)",
-      "Công viên Bầu Trời Haneul Park – bạt ngàn đồng cỏ lau trắng và cánh đồng cỏ hồng Muhly",
-      "Cung điện Cảnh Phúc Cung (Gyeongbokgung) 600 năm tuổi & Chụp ảnh tại Nhà Xanh Cheongwadae",
-      "Khám phá Làng cổ Bukchon Hanok & Dạo bước bên suối Cheonggyecheon thanh bình",
-      "Tháp N Seoul Tower trên đỉnh núi Namsan ngắm toàn cảnh mùa thu Seoul rực rỡ",
-      "Trải nghiệm khoác lên mình trang phục Hanbok & Lớp học tự tay muối Kim Chi Hàn Quốc",
-      "Ẩm thực đặc sắc: Gà hầm sâm thượng hạng Samgyetang, Thịt nướng than hoa, Canh kim chi"
+      "Tặng mặc trang phục Hanbok & Trải nghiệm làm Kimchi",
+      "Khách sạn 3-4 sao gần Trung Tâm & Giờ bay đẹp cùng Sun PhuQuoc Airways",
+      "Đảo Nami lãng mạn & Thư viện Starfield Gangnam",
+      "Làng cổ Namsan Hanok & Tham quan Tháp Namsan – biểu tượng Hàn Quốc",
+      "Cung điện Gyeongbok, Con đường đá Deoksugung lãng mạn mùa thu",
+      "Khám phá Hongdae/Myeongdong & Incheon Chinatown"
     ],
     giftMeals: [
-      "Hàng không Vietjet Air khứ hồi với 20kg ký gửi + 07kg xách tay tiện lợi",
-      "Tặng vé cáp treo hoặc xe điện tham quan Công viên Bầu trời Haneul Park",
-      "Tặng vé phà khứ hồi du ngoạn Đảo Nami mùa thu vàng rực rỡ",
-      "Tặng bữa tiệc Gà hầm sâm Samgyetang bồi bổ sức khỏe",
-      "Tặng trải nghiệm mặc áo Hanbok truyền thống chụp ảnh cung điện",
-      "Tặng lớp học làm Kim Chi do chính nghệ nhân Hàn Quốc hướng dẫn",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi trung tâm Seoul",
-      "Bảo hiểm du lịch quốc tế tối đa 10.000 USD/trường hợp"
+      "Quà tặng: nón du lịch & Tặng mặc trang phục Hanbok",
+      "Vé máy bay khứ hồi SUN PhuQuoc Airways (SGN-ICN-SGN)",
+      "Khách sạn tiêu chuẩn 3-4* gần trung tâm (Seoul & Incheon)",
+      "Thực đơn văn hóa Hàn Quốc: mì udon, gà nướng, lẩu nấm, buffet nướng, cá nướng, thịt xào, canh sườn...",
+      "Phục vụ 1 chai nước suối/khách/ngày & Bảo hiểm du lịch"
     ],
     country: "Hàn Quốc",
     region: "Tour Hàn Quốc",
@@ -3634,106 +3602,76 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Mùa Thu Lãng Mạn",
     image: namiAutumnImg,
-    departure: "Khởi hành Thứ 5 & Thứ 7 hàng tuần (Mùa Thu Tháng 9, 10, 11)",
+    departure: "04 – 08/11",
     isFeatured: true,
     pdfFile: "EV - TH MÙA THU HÀN QUỐC SEOUL - NAMI.pdf",
+    pdfUrl: "/assets/aistudio/EV_-_TH_MU_A_THU_HA_N_QUO__C_SEOUL_-_NAMI_eec01111.pdf",
     flightInfo: {
-      airline: "Vietjet Air 4★ (Chuyến bay thẳng tiện nghi)",
-      outbound: "VJ 862 SGN – ICN 02:35 – 09:40 (Tân Sơn Nhất – Incheon Seoul)",
-      returnFlight: "VJ 863 ICN – SGN 11:40 – 15:10 (Incheon Seoul – Tân Sơn Nhất)",
-      baggage: "Hành lý ký gửi 20kg + 07kg hành lý xách tay"
+      airline: "Sun PhuQuoc Airways",
+      outbound: "9G400 SGN – ICN 15:25 – 22:40 (TP.HCM – Incheon)",
+      returnFlight: "9G401 ICN – SGN 00:10 – 03:35 (Incheon – TP.HCM)",
+      baggage: "Theo tiêu chuẩn Sun PhuQuoc Airways"
     },
-    singleRoomSurcharge: "4.200.000 VNĐ / phòng / suốt tuyến",
+    singleRoomSurcharge: "6.800.000 VNĐ/khách/tour",
     pricingTable: [
-      { month: "Tháng 09", dates: "14, 21, 28/09", adult: "15.990.000", child: "14.390.000", infant: "4.790.000" },
-      { month: "Tháng 10", dates: "05, 12, 19, 26/10", adult: "16.490.000", child: "14.840.000", infant: "4.950.000" },
-      { month: "Tháng 11", dates: "02, 09, 16/11", adult: "15.990.000", child: "14.390.000", infant: "4.790.000" }
+      { month: "04 – 08/11", dates: "Sun PhuQuoc Airways", adult: "16.990.000", child: "15.290.000", infant: "5.090.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ INCHEON SEOUL (Nghỉ đêm trên máy bay)",
-        meals: "Nghỉ đêm trên máy bay",
-        hotel: "Nghỉ đêm trên chuyến bay Vietjet Air",
+        title: "TP. HỒ CHÍ MINH ✈ SEOUL",
+        meals: "Nghỉ đêm & dùng bữa trên máy bay",
+        hotel: "Khách sạn tại Incheon",
         activities: [
-          { desc: "23:30 Quý khách có mặt tại Cột số 10 Ga đi Quốc tế, Sân bay Tân Sơn Nhất. Trưởng đoàn Én Việt đón quý khách, làm thủ tục check-in chuyến bay VJ 862 khởi hành đi Hàn Quốc lúc 02:35." },
-          { desc: "Quý khách nghỉ ngơi thư giãn trên chuyến bay qua đêm đến với xứ sở Kim Chi.", highlight: true }
+          { desc: "Trưa: Tập trung tại sân bay Tân Sơn Nhất ga đi quốc tế đáp chuyến bay 9G400 (15:25 – 22:40) đi Seoul. Tối xe và HDV đưa đoàn về khách sạn nghỉ ngơi tại Incheon.", highlight: true }
         ]
       },
       {
         day: 2,
-        title: "INCHEON – SEOUL – CÔNG VIÊN BẦU TRỜI HANEUL – THÁP N SEOUL",
-        meals: "Ăn sáng nhẹ, Ăn trưa (Gà hầm sâm), Ăn tối (Thịt nướng)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "ĐẢO NAMI – THÁP NAMSAN (STARFIELD)",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 3-4 sao Seoul",
         activities: [
-          { desc: "09:40 Đoàn hạ cánh tại Sân bay quốc tế Incheon, hoàn tất thủ tục nhập cảnh và lấy hành lý. Xe và HDV địa phương đón chào đoàn." },
-          { desc: "Thưởng thức bữa trưa bồi bổ sức khỏe với món Gà hầm sâm Samgyetang – nét tinh hoa ẩm thực dưỡng sinh xứ Hàn.", highlight: true },
-          { desc: "Tham quan Công viên Bầu Trời Haneul Park (Haneul Sky Park) – điểm ngắm mùa thu biểu tượng nhất Seoul với đồi cỏ lau trắng ngút ngàn và thảm cỏ hồng Muhly rực rỡ.", highlight: true },
-          { desc: "Chinh phục Tháp truyền hình N Seoul (Namsan Tower) – chiêm ngưỡng vẻ đẹp lãng mạn của thủ đô phủ sắc thu vàng và check-in bức tường khóa tình yêu trứ danh." },
-          { desc: "Dùng bữa tối Thịt nướng Hàn Quốc đậm đà và nhận phòng khách sạn nghỉ ngơi." }
+          { desc: "Sáng: Tham quan Đảo Nami tuyệt đẹp bốn mùa.", highlight: true },
+          { desc: "Chiều: Khởi hành về lại Seoul, tham quan Thư viện Starfield Gangnam với các kệ sách cao 13m ấn tượng. Tối dùng bữa tại nhà hàng và nghỉ ngơi tại Seoul.", highlight: true }
         ]
       },
       {
         day: 3,
-        title: "SEOUL – ĐẢO NAMI MÙA THU VÀNG – LÀNG CỔ BUKCHON HANOK",
-        meals: "Ăn sáng, trưa (Gà nướng Nami), tối (Lẩu nấm Shabu Shabu)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "SEOUL – LÀNG CỔ NAMSAN HANOK – THÁP NAMSAN",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 3-4 sao Seoul",
         activities: [
-          { desc: "Đoàn dùng điểm tâm buffet tại khách sạn. Khởi hành đi Đảo Nami (Nami Island) – thiên đường tình yêu mùa thu đẹp nhất xứ Kim Chi.", highlight: true },
-          { desc: "Dạo bước trên con đường ngân hạnh vàng óng ả và hàng cây phong lá đỏ rực rỡ, cảm nhận làn gió thu mát lành như trong bộ phim 'Bản Tình Ca Mùa Đông'.", highlight: true },
-          { desc: "Thưởng thức bữa trưa món Gà nướng Nami cay ngọt thơm giòn đặc trưng." },
-          { desc: "Trở về Seoul, dạo bước khám phá Làng cổ Bukchon Hanok – nơi lưu giữ những ngôi nhà Hanok truyền thống với kiến trúc gỗ cổ kính của giới quý tộc xưa.", highlight: true },
-          { desc: "Thỏa sức mua sắm tại Chợ đêm Dongdaemun sầm uất với hàng ngàn mẫu thời trang mới nhất." }
+          { desc: "Sáng: Tham quan cửa hàng tinh dầu thông đỏ, cửa hàng nông sản và Làng cổ Namsan Hanok.", highlight: true },
+          { desc: "Chiều: Trải nghiệm làm Kimchi – mặc đồ Hanbok, tham quan Tháp NamSan (không bao gồm phí thang máy lên tháp) và khu phố sầm uất Hongdae hoặc Myeongdong.", highlight: true }
         ]
       },
       {
         day: 4,
-        title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – LÀM KIM CHI & HANBOK",
-        meals: "Ăn sáng, trưa (Cá nướng), tối (Canh sườn bò Galbitang)",
-        hotel: "Khách sạn 3-4 sao thủ đô Seoul",
+        title: "SEOUL – DEOKSUGUNG – INCHEON ✈ TP. HCM",
+        meals: "Ăn sáng, trưa, tối",
         activities: [
-          { desc: "Sau bữa sáng, đoàn tham quan Cung điện Hoàng gia Gyeongbokgung (Cảnh Phúc Cung) – cung điện cổ kính và quy mô nhất Hàn Quốc.", highlight: true },
-          { desc: "Chụp ảnh lưu niệm bên ngoài Nhà Xanh Cheongwadae (Dinh Tổng Thống Hàn Quốc) uy nghiêm dưới chân núi Bukak." },
-          { desc: "Trải nghiệm văn hóa: Khoác lên mình trang phục Hanbok truyền thống hóa thân thành hoàng tử, công chúa thời Joseon; tham gia lớp học làm Kim Chi do nghệ nhân hướng dẫn.", highlight: true },
-          { desc: "Tìm hiểu Trung tâm Tinh dầu thông đỏ & Trung tâm Nhân sâm Hoàng gia Hàn Quốc." },
-          { desc: "Dạo chơi bên dòng suối Cheonggyecheon hiền hòa uốn lượn giữa trung tâm thủ đô hoa lệ." }
-        ]
-      },
-      {
-        day: 5,
-        title: "SEOUL ✈ TP. HỒ CHÍ MINH (Ăn sáng)",
-        meals: "Ăn sáng buffet, ăn nhẹ trên máy bay",
-        activities: [
-          { desc: "Đoàn dùng bữa sáng tại khách sạn, làm thủ tục trả phòng." },
-          { desc: "Đoàn ghé Trung tâm Bách hóa Cheongha mua sắm các loại bánh kẹo, rong biển, quà lưu niệm Hàn Quốc làm quà cho người thân." },
-          { desc: "Xe đưa đoàn ra Sân bay quốc tế Incheon, làm thủ tục lên chuyến bay VJ 863 khởi hành lúc 11:40 về lại TP.HCM.", highlight: true },
-          { desc: "15:10 Về đến sân bay Tân Sơn Nhất. Kết thúc hành trình mùa thu Hàn Quốc trọn vẹn và đầy ắp kỷ niệm đẹp cùng Én Việt Group!" }
+          { desc: "Sáng: Tham quan cửa hàng mỹ phẩm nội địa, sâm chính phủ, duty-free, Cung điện Gyeongbok (Cảnh Phúc Cung) và Viện bảo tàng truyền thống dân gian Quốc Gia Triều Tiên.", highlight: true },
+          { desc: "Chiều: Tham quan Con đường đá ven cung điện Deoksugung lãng mạn khi vào thu và khám phá Incheon Chinatown.", highlight: true },
+          { desc: "Tối: Dùng bữa tối, sau đó ra sân bay Incheon đáp chuyến bay 9G401 (00:10 – 03:35) về lại Tân Sơn Nhất." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi quốc tế theo đoàn Vietjet Air (SGN – ICN // ICN – SGN)",
-      "Hành lý tiêu chuẩn: 20kg ký gửi + 07kg xách tay",
-      "Khách sạn tiêu chuẩn 3 - 4 sao quốc tế tại Seoul (2 khách/phòng, lẻ nam/nữ bố trí phòng 3)",
-      "Các bữa ăn chính chất lượng cao: Gà hầm sâm, Thịt nướng than hoa, Gà nướng Dakgalbi, Canh sườn bò",
-      "Vé tham quan tất cả các điểm theo lịch trình: Đảo Nami, Công viên Haneul Park, Cung điện Cảnh Phúc Cung",
-      "Trải nghiệm mặc Hanbok cổ trang và lớp học tự tay làm Kim Chi",
-      "Visa nhập cảnh Hàn Quốc trọn gói theo đoàn do Én Việt Group thực hiện",
-      "Xe máy lạnh đời mới đưa đón đoàn theo chương trình tại Hàn Quốc",
-      "Trưởng đoàn từ Việt Nam và hướng dẫn viên địa phương phục vụ tận tâm",
-      "Bảo hiểm du lịch quốc tế quyền lợi tối đa 10.000 USD/khách"
+      "Quà tặng: nón du lịch & Vé máy bay khứ hồi SUN PhuQuoc Airways (SGN-ICN-SGN)",
+      "Phí an ninh sân bay, thuế phi trường 2 nước & Khách sạn tiêu chuẩn 3-4* (Seoul & Incheon)",
+      "Visa đoàn nhập cảnh Hàn Quốc, 1 chai nước suối/khách/ngày & các bữa ăn chính theo văn hóa người Hàn",
+      "Xe máy lạnh vận chuyển suốt tuyến, vé tham quan, bảo hiểm du lịch, Trưởng đoàn VN và HDV địa phương"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn trên 6 tháng tính từ ngày kết thúc tour",
-      "Tiền bồi dưỡng (Tip) bắt buộc cho HDV và tài xế địa phương: 40 USD/khách/tour",
-      "Phụ thu phòng đơn: 4.200.000 VNĐ / khách",
-      "Chi phí cá nhân ngoài chương trình (điện thoại, giặt ủi, nước uống minibar...)"
+      "Chi phí cá nhân, hành lý quá cước, tham quan ngoài chương trình & phụ thu phòng đơn: 6.800.000/khách/tour",
+      "Tips cho tài xế địa phương và hướng dẫn viên: 35 USD/KHÁCH/TOUR (ngày thường)",
+      "Visa tái nhập Việt Nam cho khách nước ngoài & phụ thu khách nước ngoài 200 USD; tách đoàn 200 USD/khách/ngày"
     ],
     visaRequirements: [
-      "Hộ chiếu bản gốc còn hạn tối thiểu 6 tháng kể từ ngày về",
-      "02 ảnh 3.5x4.5cm nền trắng chụp mới",
-      "Căn cước công dân gắn chip & Giấy tờ chứng minh công việc, tài chính",
-      "Được chuyên viên Én Việt hướng dẫn chi tiết, hồ sơ tinh giản tối đa"
+      "Hộ chiếu bản gốc còn hạn trên 6 tháng + hộ chiếu cũ (nếu có), 02 hình 3,5x4,5cm nền trắng & CMND/CCCD công chứng + bản gốc đối chiếu",
+      "Giấy đăng ký kết hôn/khai sinh/ủy quyền công chứng (nếu có) & form khai thông tin xin visa Hàn Quốc",
+      "Chứng minh công việc (chủ doanh nghiệp / nhân viên + app VSS-ID / hưu trí / kinh doanh tự do / học sinh-sinh viên) & hồ sơ tài chính"
     ]
   },
 
@@ -3742,31 +3680,26 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     id: "tour-kr-everland-seoul-nami",
     code: "EVG-KR-EVERLAND-5N4D",
     title: "HÀN QUỐC RỰC RỠ: SEOUL – CÔNG VIÊN EVERLAND – ĐẢO NAMI",
-    itinerary: "Seoul - Đại công viên Everland - Đảo Nami",
+    itinerary: "Seoul - Đảo Nami - Tháp Namsan - Everland - Làng Hanok",
     duration: "05 Ngày 04 Đêm",
     durationDays: 5,
-    airline: "Vietjet Air / Air Busan 4★",
+    airline: "Vietjet Air / Vietnam Airlines",
     price: 14990000,
     priceFormatted: "14.990.000 VNĐ",
     highlights: [
-      "Khám phá Đại công viên Everland – Top 10 công viên giải trí quy mô lớn nhất thế giới",
-      "Trải nghiệm tàu lượn siêu tốc T-Express bằng gỗ và vườn thú hoang dã Safari World",
-      "Du ngoạn Đảo Nami xinh đẹp ngập tràn cỏ cây hoa lá bốn mùa lãng mạn",
-      "Cung điện hoàng gia Cảnh Phúc Cung (Gyeongbokgung) tráng lệ & Bảo tàng Dân tộc Quốc gia",
-      "Tháp N Seoul lộng lẫy trên đỉnh núi Namsan, chiêm ngưỡng toàn cảnh thủ đô",
-      "Lớp học trải nghiệm tự tay làm Kim Chi truyền thống & Khoác trang phục Hanbok",
-      "Thỏa sức mua sắm tại Chợ Dongdaemun, Myeongdong, Cửa hàng Miễn thuế Duty Free",
-      "Thưởng thức ẩm thực Hàn hấp dẫn: Gà nướng Dakgalbi, Thịt ba chỉ nướng Samgyeopsal"
+      "Tặng Painter Show, mặc trang phục Hanbok & tặng thêm suất ăn nhẹ chuyến bay",
+      "Khách sạn 4 sao gần Trung Tâm (Stanford, Sono calm, Sollago Myeongdong, Golden Seoul...)",
+      "Đảo Nami bốn mùa lãng mạn & Tháp NamSan biểu tượng Seoul",
+      "Công viên giải trí liên hợp Everland & Vườn thú Safari",
+      "Cung điện Kyeongbok (Cảnh Phúc Cung), Nhà xanh & Bảo tàng Quốc Gia Triều Tiên",
+      "Làng cổ Hanok, Con đường đá cung điện Deoksugung & Phố Myeongdong / Hongdae"
     ],
     giftMeals: [
-      "Hàng không khứ hồi tiện lợi với hành lý ký gửi 20kg + 07kg xách tay",
-      "Tặng vé trọn gói vào cổng vui chơi thả ga tại Đại công viên giải trí Everland",
-      "Tặng vé tàu du ngoạn Đảo Nami xinh đẹp",
-      "Tặng bữa tiệc Gà nướng Dakgalbi và Thịt nướng Samgyeopsal",
-      "Tặng trải nghiệm mặc quốc phục Hanbok truyền thống hoàng gia",
-      "Tặng lớp học làm Kim Chi do nghệ nhân hướng dẫn",
-      "Khách sạn tiêu chuẩn 3 - 4 sao tiện nghi hiện đại tại Seoul",
-      "Bảo hiểm du lịch quốc tế bồi thường lên tới 10.000 USD/khách"
+      "Quà tặng: nón du lịch, Show Hero Painter & mặc trang phục Hanbok",
+      "Tặng thêm suất ăn nhẹ chuyến bay & 1 chai nước suối/khách/ngày",
+      "Khách sạn tiêu chuẩn 4* gần Trung tâm",
+      "Thực đơn văn hóa Hàn Quốc: mì udon, gà nướng, lẩu nấm, buffet nướng, cá nướng, thịt xào, canh sườn...",
+      "Bảo hiểm du lịch & Trưởng đoàn Việt Nam + HDV địa phương suốt tuyến"
     ],
     country: "Hàn Quốc",
     region: "Tour Hàn Quốc",
@@ -3774,105 +3707,91 @@ export const TOUR_HAN_QUOC_DATASET: TourItem[] = [
     cats: ["all", "nuoc-ngoai", "han-quoc", "chau-a"],
     badge: "Vui Chơi Everland",
     image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
-    departure: "Khởi hành Thứ 4 & Thứ 6 hàng tuần",
+    departure: "Tháng 10 & Tháng 11",
     isFeatured: true,
     pdfFile: "EVG - THT EVERLAND SEOUL NAMI.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_EVERLAND_SEOUL_NAMI_6516bfa7.pdf",
     flightInfo: {
-      airline: "Vietjet Air 4★ (Hãng bay năng động, giờ bay đẹp)",
-      outbound: "VJ 862 SGN – ICN 02:35 – 09:40 (Tân Sơn Nhất – Incheon Seoul)",
-      returnFlight: "VJ 863 ICN – SGN 11:40 – 15:10 (Incheon Seoul – Tân Sơn Nhất)",
-      baggage: "Hành lý ký gửi 20kg + 07kg hành lý xách tay"
+      airline: "Vietjet Air / Vietnam Airlines",
+      outbound: "VJ862 SGN-ICN 02:40-09:45 | VN408 SGN-ICN 23:45-06:40",
+      returnFlight: "VJ861 ICN-SGN 21:15-00:40 | VN403 ICN-SGN 17:55-21:25",
+      baggage: "Theo tiêu chuẩn Vietjet Air / Vietnam Airlines"
     },
-    singleRoomSurcharge: "4.000.000 VNĐ / phòng / suốt tuyến",
+    singleRoomSurcharge: "6.800.000 VNĐ/khách/tour",
     pricingTable: [
-      { month: "Khởi hành hàng tuần", dates: "Thứ 4, Thứ 6", adult: "14.990.000", child: "13.490.000", infant: "4.490.000" }
+      { month: "Tháng 10 (VJ)", dates: "02", adult: "18.490.000", child: "16.640.000", infant: "5.540.000" },
+      { month: "Tháng 10 (VJ)", dates: "09, 16, 17", adult: "16.990.000", child: "12.140.000", infant: "5.090.000" },
+      { month: "Tháng 10 & 11 (VJ)", dates: "23,24,30,31/10 & 06,07/11", adult: "18.990.000", child: "17.090.000", infant: "5.690.000" },
+      { month: "Tháng 11 (VJ)", dates: "13, 14, 21, 27, 28", adult: "15.990.000", child: "14.390.000", infant: "4.790.000" },
+      { month: "Tháng 10 (VNA)", dates: "07", adult: "19.990.000", child: "17.990.000", infant: "5.990.000" },
+      { month: "Tháng 10 & 11 (VNA)", dates: "09,28/10 & 04/11", adult: "20.990.000", child: "18.890.000", infant: "6.290.000" },
+      { month: "Tháng 11 (VNA)", dates: "25", adult: "19.990.000", child: "17.990.000", infant: "5.990.000" },
+      { month: "Tháng 11 (VNA)", dates: "27", adult: "20.490.000", child: "18.440.000", infant: "6.140.000" }
     ],
     itineraryDays: [
       {
         day: 1,
-        title: "TP. HỒ CHÍ MINH ✈ THỦ ĐÔ SEOUL (Nghỉ đêm trên máy bay)",
-        meals: "Nghỉ đêm và ăn nhẹ trên máy bay",
-        hotel: "Nghỉ đêm trên chuyến bay Vietjet Air",
+        title: "TP. HỒ CHÍ MINH ✈ SEOUL",
+        meals: "Nghỉ đêm & dùng bữa trên máy bay",
         activities: [
-          { desc: "23:00 Quý khách tập trung tại Ga quốc tế Sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt đón tiếp, làm thủ tục xuất cảnh và check-in chuyến bay đi Seoul." },
-          { desc: "Quý khách nghỉ ngơi thư giãn trên máy bay qua đêm.", highlight: true }
+          { desc: "Tối: Tập trung tại sân bay Tân Sơn Nhất ga đi quốc tế, làm thủ tục đáp chuyến bay đi Hàn Quốc, nghỉ đêm và dùng bữa trên máy bay." }
         ]
       },
       {
         day: 2,
-        title: "INCHEON – THỦ ĐÔ SEOUL – ĐẢO NAMI THƠ MỘNG",
-        meals: "Ăn sáng nhẹ, trưa (Gà nướng Nami), tối (Lẩu nấm)",
-        hotel: "Khách sạn 3-4 sao trung tâm Seoul",
+        title: "ĐẢO NAMI – THÁP NAMSAN",
+        meals: "Ăn trưa, tối (Bữa sáng đối với đoàn VNA)",
+        hotel: "Khách sạn 4 sao Seoul",
         activities: [
-          { desc: "09:40 Đến sân bay quốc tế Incheon. Xe và HDV địa phương đón đoàn đi dùng bữa sáng nhẹ." },
-          { desc: "Đoàn khởi hành đi tham quan Đảo Nami (Nami Island) – biểu tượng lãng mạn của du lịch Hàn Quốc với những hàng cây ngân hạnh rợp bóng mát.", highlight: true },
-          { desc: "Thưởng thức bữa trưa đặc sản Gà nướng Nami đậm đà hương vị truyền thống." },
-          { desc: "Trở về trung tâm Seoul, đoàn chiêm ngưỡng Tháp N Seoul tọa lạc trên đỉnh núi Namsan thơ mộng.", highlight: true },
-          { desc: "Thưởng thức bữa tối Lẩu nấm Hàn Quốc thanh vị và nhận phòng khách sạn nghỉ ngơi." }
+          { desc: "Sáng & Trưa: Đáp sân bay Incheon, tham quan Đảo Nami bốn mùa hấp dẫn.", highlight: true },
+          { desc: "Chiều: Về lại Seoul tham quan Tháp NamSan (không bao gồm phí thang máy lên tháp). Tối dùng bữa tại nhà hàng và nghỉ ngơi.", highlight: true }
         ]
       },
       {
         day: 3,
-        title: "SEOUL – ĐẠI CÔNG VIÊN GIẢI TRÍ EVERLAND – CHỢ ĐÊM DONGDAEMUN",
-        meals: "Ăn sáng, trưa (Thịt nướng Samgyeopsal), tối (Canh kim chi)",
-        hotel: "Khách sạn 3-4 sao trung tâm Seoul",
+        title: "SEOUL – EVERLAND",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 4 sao Seoul",
         activities: [
-          { desc: "Đoàn dùng bữa sáng buffet tại khách sạn. Khởi hành đến Công viên giải trí Everland – một trong 10 công viên giải trí ngoài trời lớn nhất thế giới.", highlight: true },
-          { desc: "Thỏa sức trải nghiệm các trò chơi cảm giác mạnh đỉnh cao như Tàu lượn siêu tốc bằng gỗ T-Express, khám phá Vườn thú hoang dã Safari World ngắm gấu trắng, hổ trắng quý hiếm.", highlight: true },
-          { desc: "Dạo bước giữa Quảng trường hoa bốn mùa rực rỡ sắc hương với vô số tiểu cảnh check-in tuyệt đẹp." },
-          { desc: "Thưởng thức bữa trưa Thịt ba chỉ nướng Samgyeopsal xèo xèo thơm phức." },
-          { desc: "Chiều tối trở về Seoul, đoàn tự do mua sắm và khám phá ẩm thực đường phố tại Chợ đêm Dongdaemun sầm uất." }
+          { desc: "Sáng: Tham quan cửa hàng tinh dầu thông đỏ, cửa hàng nông sản.", highlight: false },
+          { desc: "Trưa & Chiều: Vui chơi tại Công viên giải trí liên hợp Everland (vườn thú Safari, trò chơi cảm giác mạnh, vườn hoa & diễu hành) và phố Myeongdong / Hongdae.", highlight: true }
         ]
       },
       {
         day: 4,
-        title: "SEOUL – CẢNH PHÚC CUNG – NHÀ XANH – MẶC HANBOK & LÀM KIM CHI",
-        meals: "Ăn sáng, trưa (Gà hầm sâm), tối (Cá nướng truyền thống)",
-        hotel: "Khách sạn 3-4 sao trung tâm Seoul",
+        title: "SEOUL – CẢNH PHÚC CUNG – HERO PAINTER",
+        meals: "Ăn sáng, trưa, tối",
+        hotel: "Khách sạn 4 sao Seoul",
         activities: [
-          { desc: "Sau bữa sáng, đoàn đến tham quan Cung điện Hoàng gia Cảnh Phúc Cung (Gyeongbokgung) cổ kính với nghệ thuật kiến trúc gỗ tiêu biểu triều đại Joseon.", highlight: true },
-          { desc: "Chụp ảnh lưu niệm tại Quảng trường Gwanghwamun và chiêm ngưỡng Nhà Xanh Cheongwadae bề thế dưới chân núi." },
-          { desc: "Trải nghiệm đặc sắc: Thử trang phục truyền thống Hanbok và tham gia lớp học tự tay muối Kim Chi Hàn Quốc.", highlight: true },
-          { desc: "Tìm hiểu và mua sắm tại Trung tâm Tinh dầu thông đỏ & Cửa hàng Mỹ phẩm nội địa miễn thuế Shilla Duty Free." },
-          { desc: "Dạo chơi bên dòng Suối Thanh Khê Cheonggyecheon trong lành giữa lòng thành phố." }
+          { desc: "Sáng: Mua sắm tại cửa hàng mỹ phẩm nội địa, sâm chính phủ, cửa hàng miễn thuế Duty-Free.", highlight: false },
+          { desc: "Chiều: Tham quan Cung điện Kyeongbok (Cảnh Phúc Cung), Nhà xanh (chụp hình bên ngoài), Viện bảo tàng truyền thống dân gian Quốc Gia Triều Tiên và thưởng thức Show Hero Painter.", highlight: true }
         ]
       },
       {
         day: 5,
-        title: "SEOUL ✈ TP. HỒ CHÍ MINH (Ăn sáng)",
-        meals: "Ăn sáng buffet, ăn nhẹ trên máy bay",
+        title: "SEOUL ✈ TP. HỒ CHÍ MINH",
+        meals: "Ăn sáng, trưa, tối nhẹ",
         activities: [
-          { desc: "Đoàn dùng điểm tâm sáng, làm thủ tục trả phòng khách sạn." },
-          { desc: "Đoàn ghé Trung tâm Bách hóa Cheongha lựa chọn các đặc sản nổi tiếng Hàn Quốc như rong biển, nấm linh chi, sâm củ ngâm mật ong mang về làm quà." },
-          { desc: "Đoàn di chuyển ra Sân bay quốc tế Incheon, làm thủ tục đáp chuyến bay VJ 863 về lại TP. Hồ Chí Minh.", highlight: true },
-          { desc: "15:10 Đến sân bay Tân Sơn Nhất. Hướng dẫn viên Én Việt chào tạm biệt quý khách và hẹn ngày tái ngộ!" }
+          { desc: "Sáng: Trả phòng, trải nghiệm làm Kimchi – mặc đồ Hanbok, tham quan Làng cổ Hanok và Con đường đá ven cung điện Deoksugung.", highlight: true },
+          { desc: "Chiều & Tối: Đóng hàng tại tạp hóa Polimg, dùng tối nhẹ rồi ra sân bay Incheon làm thủ tục đáp chuyến bay về lại TP.HCM." }
         ]
       }
     ],
     inclusions: [
-      "Vé máy bay khứ hồi quốc tế theo đoàn (SGN – ICN // ICN – SGN) cùng Vietjet Air",
-      "Hành lý ký gửi 20kg + 07kg xách tay tiêu chuẩn",
-      "Vé vào cổng trọn gói vui chơi tại Đại công viên giải trí Everland",
-      "Vé phà tham quan Đảo Nami xinh đẹp",
-      "Khách sạn tiêu chuẩn 3 - 4 sao Hàn Quốc tiện nghi (2 khách/phòng, trường hợp lẻ bố trí phòng 3)",
-      "Các bữa ăn chính chất lượng cao: Thịt nướng Samgyeopsal, Gà nướng Nami, Gà hầm sâm, Lẩu nấm",
-      "Trải nghiệm mặc Hanbok cổ trang và lớp học làm Kim Chi truyền thống",
-      "Visa nhập cảnh Hàn Quốc trọn gói do Én Việt Group bảo lãnh",
-      "Xe máy lạnh hiện đại đưa đón đoàn suốt tuyến tại Hàn Quốc",
-      "Trưởng đoàn Việt Nam và hướng dẫn viên địa phương nhiệt tình chu đáo",
-      "Bảo hiểm du lịch quốc tế bồi thường tối đa 10.000 USD/khách"
+      "Quà tặng: nón du lịch & Vé máy bay khứ hồi VIETJET AIR / VIETNAM AIRLINES (SGN-ICN-SGN)",
+      "Phí an ninh sân bay, thuế phi trường 2 nước & Khách sạn tiêu chuẩn 4* gần trung tâm",
+      "Visa nhập cảnh Hàn Quốc, 1 chai nước suối/khách/ngày & các bữa ăn chính theo văn hóa người Hàn",
+      "Xe máy lạnh vận chuyển suốt tuyến, vé tham quan, bảo hiểm du lịch, Trưởng đoàn VN và HDV địa phương"
     ],
     exclusions: [
-      "Hộ chiếu còn hạn sử dụng trên 6 tháng tính từ ngày kết thúc tour",
-      "Tiền tip bắt buộc cho HDV và tài xế địa phương: 40 USD/khách/tour",
-      "Phụ thu phòng đơn: 4.000.000 VNĐ",
-      "Chi phí cá nhân ngoài chương trình (giặt là, điện thoại, nước uống minibar...)"
+      "Chi phí cá nhân, hành lý quá cước, điện thoại, giặt ủi & phụ thu phòng đơn: 6.800.000vnđ/khách/tour",
+      "Tips cho tài xế địa phương và hướng dẫn viên: 35 USD/KHÁCH/TOUR (ngày thường) – 42 USD/KHÁCH/TOUR (Lễ/Tết)",
+      "Visa tái nhập Việt Nam cho khách nước ngoài & phụ thu khách nước ngoài 200 USD; tách đoàn 200 USD/khách/ngày"
     ],
     visaRequirements: [
-      "Hộ chiếu gốc còn hạn trên 6 tháng tính từ ngày về",
-      "02 hình 3.5x4.5cm nền trắng chụp mới",
-      "Căn cước công dân gắn chip & Giấy xác nhận nơi cư trú (CT07) hoặc VNeID",
-      "Hồ sơ tài chính và công việc được chuyên viên Én Việt Group hướng dẫn trọn gói"
+      "Hộ chiếu bản gốc còn hạn trên 6 tháng + hộ chiếu cũ (nếu có), 02 hình 3,5x4,5cm nền trắng & CMND/CCCD công chứng + bản gốc đối chiếu",
+      "Giấy đăng ký kết hôn/khai sinh/ủy quyền công chứng (nếu có) & form khai thông tin xin visa Hàn Quốc",
+      "Chứng minh công việc (chủ doanh nghiệp / nhân viên + app VSS-ID / hưu trí / kinh doanh tự do / học sinh-sinh viên) & hồ sơ tài chính"
     ]
   }
 ];
