@@ -753,6 +753,7 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tuần",
     isFeatured: true,
     pdfFile: "EVG - THT DUBAI 5N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-_THT_DUBAI_5N4D_16596c91.pdf",
     flightInfo: {
       airline: "Emirates 5★ (Hàng không 5 sao tốt nhất Trung Đông)",
       outbound: "EK 393 SGN – DXB 23:55 – 04:00* (TP.HCM – Dubai)",
