@@ -3,7 +3,7 @@ import { motion as Motion, AnimatePresence } from "motion/react";
 import { useLang, t } from "../App";
 import {
   Search, MapPin, Calendar, Clock, Globe, ChevronDown, Phone, X,
-  CheckCircle, ChevronLeft, ChevronRight, Plane, Tag, Filter, RotateCcw, SlidersHorizontal
+  CheckCircle, ChevronLeft, ChevronRight, Tag, Filter, RotateCcw, SlidersHorizontal
 } from "lucide-react";
 import {
   TourItem,
@@ -128,7 +128,6 @@ export function TourPage({
   const [selectedCountry, setSelectedCountry] = useState(defaultCountry || "Tất cả quốc gia");
   const [selectedPriceRange, setSelectedPriceRange] = useState<string>("all");
   const [selectedDuration, setSelectedDuration] = useState<string>("all");
-  const [selectedAirline, setSelectedAirline] = useState<string>("all");
   const [sortBy, setSortBy] = useState<SortOpt>("newest");
   const [currentPage, setCurrentPage] = useState(1);
   const [selectedTour, setSelectedTour] = useState<TourItem | null>(() =>
@@ -139,12 +138,6 @@ export function TourPage({
   const resultsRef = useRef<HTMLDivElement>(null);
   const pageTitle = PAGE_TITLE[category] ?? PAGE_TITLE["tour"];
 
-  // Extract unique airlines from dataset
-  const availableAirlines = useMemo(() => {
-    const list = Array.from(new Set(ALL_TOURS.map(t => t.airline))).filter(Boolean);
-    return ["Tất cả hãng", ...list];
-  }, []);
-
   // Sync country filter & direct tour jump when navigating from HomePage, submenus, or Footer Featured Tours
   useEffect(() => {
     setSelectedCountry(defaultCountry || "Tất cả quốc gia");
@@ -152,7 +145,6 @@ export function TourPage({
       setSearchText("");
       setSelectedPriceRange("all");
       setSelectedDuration("all");
-      setSelectedAirline("all");
       setCurrentPage(1);
       setSelectedTour(ALL_TOURS.find((tour) => tour.id === defaultTourId) || null);
     } else {
@@ -163,7 +155,7 @@ export function TourPage({
   // Reset to page 1 on filter modification
   useEffect(() => {
     setCurrentPage(1);
-  }, [category, searchText, selectedCountry, selectedPriceRange, selectedDuration, selectedAirline, sortBy]);
+  }, [category, searchText, selectedCountry, selectedPriceRange, selectedDuration, sortBy]);
 
   // Base list depending on active page category
   const baseTours = useMemo(() => {
@@ -430,14 +422,7 @@ export function TourPage({
         }
       }
 
-      // 4. Airline Filter
-      if (selectedAirline !== "all" && selectedAirline !== "Tất cả hãng") {
-        if (tour.airline !== selectedAirline) {
-          return false;
-        }
-      }
-
-      // 5. Keyword search: normalized title, itinerary, highlights, country, region, code
+      // 4. Keyword search: normalized title, itinerary, highlights, country, region, code
       if (searchText.trim()) {
         if (!matchesKeyword(tour, searchText)) {
           return false;
@@ -446,7 +431,7 @@ export function TourPage({
 
       return true;
     });
-  }, [searchPool, selectedCountry, selectedPriceRange, selectedDuration, selectedAirline, searchText]);
+  }, [searchPool, selectedCountry, selectedPriceRange, selectedDuration, searchText]);
 
   // Sorting
   const sortedTours = useMemo(() => {
@@ -477,7 +462,6 @@ export function TourPage({
     selectedCountry !== "Tất cả quốc gia" ? 1 : 0,
     selectedPriceRange !== "all" ? 1 : 0,
     selectedDuration !== "all" ? 1 : 0,
-    selectedAirline !== "all" && selectedAirline !== "Tất cả hãng" ? 1 : 0,
     searchText.trim() !== "" ? 1 : 0
   ].reduce((a, b) => a + b, 0);
 
@@ -485,7 +469,6 @@ export function TourPage({
     setSelectedCountry("Tất cả quốc gia");
     setSelectedPriceRange("all");
     setSelectedDuration("all");
-    setSelectedAirline("all");
     setSearchText("");
     setSortBy("newest");
     setCurrentPage(1);
@@ -662,7 +645,7 @@ export function TourPage({
               </div>
 
               {/* 4. THỜI GIAN CHUYẾN ĐI */}
-              <div className="mb-6 pb-6 border-b border-gray-100">
+              <div className="mb-6">
                 <label className="text-xs font-black text-[#003B5C]/80 uppercase tracking-wider block mb-3">
                   {t(lang, "THỜI GIAN CHUYẾN ĐI", "TRIP DURATION")}
                 </label>
@@ -699,26 +682,6 @@ export function TourPage({
                       </label>
                     );
                   })}
-                </div>
-              </div>
-
-              {/* 5. HÃNG HÀNG KHÔNG */}
-              <div className="mb-6">
-                <label className="text-xs font-black text-[#003B5C]/80 uppercase tracking-wider mb-2.5 flex items-center justify-between">
-                  <span>{t(lang, "HÃNG HÀNG KHÔNG", "AIRLINES")}</span>
-                  <Plane className="w-4 h-4 text-[#1e64ae]" />
-                </label>
-                <div className="relative">
-                  <select
-                    value={selectedAirline}
-                    onChange={(e) => setSelectedAirline(e.target.value)}
-                    className="w-full pl-4 pr-10 py-3 rounded-2xl text-xs font-bold text-[#003B5C] bg-white border border-gray-200/80 appearance-none cursor-pointer focus:border-[#1e64ae] focus:outline-none focus:ring-2 focus:ring-[#1e64ae]/20 transition-all shadow-xs"
-                  >
-                    {availableAirlines.map((a) => (
-                      <option key={a} value={a}>{a}</option>
-                    ))}
-                  </select>
-                  <ChevronDown className="w-4 h-4 text-gray-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 </div>
               </div>
 
@@ -797,12 +760,6 @@ export function TourPage({
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">
                       <span>{DURATION_FILTERS.find(d => d.id === selectedDuration)?.label}</span>
                       <X className="w-3 h-3 cursor-pointer" onClick={() => setSelectedDuration("all")} />
-                    </span>
-                  )}
-                  {selectedAirline !== "all" && selectedAirline !== "Tất cả hãng" && (
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-800">
-                      <span>{selectedAirline}</span>
-                      <X className="w-3 h-3 cursor-pointer" onClick={() => setSelectedAirline("all")} />
                     </span>
                   )}
                   {searchText.trim() && (
