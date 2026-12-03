@@ -876,6 +876,7 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành định kỳ hàng tháng",
     isFeatured: true,
     pdfFile: "EVG -SB BHUTAN 5N4D.pdf",
+    pdfUrl: "/assets/aistudio/EVG_-SB_BHUTAN_5N4D_5afe7a3d.pdf",
     flightInfo: {
       airline: "Bhutan Airlines (Bay thẳng thuê chuyến)",
       outbound: "B3 775 SGN – PBH 06:00 – 10:15 (Tân Sơn Nhất – Sân bay Paro)",
@@ -997,6 +998,7 @@ export const TOUR_CHAU_A_DATASET: TourItem[] = [
     departure: "Khởi hành hàng tháng",
     isFeatured: true,
     pdfFile: "ISTANBUL - BURSA - KUSADASI - PAMUKKALE - CAPPADOCIA 8N7D EVG-THT.pdf",
+    pdfUrl: "/assets/aistudio/ISTANBUL_-_BURSA_-_KUSADASI_-_PAMUKKALE_-_CAPPADOCIA_8N7D_EVG-THT_f2d1748b.pdf",
     flightInfo: {
       airline: "Turkish Airlines 5★ (Bay thẳng máy bay hiện đại)",
       outbound: "TK 251 SGN – IST 06:35 – 13:50 (TP.HCM – Istanbul)",
